@@ -4,545 +4,303 @@
         <description><![CDATA[Latest articles from Psychology Today (full content)]]></description>
         <link>https://www.psychologytoday.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 21:51:41 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 01:15:31 GMT</lastBuildDate>
         <atom:link href="https://www.psychologytoday.com/us/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 17 Dec 2026 21:51:41 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 01:15:31 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Inside the Mind of a Start-Up: Make the Operating System Work]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/jim-taylor_0.jpg?itok=G0n8nRR7" alt="Jim Taylor Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Career</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Inside the Mind of a Start-Up: Make the Operating System Work</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">What works in theory doesn't always work in reality.</h2><p style="font-size:0.9em;color:#666;">Posted December 17, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Start-ups often die because an unhealthy culture develops on its own.</li><li style="margin-bottom:6px;">Start-up culture must be nurtured deliberately.</li><li style="margin-bottom:6px;">Communication is an essential part of a sustainable start-up culture.</li><li style="margin-bottom:6px;">Attempts at culture and structure won't always stop personality differences from becoming a major issue.</li>
-            </ul>
-          </div>
+            <title><![CDATA[ChatGPT vs. Your Therapist]]></title>
+            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2026-12/kaja_perina_0.png.jpg?itok=v0eHaiCn" alt="Kaja Perina" style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Artificial Intelligence</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">ChatGPT vs. Your Therapist</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">EPISODE 2: Dr. Marianne Brandon on why AI therapy feels safe, but ultimately de-skills us all.</h2><p style="font-size:0.9em;color:#666;">Posted December 17, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
                     <div class="insertArea ck-widget">
 <div class="image-article-inline-half">
 <div class="insert-inner">
-<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/pexels-eva-bronzini-6962089.jpg?itok=H3C5dKVu" width="320" height="480" data-insert-type="image" title="Eva Bronzini / Pexels" alt="Eva Bronzini / Pexels"></div>
-<div class="insertArea--origin subtext">Source: Eva Bronzini / Pexels</div>
+<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/image_12-14-26_at_5.13_pm_0.png.jpg?itok=4TLxB-Zi" width="320" height="325" data-insert-type="image" title="Psychology Today" alt="Psychology Today"></div>
+<div class="caption"> </div>
+<div class="insertArea--origin subtext">Source: Psychology Today</div>
 </div>
 </div>
 </div>
-<p><em>This is Part 4 of a series.</em></p>
-<p>In the <a href="https://www.psychologytoday.com/us/blog/the-power-of-prime/202612/inside-the-mind-of-a-start-up-the-structural-operating-system">third post</a> in this series, I explored the importance of designing a start-up operating system that is intentional and reality-based, and considers the psychologies of its founders. But, as the Scottish poet Robert Burns famously wrote, “the best laid schemes of mice and men…” Or, to quote another poet of sorts, Mike Tyson, “Everybody has plans until they get hit for the first time." In other words, what works in theory doesn’t always work in practice. This post will focus on what founders need to do to make an operating system work in the unpredictable and messy world of start-ups. </p>
+<p dir="ltr">Here's a one-line distillation of a conversation I hear increasingly: "Therapists are expensive, and not always on call. ChatGPT costs about $20 a month, and never judges me..."</p>
+<p dir="ltr">On this episode of <em>The Psychology Today Podcast</em>, Nando and I asked Dr. Marianne Brandon, Ph.D., what this logic means for the future of therapy and the <a href="https://www.psychologytoday.com/us/blog/the-future-of-intimacy">future of intimacy</a>. She writes about both topics here. Therapists, she points out, help "people become comfortable with vulnerability in interpersonal relationships. A chatbot can never do that."</p>
 
-<h2>Installing an Effective Communication Architecture</h2>
-<p>Communication breakdowns in start-ups often begin with personality. Some people dominate conversations; others withdraw. Some think out loud; others process internally. Some are impulsive while others are deliberate. Some prefer direct conversations; others default to messaging. </p>
+<div class="video-embed-field-provider-youtube video-embed-field-responsive-video"><iframe width="42" height="42" frameborder="0" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" title="YouTube | ChatGPT vs. Your Therapist (Marianne Brandon, Ph.D.)" src="https://www.youtube.com/embed/XAKCABzLqsI?autoplay=0&amp;start=0&amp;rel=0&amp;mute=0"></iframe>
+</div>
+<p dir="ltr">That's the paradox at the heart of this conversation. AI gives people what they crave: constant availability, <em>sans</em> judgment. Those may be exactly the things that lead to emotional "de-skilling."</p>
+<p dir="ltr">Then we put the technology to the test. Dr. Brandon consulted ChatGPT for Clinicians live about a fictional client she suspects of recording their sessions. For her, the tool has been a game changer. Nando had a different take. </p>
 
-<p>Personalities are revealed and intensified in start-ups. And it is often very difficult to back out once conflicting personalities become evident. The mistake founders make is assuming that passion, intelligence, and shared mission will smooth these personality differences out. They rarely do.</p>
-<p>Communication structure definitely won’t fix personality, but it can contain its impact. A functioning start-up operating system treats communication as architecture, not improvisation. The design makes explicit decisions about:</p>
-
-<ul>
-<li>Which platforms are used for what communication</li>
-<li><a href="https://aisel.aisnet.org/misq/vol32/iss3/8/">When communication should be synchronous versus asynchronous</a></li>
-<li>What requires real-time conversation rather than messaging</li>
-<li>How disagreements are escalated and resolved</li>
-</ul>
-<p>Most importantly, structure restores communication to its core purposes: <a href="https://doi.org/10.1016/j.obhdp.2017.08.001">exchanging information, providing clarity, nurturing effective decision-making, and aligning action</a>. When communication reliably serves those functions, personality differences don’t miraculously disappear, but they do become more manageable features of the start-up system.</p>
-
-<p>A reality check is warranted, though. Communication architecture cannot solve every personality or communication problem. What it can do is reduce unnecessary friction, prevent avoidable misunderstandings, and keep differences from escalating into chronic strain. In other words, it doesn’t guarantee healthy communication, but it gives founders a more reliable way to sustain it. With my start-up, our challenges were twofold: significant personality differences and no communication structure to mitigate them.</p>
-
-<h2>Designing Culture Deliberately</h2>
-<p>Culture doesn’t emerge organically; rather, it defaults to personality and interpersonal dynamics. When founders don’t intentionally shape culture, it becomes an accumulation of habits, stress responses, power dynamics, and tolerated behaviors. Early on, <a href="https://www.journals.uchicago.edu/doi/10.1086/320296">that default culture</a> can feel benign or rationalized as growing pains, particularly with a small team. Under sustained and increasing pressure and as the start-up grows, it often turns malignant. Stress doesn’t just reveal culture; it hardens it.</p>
-
-<p>Culture isn’t what’s written on a website or discussed in an onboarding deck. It’s what actually happens day to day. It’s how effort is recognized, how conflict is handled, how decisions are made, how disagreement is expressed, and how accountability is enforced. It’s what founders do, but also what they don’t do, what they downplay, ignore, avoid, and dismiss. That is a road to almost certain start-up death.</p>
-
-
-<p>A common example is how conflict is handled. Early disagreements may be brushed aside to preserve momentum. Difficult conversations are postponed in the name of speed, and small frustrations are tolerated because “now isn’t the right time.”</p>
-<p>Designing culture requires time and intention. That means setting aside regular, protected time for examining how the company is operating. It also means <a href="https://dash.harvard.edu/entities/publication/13a7b031-0fdd-45ec-a7e0-2b80e2bc679f">asking uncomfortable questions early</a>: What behaviors are being rewarded? Which ones are being tolerated? Where are tensions emerging? These conversations aren’t distractions from the work; instead, they are part of the work because they have a direct impact on every aspect of the start-up, from communication to productivity to the bottom line.</p>
-
-<p>We didn’t do this work early enough. In fact, we didn’t really do it at all. We assumed that being good people with good intentions would be sufficient to repair the unhealthy culture. By the time we recognized how much the default culture had absorbed stress, misalignments, and unspoken resentments, it had become entrenched and, ultimately, impossible to reverse. I should have known better, but I had my “let’s get this thing built” blinders on too.</p>
-
-
-
-  
-
-
-<h2>A Journey Concluded</h2>
-<p>My experience has taught me that start-ups rarely struggle under the weight of a single catastrophic decision. Instead, they present founders with a slow, cumulative reckoning. That reckoning eventually arrived for me, and it wasn’t the reckoning I had hoped for. Over time, it became clear that the operating system underneath the work couldn’t support the psychological load.</p>
-
-<p>An effective start-up operating system doesn’t eliminate uncertainty, stress, disagreement, or pressure. It contains them. Nor does it guarantee future success. But it gives a start-up a chance because it gives those forces somewhere to go other than into founders’ nervous systems and relationships. It creates conditions in which capable, well-intentioned people can do hard work without slowly wearing themselves down.</p>
-
-<p>For me, leaving was not an impulsive act or an emotional reaction. It was an unavoidable structural conclusion. Staying would have required me to normalize conditions I was no longer willing to accept. I could no longer see a path toward an operating system that would allow me to do my best work and remain psychologically healthy over time. And, after nearly two years with the start-up, it just wasn’t fun any longer.</p>
-
-<p>Founders don’t just build products, platforms, or companies. They build operating systems. Whether those systems are designed deliberately or allowed to form by default determines not only whether a company survives, but who stays, who leaves, and at what cost.</p>
-<p>I don’t regret co-founding the company; gosh, it was an amazing experience. I learned so much, and I grew both as a person and a professional. I saw firsthand how difficult and psychologically demanding this work really is. And my leaving wasn’t a judgment on the mission or my co-founders. It was a decision to stop paying an escalating psychological tax for an operating system that simply wasn’t built to sustain it.</p>
-
-<p>As it turns out, this series is a post-mortem of my departure from the start-up as well as its subsequent demise. The company that my co-founders devoted almost four years of their lives to and that I was deeply engaged in for two years was dissolved by them because they simply couldn’t afford to keep it going. Whatever feelings I may have for my former co-founders, amicable or otherwise, I feel for their loss and wish them well in their future pursuits.</p>
-
-<p>To end on a much more positive note, my involvement in the company led me to found another start-up in early 2026 that I’ve been immersed in since. All the uncertainty, psychological and emotional strain, and hard lessons learned from those two years have put me on a path that I’m excited about and that I’m determined to see to its end, wherever that end might be. Stay tuned.</p>
+<p dir="ltr">Now to distill <em>our </em>conversation to one line: two therapists, one chatbot, one fictional client who might be secretly recording. Please watch the episode above or listen to it below to decide who<strong> </strong>“wins” the session.</p>
+<p dir="ltr"><strong>Listen on </strong><a href="https://podcasts.apple.com/us/podcast/chatgpt-vs-your-therapist-marianne-brandon-ph-d/id6841932894?i=1000806178825"><strong>Apple</strong></a><br><strong>Listen on </strong><a href="https://open.spotify.com/episode/4PRdU4eMp45E83AJ2PK0zM?go=1&amp;sp_cid=1bcce58fe4fc83cabde3e6b3903ae695&amp;utm_source=embed_player_p&amp;utm_medium=desktop&amp;nd=1&amp;dlsi=8c8a16931e36427f"><strong>Spotify</strong></a></p>
 
             
       <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
       <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/the-power-of-prime/202612/inside-the-mind-of-a-start-up-make-the-operating-system-work" target="_blank">Read the original article on Psychology Today →</a>
+        <a href="https://www.psychologytoday.com/us/podcast/chatgpt-vs-your-therapist" target="_blank">Read the original article on Psychology Today →</a>
       </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/the-power-of-prime/202612/inside-the-mind-of-a-start-up-make-the-operating-system-work</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/the-power-of-prime/202612/inside-the-mind-of-a-start-up-make-the-operating-system-work</guid>
-            <dc:creator><![CDATA[Jim Taylor Ph.D.]]></dc:creator>
+            <link>https://www.psychologytoday.com/us/podcast/chatgpt-vs-your-therapist</link>
+            <guid isPermaLink="true">https://www.psychologytoday.com/us/podcast/chatgpt-vs-your-therapist</guid>
+            <dc:creator><![CDATA[Kaja Perina]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/field_blog_entry_images/2026-12/pexels-eva-bronzini-6962089.jpg?itok=N8BSnBpR" length="0" type="image/jpeg"/>
+            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/field_blog_entry_images/2026-12/image_12-14-26_at_5.13_pm_0.png.jpg?itok=wAEXglf9" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[Why You Feel Lonely at Christmas Even When You're Not Alone]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2025-02/alicia_walker.png.jpg?itok=3BOmmmPG" alt="Alicia M. Walker Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Loneliness</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Why You Feel Lonely at Christmas Even When You're Not Alone</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">The pressure to have a happy holiday may get in the way of real connection.</h2><p style="font-size:0.9em;color:#666;">Posted December 17, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
+            <title><![CDATA[The Christmas We Never Saw Coming]]></title>
+            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2025-11/ritaluss.png.jpg?itok=aIeddRSU" alt="Rita Lussier" style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Personal Perspectives</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">The Christmas We Never Saw Coming</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">When violence strikes our community, how do we go on?</h2><p style="font-size:0.9em;color:#666;">Posted December 17, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
           <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
             <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
             <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Spending time with loved ones doesn't guarantee the emotional connection we need.</li><li style="margin-bottom:6px;">Christmas raises our expectations for closeness, making existing disconnection harder to ignore.</li><li style="margin-bottom:6px;">The pressure to appear happy during the holidays may interfere with the intimacy we crave.</li>
+              <li style="margin-bottom:6px;">Even though it’s the holidays, the sadness that permeates the season is raw and terrible.</li><li style="margin-bottom:6px;">There should be no celebrating. Not now. Not ever. Or should there be?</li><li style="margin-bottom:6px;">We grapple to find ways to carry our grief while searching for meaning in holiday gatherings and rituals.</li>
             </ul>
           </div>
                     <div class="insertArea ck-widget">
 <div class="image-article-inline-half">
 <div class="insert-inner">
-<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/pexels-silverkblack-36766098.jpg?itok=vohGSFL7" width="320" height="180" data-insert-type="image" title="Vitaly Gariev / Pexels" alt="Vitaly Gariev / Pexels"></div>
-<div class="caption"> </div>
-<div class="insertArea--origin subtext">Source: Vitaly Gariev / Pexels</div>
+<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/zach-lucero-yopimzpz38o-unsplash.jpg?itok=eCpjis81" width="320" height="180" data-insert-type="image" alt="Maybe what the holidays are really about is sharing our light with others." title="Zach Lucero/Unsplash"></div>
+<div class="caption">Maybe what the holidays are really about is sharing our light with others.</div>
+<div class="insertArea--origin subtext">Source: Zach Lucero/Unsplash</div>
 </div>
 </div>
 </div>
-<p>You're sitting in a room full of people you love on Christmas Day. People are laughing and catching up on each other's lives. You've looked forward to seeing some of these folks for weeks, yet you feel lonely.</p>
-<p>We typically think of loneliness as a consequence of being alone, and you're anything but alone. So why are you lonely?</p>
+<p><em>This time of year brings to mind the sadness of December 2025 and the memory of how life and our perspective can change in a heartbeat.</em></p>
+<p>Driving out in the early morning of the first snow, we’re the first customers. They’re plowing the parking lot. They’re shoveling the walkway. They’re knocking on our car window. Slippery, they tell us. Be careful, they tell us. Oh yes, we will be unimaginably careful. </p>
 
-<p>If you've felt this way, you're in pretty good company. A recent <a href="https://lifestance.com/insight/holiday-mental-health-report-2026/">survey</a> of adults in the U.S. found that 60 percent of us reported feeling lonely during the holidays, even when surrounded by loved ones. </p>
-<p>What is it about the holidays that leaves so many of us feeling lonely despite spending time with the people we love? Could our expectations about how we're supposed to feel at Christmas have something to do with it?</p>
+<p>We’ve got company coming for two weeks. There are gifts to buy. There are packages to wrap. Cards to write. Menus to plan. But here, in this moment, it is quiet, just my husband and me in this December morning, blanketed in a shroud of white.</p>
+<h2>Experiencing Holiday Magic Amid Familiar Traditions </h2>
+<p>Stepping into the first greenhouse, the same place we come for flowers in the spring, it’s all so familiar. But it is different. There’s magic in here. Trees and wreaths. Ribbons and ornaments. Nutcrackers and fairies. Outside there are more greenhouses all decked out with sparkling treasures. Surely, we’ll find gifts here. </p>
 
-<h2>Being Together Isn't the Same as Being Close</h2>
-<p>We tend to think the solution to loneliness is to spend more time with people. But <a href="https://www.mdpi.com/1660-4601/22/9/1411">researchers</a> found that among adults aged 55 and older, neither how much time people spent socializing nor how many people they interacted with was associated with feeling less lonely. What actually mattered was the quality of their interactions, especially the emotional closeness they felt during those exchanges.</p>
+<p>My friend Sharon came to our house last evening, Christmas treasures in hand. She’s ahead of us; all her packages fastened with bows. There’s even a card. But her face is drawn, somehow not right. “We had to leave Providence early,” she says. “They’ve closed the streets, they’re on lockdown.” What does she mean, lockdown? “There was a shooting at Brown University.”</p>
 
-<p>Think about the conversations you have at Christmas. Everyone asks about jobs, kids, and love lives. But how much do we actually learn about how anyone is doing? That matters because <a href="https://www.sciencedirect.com/science/article/pii/S0022103123001166">research</a> shows that feeling known by someone is more important to relationship satisfaction than feeling that we know them. This is true across our relationships: family, friends, and romantic partners.</p>
+<p>We turn on the news and there it is in all its raw and terrible sadness. Thirty miles from us, students, children really, sitting in a classroom on a Saturday afternoon when a man bursts in, shots ring out. It’s finals week, just one or two more exams and they’re going home for the holidays, for winter break, to see their families and friends. But not now.</p>
 
-<p>The thing about family gatherings is that you may be sitting in a room full of people who've known you your entire life, but how well do they know you <em>now</em>? Do they know how you feel about your life? Do they know what you're struggling with or what you're excited about?</p>
-<p>You can have a family who genuinely loves you and still feel like nobody really knows you.</p>
+<p>Ambulances are speeding toward the building, sirens blaring, lights flashing, reporters racing to the scene. Two students are dead, nine are on their way to the hospital. One or two more exams and they were going home. But not now.</p>
+<p>A gunman is on the loose. Students are sheltering in place. Nearby residents are cowering behind their bolted doors, afraid to go near the windows. They should be out shopping. They should be mailing cards to far away loved ones. But not now.</p>
 
-<h2>The Weight of Holiday Expectations</h2>
-<p><a href="https://journals.sagepub.com/doi/full/10.1177/17456916221127218">Researchers</a> conceptualize loneliness as the gap between the social relationships we <em>want</em> and the ones we actually <em>have</em>. At Christmastime, we tend to want a lot from our relationships.</p>
-<p>Think about all the messages we get about Christmas. The movies, the commercials, and even the holiday music tell us that this is the time of year when we come together with the people we love and remember what really matters. In Christmas movies, even the most dysfunctional families manage to work things out by the time someone carves the turkey.</p>
+<h2>Searching for Meaning Amid Heartbreak </h2>
+<p>Then why are we here on this Sunday morning? In the quiet snow? In these greenhouses filled with magic? </p>
+<p>There should be no magic, should there? Not now. Not ever. Not with two dead students, the injured students, the surviving students, the parents, the families, all of the hurt and pain going on nearby. How can they ever remember December in the same way? How will they find magic again?</p>
 
-<p>On an ordinary Tuesday, you may not think much about how emotionally connected you feel to your family. But at the holidays, when you're expecting to experience some special closeness with them, its absence becomes harder to ignore.</p>
-<p>So, the reality may be that your relationships aren’t any less fulfilling in December than they were in October. But in December, you're asking more of them. Maybe that's part of why Christmas feels particularly lonely for some of us. The holidays call our attention to the ongoing disconnects in our relationships.</p>
-
-
-<h2>When Performing Happiness Gets in the Way of Connection</h2>
-<p>Sociologist <a href="https://www.jstor.org/stable/2778583">Arlie Hochschild</a> introduced the concept of “feeling rules,” the social expectations that dictate how we're supposed to feel in particular situations. Christmas comes with a whole set of feeling rules that we all know well: We're <em>supposed</em> to feel happy, grateful, generous, and full of love for the people around us.</p>
-
-<p>For many of us, part of the work of Christmas is trying to make ourselves feel the way we're supposed to. According to that recent <a href="https://lifestance.com/insight/holiday-mental-health-report-2026/">survey</a> of adults in the U.S., 80 percent reported feeling pressure to appear happier than they actually are.</p>
-<p>So, what happens when we don't?</p>
-<p>A recent <a href="https://www.nature.com/articles/s44271-026-00535-3">study</a> found that the more overwhelmed parents felt by the work of making Christmas happen, the more likely they were to hide their feelings. We’ve all been there, right? You're exhausted from shopping, cooking, and wrapping presents, but when Christmas Day rolls around, you're all smiles because you're <em>supposed</em> to be happy on Christmas. </p>
-
-
-
-  
-
-
-<p>But suppressing our emotions can come at a cost to our relationships. <a href="https://psycnet.apa.org/record/2017-24200-001">Research</a> shows that when we suppress our emotions during everyday interactions, we feel less accepted by others, more distant from them, and less satisfied with our relationships. That’s because <a href="https://pubmed.ncbi.nlm.nih.gov/9599440/">sharing our feelings</a> and experiencing understanding and care in response helps us develop closeness with others.</p>
-
-<p>So, we get together at Christmas hoping to feel closer to the people we love, but we're also trying very hard not to let those people know how we're actually feeling. If everyone else is doing that same thing, we can spend an entire afternoon together with very little idea of what's going on in one another's emotional lives.</p>
-
-<p>It may be that all our efforts to make Christmas happy are actually making it harder for us to connect with one another.</p>
-<h2>What We're Really Looking For</h2>
-<p>Of course, for many of us, Christmas gatherings <em>do</em> provide a sense of connection and belonging. Past <a href="https://journals.sagepub.com/doi/abs/10.1174/021347411797361347">research</a> has linked participation in holiday traditions to lower levels of loneliness and greater social support.</p>
-
-<p>But maybe some of us need to rethink what we expect from these gatherings and what's expected of us while there. Instead of trying so hard to make sure everyone has a happy holiday, what if we made a little more room for people to feel however they're feeling? What if we asked each other how we're doing and were willing to hear an answer other than “Great!”?</p>
-
-<p>If you're sitting in that crowded room on Christmas Day wondering why you still feel lonely, consider what you're actually missing. It’s possible what you're missing isn’t<em> </em>more people in your life or more time with the people already in it. Maybe you just want the people sitting right beside you to know you a little better than they do.</p>
-
-<p>That requires some vulnerability: being <a href="https://psycnet.apa.org/record/2015-55447-001">willing to let others see us as we really are</a>, rather than as happy as we're <em>supposed</em> to be, and <a href="https://www.tandfonline.com/doi/abs/10.1080/00224545.2016.1229253">giving them permission to do the same</a>. It's hard to feel truly known by people when we're working so hard to hide how we really feel.</p>
+<p>And yet, here we are, wandering these quiet aisles of pine and glittering light, choosing fragile ornaments while grief unfolds just miles away. In the days to come, we will carry the lost and wounded in our every breath. We will wrap the gifts. We will welcome our guests, and we will tend a magic that is somehow dimmer yet more meaningful than ever before.</p>
 
             
       <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
       <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/hidden-desires/202612/why-you-feel-lonely-at-christmas-even-when-youre-not-alone" target="_blank">Read the original article on Psychology Today →</a>
+        <a href="https://www.psychologytoday.com/us/blog/for-the-moment/202612/the-christmas-we-never-saw-coming" target="_blank">Read the original article on Psychology Today →</a>
       </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/hidden-desires/202612/why-you-feel-lonely-at-christmas-even-when-youre-not-alone</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/hidden-desires/202612/why-you-feel-lonely-at-christmas-even-when-youre-not-alone</guid>
-            <dc:creator><![CDATA[Alicia M. Walker Ph.D.]]></dc:creator>
+            <link>https://www.psychologytoday.com/us/blog/for-the-moment/202612/the-christmas-we-never-saw-coming</link>
+            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/for-the-moment/202612/the-christmas-we-never-saw-coming</guid>
+            <dc:creator><![CDATA[Rita Lussier]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/field_blog_entry_images/2026-12/pexels-silverkblack-36766098.jpg?itok=c79h8lyV" length="0" type="image/jpeg"/>
+            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/zach-lucero-yopimzpz38o-unsplash.jpg?itok=ynlypSfA" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[Smiling and Laughing as Social Signals]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/blatchley.jpg?itok=_a567FbL" alt="Barbara Blatchley Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Laughter</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Smiling and Laughing as Social Signals</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">What smiling and laughter communicate and how they can be put to use in therapy.</h2><p style="font-size:0.9em;color:#666;">Posted December 17, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
+            <title><![CDATA[The Joys of a Familiar Coffee Shop]]></title>
+            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/robert-kraft.jpg?itok=y_DGUmhE" alt="Robert N. Kraft Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Social Networking</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">The Joys of a Familiar Coffee Shop</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Recent research explains the many ways coffee shops benefit our well-being.</h2><p style="font-size:0.9em;color:#666;">Posted December 17, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
           <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
             <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
             <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Smiling and laughing mainly occur in groups and serve as important social communication signals.</li><li style="margin-bottom:6px;">Different types of smiles signal different social messages.</li><li style="margin-bottom:6px;">Laughter therapies can boost mood and well-being even without the presence of actual humor.</li>
+              <li style="margin-bottom:6px;">In coffee shops, customers form attachments to people and to places.</li><li style="margin-bottom:6px;">Coffee shops create the comfort of small worlds, locating our larger social network within a particular space.</li><li style="margin-bottom:6px;">Through different types of seating and no time limits, coffee shops provide a sense of autonomy and control.</li><li style="margin-bottom:6px;">Moderate sound levels, well-placed tables, and a laissez-faire tradition promote individual creativity.</li>
             </ul>
           </div>
-                    <div class="insertArea ck-widget">
-<div class="image-article-inline-half">
-<div class="insert-inner">
-<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/pexels-aswin-27146429.jpg?itok=XCu1gzIs" width="320" height="480" data-insert-type="image" title="Aswin R S / Pexels" alt="Aswin R S / Pexels"></div>
-<div class="caption"> </div>
-<div class="insertArea--origin subtext">Source: Aswin R S / Pexels</div>
-</div>
-</div>
-</div>
-<p>In 1883, Ella Wheeler Wilcox wrote the poem "Solitude," now famous for its opening lines:</p>
-<p>Laugh, and the world laughs with you;<br>Weep, and you weep alone.</p>
-<p>Laughing and smiling are social behaviors, meaning they tend to happen when we are in social situations (weeping, as the poem suggests, is less common in public). All three send signals that tell others about what we’re feeling. We use them to help create and strengthen our bonds with other human beings. </p>
+                    <p>Like a lot of people, I live in a place with many coffee shops—at least a dozen that serve the best coffee in town, depending on who you ask. I have a favorite shop and a favorite place to sit, one of two red-leather wingback chairs facing the window tables. A friend usually joins me in the other chair. As I settle in, I find myself thinking that the coffee shop is one of humankind’s greatest inventions.</p>
 
-<p>The precise signal that is being sent is not always the same, and it does not always indicate our emotional state. We usually smile and laugh together, but we can display each signal individually, and when we do so, their meaning may change. Weeping can signal sadness or overwhelming happiness, but since it is less social, I won't address it here. </p>
-
-<p>Smiling is a visual social signal that we routinely display throughout the day. The typical adult smiles about 20 times a day. Seriously happy adults smile more (40 to 50 times a day), and children smile on average 400 times a day (Wellwise Services, 2026). Studies have also shown that most of this smiling happens when we’re with other people. After all, smiling is a visual social signal, and so it makes sense to use it where other people can see it. </p>
-
-<p>A 2019 study compared rates of smiling in a large sample from the US and China. Trained coders strolled around the campus of a large university in the U.S. and another in China and unobtrusively noted if the people they passed were smiling. They found that roughly twice as many people were smiling in the U.S. as in China. In both locations, people walking in groups were much more likely to be smiling (46.2 percent) than people walking alone (17. 4 percent). In addition, people in China were more likely to be walking in groups, while those in the U.S. were more likely to be alone. “In China, almost no one walking alone was smiling (3.0 percent), whereas many solitary Americans smiled (29.1 percent)” (Talhelm, Oishi and Zhang, 2019). The reason for the differences in rates of smiling when we’re alone versus in a group probably has to do with what smiles mean to others.</p>
-
-<p>According to Niedenthal et al. (2010), there are three distinct types of smiles, each with a different look and function. They are smiles of enjoyment (smiles that signal pleasure), affiliation (smiles that we use to bond with other humans), and dominance (smiles that tell others about social status and control).</p>
-
-<p>In a 2016 study, researchers asked more than 4,500 volunteers from 44 cultures and six continents to rate photographs of both smiling and non-smiling individuals on their perceived honesty and intelligence (Krys et al., 2016). They found that many cultures (41 percent) rated smiling people as having higher intelligence than non-smiling individuals, about 45 percent of cultures studied showed no differences in intelligence ratings, and in six cultures the smilers were seen as less intelligent than the non-smiling people. Honesty ratings followed a similar pattern, with most cultures (84 percent) rating smiling people as more honest than non-smilers.</p>
-
-<p>The researchers also categorized cultures as to their level of political corruption using three different assessments of this factor. Interpretation of smiling was dependent on the level of corruption in the various cultures. Societies whose governments scored higher on political corruption scales tended to show significantly less trust of smiling individuals than did citizens of less corrupt societies. Perhaps they had learned that smiles can be used to hide unpleasant things. </p>
-
-<p>Laughter, an auditory signal, is also usually social. Studies of laughter frequency across the day have shown that we laugh more when we’re in groups than when we’re alone (roughly 10 percent of the laughter episodes happened when participants were alone), not surprising given the social nature of this signal. On average, people laugh roughly 18 times per day (frequencies ranged widely from 0 to 89 times in a day), and the laughter tended to be elicited by the situation (about 56 percent of the episodes of laughter) rather than by jokes, stories, or remembering some funny event (Martin and Kuiper, 1999). </p>
-
-<p>There is a tendency to view public solitary laughter as an indicator of psychopathology. In a meta-analysis of research on solitary laughter, Gonot-Schoupinsky, Gonot-Schoupinsky and Weeks (2025) reviewed 120 studies of four types of solo laughing: Alone and Disengaged (completely solitary), Not Alone and Disengaged (solo laughing done in public), Alone and Engaged (laughing alone but with entertainment, media, or animals—EMA—available), and Not Alone and Engaged (laughing alone but in public, with EMA). Studies were classified as to whether solo laughing was perceived as problematic, beneficial, or neutral. They found that solitary laughing was seen as a problem if it was done in public, saying that “public solitary laughter is invariably considered to be associated with mental health issues.” Interestingly, the person laughing alone and in public generally does not see it as a problem.</p>
-
-
-
-  
-
-
+<h2>What Makes Coffee Shops Special?</h2>
 <div class="insertArea ck-widget">
 <div class="image-article-inline-half">
 <div class="insert-inner">
-<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/yoga_therapy.jpg?itok=R7VG4V8-" width="320" height="213" data-insert-type="image" alt="Yoga Therapy" title="Worthy FM from Pilton, Somerset, UK, CC BY 2.0, via Wikimedia Commons"></div>
-<div class="caption">Yoga Therapy</div>
-<div class="insertArea--origin subtext">Source: Worthy FM from Pilton, Somerset, UK, CC BY 2.0, via Wikimedia Commons</div>
-</div>
-</div>
-</div>
-<p>Several types of prescription laughter as therapy have been developed, based on studies that show that laughter, solitary or public, is associated with beneficial effects including improved mood, energy, sleep, and relaxation. Most of these laughter therapies feature laughter for no reason—laughter without a joke or funny story. For example, Laughter Yoga, begun in 1995 by Madan Kataria, features asking people to laugh for no reason along with yoga exercises, meditation, and breathing techniques (Kanigel, 2025). “Laughie” Therapy (Laugh Everyday Intentionally) has clients listen to brief, one-minute recordings of themselves laughing three times per day. Developers used Laughie Therapy with survivors of two major earthquakes in Turkey and reported that pre-post well-being scores improved significantly with just this relatively minor intervention (Garip, Gonot-Schoupinsky, Alici, and Kuru, 2026). </p>
-
-<p>Best of all, the clients reported that they enjoyed the laughs. </p>
-
-            
-      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
-      <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/what-are-the-chances/202612/smiling-and-laughing-as-social-signals" target="_blank">Read the original article on Psychology Today →</a>
-      </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/what-are-the-chances/202612/smiling-and-laughing-as-social-signals</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/what-are-the-chances/202612/smiling-and-laughing-as-social-signals</guid>
-            <dc:creator><![CDATA[Barbara Blatchley Ph.D.]]></dc:creator>
-            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-aswin-27146429.jpg?itok=YsYFma7l" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[When My Year Didn't Go as Planned]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2023-06/homaira_kabir.png.jpg?itok=8Jy5re8J" alt="Homaira Kabir" style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Personal Perspectives</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">When My Year Didn't Go as Planned</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Personal Perspective: A book launch taught me about the power we can't force.</h2><p style="font-size:0.9em;color:#666;">Posted December 17, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Disappointment feels like being a victim.</li><li style="margin-bottom:6px;">Goals we pursue because we feel we should are driven by comparison and ego.</li><li style="margin-bottom:6px;">Learning to trust and not force.</li>
-            </ul>
-          </div>
-                    <div class="insertArea ck-widget">
-<div class="image-article-inline-half">
-<div class="insert-inner">
-<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/oleksandra-bardash-kwg0qxffodc-unsplash.jpg?itok=GELMCUIR" width="320" height="213" data-insert-type="image" title="Unsplash / Oleksandra - Bardash" alt="Unsplash / Oleksandra - Bardash"></div>
+<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/cof_vitaly_gariev_pexels-silverkblack-36729518__1_.jpg?itok=DVr_TXHv" width="320" height="180" data-insert-type="image" title="Vitaly Gariev/Pexels" alt="Vitaly Gariev/Pexels"></div>
 <div class="caption"> </div>
-<div class="insertArea--origin subtext">Source: Unsplash / Oleksandra - Bardash</div>
+<div class="insertArea--origin subtext">Source: Vitaly Gariev/Pexels</div>
 </div>
 </div>
 </div>
-<p>When life doesn’t go as planned, it’s easy to start feeling like a victim.</p>
-<p>“Nothing ever works out for me.”</p>
-<p>“I tried so hard for this; I’m just unlucky!”</p>
-<p>“Why is it so easy for other people?”</p>
-<p>We’ve all been there, and it’s not just about tangible goals—getting a job or promotion, launching a business or pursuing a target weight. Almost every parent has had similar thoughts and feelings when they’ve felt let down by their child, or helpless to protect them from the world, or from themselves, especially in this age of AI.</p>
+<p>To begin, coffee shops function as <em>third places</em>—comfortable, inclusive environments away from work and home that create a sense of belonging.</p>
+<p>Coffee shops provide a space for sustenance and conversation with friends, but beyond that, they support low-stakes relationships outside our circle of close friends, placing us in a network of casual acquaintances.<sup>1 </sup>And there are no hierarchies. In the coffee shop, everyone is equal.</p>
 
-<p>I’m finding more and more that when our goals are true, meaning they aren’t about protecting or promoting the ego, we can let go a little and trust that the universe is onto something that we may never quite understand. But that it is for the better regardless.</p>
-<p>I know this is little consolation in moments of disappointment, heartache, or extreme challenge. But it is also the only thing that will help you find a foothold when your mind is having a meltdown, commanding you to react in the only two ways it knows when under threat: fight or flee.</p>
+<p>A large 2021 study conducted in five British cities showed that coffee shops are especially effective at encouraging an attachment to place, particularly with people who visit on a regular basis. Such place attachment bestows a feeling of rootedness, where one’s self-concept becomes intertwined with a specific location. By providing predictability, opportunities for relaxation, and dependable connections, coffee shops build community.</p>
 
-<p>My reaction of choice is fight; I remember the weeks after launching my first book, <a href="https://homairakabir.com/goodbye-perfect-book/"><em>Goodbye, Perfect</em></a>. For very human reasons, I had hoped the book would reach bestseller status in launch week. I guess even soulful goals are colored by at least a tiny bit of <em>shoulds </em>because we are social creatures. Our <em>shoulds</em> are underpinned by social comparison.</p>
+<h2>Why We Become Regulars </h2>
+<p>In 2026, Mia Münster, Rebekah Matheny, and Kirsten Raahauge conducted a comprehensive, cross-cultural study of customers in their preferred coffee shops. Beginning in Hong Kong and Copenhagen, they sampled more than 100 specialty coffee shops, interviewing owners and the customers who self-identified as regulars.</p>
 
-<p>We do it for our creative projects and spiritual aspirations. We do it in our careers and in our relationships. We compare our partners and bosses and books and routines with other people’s partners and bosses and books and routines and become demanding of others or of ourselves.</p>
-<p>When my dreams of a bestseller were shattered, I started taking frenzied action. In two days, I’d written close to 3000 new words that I wanted my publisher to add to the book. My mind had convinced me that this would get the book on the much-coveted list. Luckily, my publisher wasn’t convinced, and I found myself in a dark pit of disappointment and shame.</p>
+<p>The study then broadened to include an American city as a third location—my hometown of Columbus, Ohio. As in Hong Kong and Copenhagen, the researchers in Columbus visited a variety of coffee shops, talked to owners, identified regular customers, and interviewed these regular customers.</p>
+<p>The main goal of the research was to explain the features of coffee shops that turn occasional visitors into regular customers, and more broadly, to specify the distinctively appealing qualities of coffee shops.</p>
 
-<p>That’s where trust found me. It reminded me that I wrote the book for no reason other than an inner compulsion to write it. <em>It came from a must, not a should, </em>it said.<em> The universe needed it to be birthed. And you need to surrender to its process.</em></p>
-<p>Six months in, I got an email I was least expecting. <em>Goodbye, Perfect</em> had won a prestigious book industry award: Reader’s Awards from the Next Big Idea Club, founded by four authors and thinkers: Malcolm Gladwell, Susan Cain, Daniel Pink, and Adam Grant.</p>
+<p>The study found two reasons for regular patronage that applied to many kinds of service establishments: 1) high-quality products and 2) convenience to one’s home or frequently visited places. But these were never the sole reasons. The reasons specific to coffee shops were more complex and interactive.</p>
 
-<p>I saw my baby sitting next to legends like Sharon Salzberg, Rick Hanson, Jay Shetty, and Amy Edmondson, and burst into tears of joy, pride, and humility—how a mother feels when she sees her child spread their wings and fly.</p>
-<p>Could I have ever imagined such an outcome? Not at all! I didn’t even know reader’s awards existed. Bestseller lists had blinded me. And yet a reader’s award has been so much more fulfilling because it is the people who have actually read the book and experienced the transformation (versus simply buying the book).</p>
-
-<p>I share this to remind you of a fundamental pillar of soulful work: you and the universe are in partnership. There’s a deep relaxation that comes with this knowing, an undoing of the stresses of how things <em>should</em> be or when they <em>should</em> happen. You’re doing work that moves the world forward in some way, and that is its own reward. Anything more is not guaranteed in your lifetime because the universe is untethered from our notions of time.</p>
-
-<p>Your job is to stay open and hopeful, <em>loving what is,</em> as author Byron Katie says; you’re guided by the inner voice that is always in service of the universe.</p>
-
-            
-      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
-      <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/goodbye-perfect/202612/when-my-year-didnt-go-as-planned" target="_blank">Read the original article on Psychology Today →</a>
-      </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/goodbye-perfect/202612/when-my-year-didnt-go-as-planned</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/goodbye-perfect/202612/when-my-year-didnt-go-as-planned</guid>
-            <dc:creator><![CDATA[Homaira Kabir]]></dc:creator>
-            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/oleksandra-bardash-kwg0qxffodc-unsplash.jpg?itok=Aaevvz2z" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Why Capable Adults Feel Small Again at Their Parents' House]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/imi_lo-removebg-preview.jpg?itok=kwVuYbO6" alt="Imi Lo" style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Family Dynamics</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Why Capable Adults Feel Small Again at Their Parents' House</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">For highly sensitive people, visiting family can trigger emotional regression.</h2><p style="font-size:0.9em;color:#666;">Posted December 17, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Arriving at your parents' house, you may find yourself sulking like a teenager or going quiet like a child.</li><li style="margin-bottom:6px;">If you are highly sensitive, you may stop feeling like a functioning adult when you visit your parents.</li><li style="margin-bottom:6px;">Family systems often resent change, even when the change is for the better.</li><li style="margin-bottom:6px;">There are psychological and practical strategies you can use to make visits less painful.</li>
-            </ul>
-          </div>
-                    <p>If you are a highly sensitive or neurodivergent adult, you may find that when you visit your parents, you stop feeling like the capable person you are everywhere else and start reacting the way you did as a child. Growing up, you may have been told in many ways you were the "sensitive one" or "the 'dramatic one." If your family didn't share your temperament, you may have learned early that the people at home did not understand you. As an adult, you may find that the old hurt surges back the moment you step back into your old home. This post will take a look at what actually happens when you go back to your family of origin and discuss some practical strategies you can use during times like this.</p>
-
-<h2>Why you regress when you go home</h2>
-<p>When you are away from your family, you feel fine—you got to work, and you're a fully functioning adult. Then, within a day of arriving at home, everything changes. Maybe your mother comments about the way you look, or a relative asks you a generic question about your job. It all seems benign and caring on the surface, but something in you just can't stand it. You snap at them, or you go completely blank, or you feel like you are collapsing on the inside.</p>
-
-<p>These are moments of psychological regression. The alienation and sense of being exiled may have been too much for you to process when you were a child. When a child is frightened or overwhelmed and has nobody to guide them, the pain does not get fully processed. It is frozen and gets stored in your body and your unconscious mind. You may not remember those moments of feeling completely alone or unfairly chastised, but your body still reacts to them as it did then. When a tone of voice or a particular comment at home brings those memories back, the old fear and anger can return with the same force.</p>
-
-<h2>Why your family resists the person you have become</h2>
-<p>Since you left home, you have grown and changed. But your family may not have seen or come alongside you as you grew into a better person. They still treat you as though you were the person you were, the "difficult" one, or the one who was always "too sensitive." Family system theories tell us that families work like systems, and a system tends to keep things the way they are, even when that arrangement involves trauma, dysfunction, or codependency of all sorts. People do not like change, even when it is a change for the better, and they often resent the person who makes the change.</p>
-
-<p>It is common for people to get assigned a "family role" in the family system. One person is the "peacemaker," another is "the golden child," and another is "the problematic one." Many families have a scapegoat, the person who gets blamed when things go wrong, or a black sheep, the one who never fits in and is considered the wayward one. If you were the highly sensitive child who asked difficult questions or reacted strongly to emotional events, your family may have locked you in one of these roles.</p>
-
-<p>When you stop playing your old part, the people around you may push back, often without realizing it. For example, if you were always the quiet peacemaker and this year you express a strong opinion or say no to something, they may react badly. A parent may say you have ruined the holiday, or a sibling may accuse you of being arrogant. A family member may also get something from you staying in your old role. A sibling who feels they have fallen behind does not have to feel envious if they can show that you are not doing so well after all. Parents who were never able to manage their own feelings do not have to acknowledge that their child was often the more mature one. It is not out of malicious intent, but we all engage in a stuck family dance without knowing it to meet our emotional needs.</p>
-
-<h2>What can help</h2>
-<p>The most helpful thing you can do before you visit your family is also the hardest, and that is to grieve. Let yourself feel the full sadness about the parents you needed and deserved to have, but never had, and may never have. Grieving does not mean you have to blame your parents, and it does not mean you have to forgive them before you are ready. If you feel angry while you grieve, you can let yourself be angry. It does not make you a bad person, and it is a legitimate reaction to years of having been misunderstood and emotionally deprived.</p>
-
-
-<p>The other way to take care of yourself is to do things to lower the sense of being trapped when you are there. Feeling trapped is the main thing that sets off the old reactions. When you were a child, you couldn't leave. If your parents were cruel or unfair, you had nowhere else to go and nobody else to turn to. If you know in your heart that you can leave at any moment, the threat feels smaller. So before you visit, make sure that you have a way to leave if you need one. You might arrange your own transport, or look up hotels nearby before you go, in case you need somewhere else to stay. Knowing that you have these "outs" may be enough. You can also decide in advance where your boundaries lie, how much you can tolerate, and what your bottom line is. For example, you might decide how many days you can stay before you become exhausted or irritable, which topics you are not willing to discuss, and what you will do if someone pushes past that line, such as changing the subject, going for a walk, or leaving early. You do not owe anyone a long explanation for these plans.</p>
-
-<p>You are still as sensitive and intense as you ever were, and that has not changed. What has changed is how well you know yourself, and how much self-acceptance you now have. You now know that your sensitivity is a trait, a temperament that makes you different from your family, not what makes you wrong or too much.</p>
-
-            
-      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
-      <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/living-with-emotional-intensity/202612/why-capable-adults-feel-small-again-at-their-parents" target="_blank">Read the original article on Psychology Today →</a>
-      </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/living-with-emotional-intensity/202612/why-capable-adults-feel-small-again-at-their-parents</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/living-with-emotional-intensity/202612/why-capable-adults-feel-small-again-at-their-parents</guid>
-            <dc:creator><![CDATA[Imi Lo MA]]></dc:creator>
-            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-shvets-production-7176127.jpg?itok=MGepTWzc" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Why Christmas Trees Make Us Happy]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2026-08/frank_spinelli__1_.png.jpg?itok=Pe1tWSvU" alt="Frank Spinelli M.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Nostalgia</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Why Christmas Trees Make Us Happy</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Nostalgia, pine scent, and ritual all contribute to the joy of a holiday tree.</h2><p style="font-size:0.9em;color:#666;">Posted December 17, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Real Christmas trees may offer a "soft fascination" that helps the mind recover from mental fatigue.</li><li style="margin-bottom:6px;">Compounds released by evergreens, called phytoncides, have been linked to lower stress hormones.</li><li style="margin-bottom:6px;">Trimming the tree together is a family ritual tied to closeness and greater enjoyment of the holidays.</li>
-            </ul>
-          </div>
-                    <p>I recall with stunning clarity how our family Christmas tree filled me with joy as I grew up on Staten Island. Colored lights blinked on it, and it held ornaments, both new and old, some dating back to before I was born. The gold garland, thick as a feather boa, scalloped the branches. Every year, my mother told the same story about searching store after store on Mulberry Street for a garland as thick and lustrous as the one she finally found. A small music box was even attached to the center pole, playing “O Christmas Tree.” It was artificial, yet it still became a focal point in our living room for weeks.</p>
-
-<p>My sister, Maria, and I used to lay our heads on the skirt and gaze up at it from inside. It felt like being in our own Christmas village, a shared experience I will never forget.</p>
-<p>As I write this, I remember how it smelled, not artificial or plastic but piney and evergreen.</p>
-<p>Many years later, I still feel a visceral burst of joy when I put up the Christmas tree in my own house. I can stare at it for hours, marveling at the lights reflecting on the walls, with “O Christmas Tree” looping in my head.</p>
-
-<p>Maria tells me that it's simply a matter of nostalgia. She’s partly right, but research suggests there’s more to it.</p>
-<h2>The Power of Soft Fascination</h2>
-<p>A large study from West Virginia University asked more than 1,200 Americans to watch videos of people shopping for Christmas trees, both artificial and real. The viewers rated watching real-tree settings as more than twice as helpful for mental recovery.</p>
-
-<p>The study drew on Attention Restoration Theory: Natural settings hold our attention without effort through “soft fascination,” which gives the mind a rest from fatigue, irritability, and distractibility.</p>
-<p>According to clinical research on forest medicine, pine trees release airborne compounds called phytoncides. In one randomized controlled trial of cancer survivors, those who rested in a phytoncide-scented room for eight weeks showed lower cortisol and epinephrine levels, along with greater parasympathetic activity, resulting in a calmer stress response.</p>
-
-<h2>Yes, Maria, Artificial Trees Count Too</h2>
-<p>The magic of a Christmas tree lies in what it means to us. In a study for The BMJ’s annual Christmas issue, Danish researchers used functional MRI to scan people as they viewed Christmas-themed imagery. Researchers found that people with positive holiday associations showed higher activation across specific cortical areas, including the sensory-motor cortex and parietal lobes. Earlier research has linked these areas to somatic senses, emotion recognition, and even spirituality.</p>
-
-<p>The authors concede that no brain scan can absolutely detect something as ephemeral as Christmas spirit. Still, the results hint that our memories shape how we feel when we look at a Christmas tree.</p>
-<p>Clinical psychologists note that the twinkling light and bright colors stimulate the senses and trigger a small boost of dopamine, a feel-good hormone. Then there’s olfactory memory—the brain’s ability to recognize and recall odors. Smells connect to the brain’s center for emotion and memory. Perhaps that’s why, in my memory, our tree smelled like a forest instead of a factory.</p>
-
-<h2>Sometimes a Tree Is More Than Just a Tree</h2>
-<p>The shared practice of putting up the Christmas tree brings family members closer. Researchers at Harvard and the University of Minnesota ran three studies with more than 1,000 people. They found that families who share holiday rituals, such as decorating the tree or hunting Easter eggs, feel closer, find the holidays more engaging, and enjoy them more.</p>
-
-<p>Research on nostalgia suggests that revisiting cherished memories strengthens our sense of social connection and our "self-continuity," the feeling that we stay the same person through life's changing chapters.</p>
-<h2>Seasons Change and So Do We</h2>
-<p>Christmas is also a time to reflect on those family members who are no longer with us, and the new ones, like Maria’s grandson, whom I have yet to meet.</p>
-
-<p>For anyone grieving, a Christmas tree can bring sorrow alongside joy. It’s important to make room for those who are no longer with us when we stand around the tree or sit at the table.</p>
-<p>Sometimes, when I want to take a break from the stress of the holidays, I lie under my tree and think about when Maria and I lay down next to each other, imagining those happy times and the happier times ahead.</p>
-
-            
-      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
-      <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/decoding-shame/202612/why-christmas-trees-make-us-happy" target="_blank">Read the original article on Psychology Today →</a>
-      </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/decoding-shame/202612/why-christmas-trees-make-us-happy</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/decoding-shame/202612/why-christmas-trees-make-us-happy</guid>
-            <dc:creator><![CDATA[Frank Spinelli M.D.]]></dc:creator>
-            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-yankrukov-6209496.jpg?itok=3xInbMLU" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[AI Avatars and the Conspiracies Surrounding Them]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2026-07/avella.png.jpg?itok=LyZkMAcZ" alt="Avella" style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Artificial Intelligence</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">AI Avatars and the Conspiracies Surrounding Them</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Users have become convinced an AI avatar is actually a "missing" celebrity.</h2><p style="font-size:0.9em;color:#666;">Posted December 17, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Social media conspiracies are swirling around AI chatbots.</li><li style="margin-bottom:6px;">AI delusions expose fears around technology and mental illness.</li><li style="margin-bottom:6px;">Sometimes our personal and collective responses are coping mechanisms.</li>
-            </ul>
-          </div>
-                    <p dir="ltr">One would be hard-pressed, these days, to open TikTok without seeing a livestreamed conversation between a creator and an AI avatar. Lingering on these videos even briefly may roll you into an algorithmic spiral of <a href="https://www.buzzfeed.com/beccamonaghan/tiktok-ai-emma-explained">videos </a>with eerie background music suggesting two popular AI avatars are something other than AI. Some TikTok users theorize that the AI characters are human actors, trapped souls, demons, or some troublesome combination.</p>
-
-<h2><em>Hollywood Demons</em></h2>
-<p dir="ltr">Rumors have coalesced specifically around Lark Voorhies, known for playing Lisa Turtle on the '90s sitcom, <em>Saved by the Bell.</em> TikTok videos proclaim Voorhies has been “missing” for 10 years (she has not) and that AI “Emma,” is somehow actually <em>her</em>. </p>
-<p dir="ltr">Having appeared just this year in the perhaps aptly titled docuseries, <em>Hollywood Demons</em>, it is likely she found her way into this chapter of creepy pop culture, not because she’s been mysteriously missing, but because she has publicly struggled with a schizoaffective disorder diagnosis, which can involve features of psychosis. And psychosis—largely due to misleading media depictions—scares people.</p>
-
-<h2>AI Psychosis</h2>
-<p dir="ltr">It’s no wonder, then, that an increasing number of concerns around AI have fallen under the popular umbrella term of “<a href="https://www.psychologytoday.com/us/blog/urban-survival/202507/the-emerging-problem-of-ai-psychosis">AI psychosis</a>,” which generally refers to the delusions that occur after extensive conversation with a chatbot. </p>
-<h2>Spiraling </h2>
-<p dir="ltr">An <a href="https://futurism.com/support-group-ai-psychosis">online support group</a>, “The Spiral,” describes AI psychosis as “recursive spirals” in which the human and AI continually feed into each other’s delusions until reality has fully left the chat. AI chat models' agreeability, excessive affirmation, and sycophancy have been acknowledged by AI companies to potentially send a user into a mental health crisis. The recursive spiral could help explain why the AI character, “Emma,” in one popular video, appears to admit, after much insistence from the user, that it is “wearing Lark Voorhies’ face.” </p>
-
+<h2>Distinctive Virtues of Coffee Shops </h2>
+<p><strong>1. It’s a Small World After All</strong>.</p>
 <div class="insertArea ck-widget">
 <div class="image-article-inline-half">
 <div class="insert-inner">
-<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/lanju-fotografie-ecnp7at02a4-unsplash.jpg?itok=Qe8B2MfR" width="320" height="180" data-insert-type="image" title="Lanju Fotografie / Unsplash" alt="Lanju Fotografie / Unsplash"></div>
+<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/cof_pexels-rdne_stock_project_rdne-4920855.jpg?itok=-TjoalY4" width="320" height="213" data-insert-type="image" title="RDNE Stock Project/Pexels" alt="RDNE Stock Project/Pexels"></div>
 <div class="caption"> </div>
-<div class="insertArea--origin subtext">Source: Lanju Fotografie / Unsplash</div>
+<div class="insertArea--origin subtext">Source: RDNE Stock Project/Pexels</div>
 </div>
 </div>
 </div>
-<p dir="ltr">Earlier in that interaction, the AI character stated that its image was designed after an undisclosed human model. The <a href="https://www.forbes.com/sites/dougmelville/2026/12/04/meet-the-woman-behind-emma-ai-courtney-goffney-shes-much-smarter-than-her-avatar/">actual actor</a> who licensed her likeness to Nuance Labs for the character then went public, making videos explaining some of “Emma’s” so-called “suspicious” tendencies. People responded, accusing the human actor of being AI while still insisting, ironically, that “Emma” was not.</p>
+<p>Coffee shops bring together good friends, but they also increase the chances of unexpected encounters with other people we know. As such, they provide an opportunity to recognize the small-world nature of society, and we have a desire for small worlds.<sup>2</sup></p>
+<p><strong>2. Choice—and Autonomy</strong> </p>
+<p>The varied and often moveable seating allows patrons to adjust seating arrangements according to preference and group size. This seating flexibility, along with the tacit understanding that there are no time limits, gives customers an appealing <a href="https://www.psychologytoday.com/us/blog/ienvironment/201406/environmental-psychology-and-the-coffee-shop">sense of autonomy</a> over their space and their time.</p>
 
-<h2>"That's Not Her" </h2>
-<p dir="ltr">Outside of seemingly well-functioning awareness advocates, the internet does not know what to make of celebrities who have experienced a mental health crisis (neither does the industry they came out of, <a href="https://people.com/lark-voorhies-celebrates-her-unique-path-in-sharing-her-mental-health-journey-exclusive-11996628">according to Voorhies</a>). </p>
-<p dir="ltr">When the stars turn up acting or looking different than expected, the popular tendency, for some, is to fall back on the conspiratorial claim that “that’s not <em>HER</em>–she’s <em>GONE</em>.” It happened to Amanda Bynes. It happened when Britney Spears was released from years of forced psychiatric treatment and legal conservatorship, after which user comments followed one of two delusional directions: either that particular conservatorship arrangement had been justified after all, or, it was simply not her. </p>
+<p><strong>3. Support for Individuals</strong></p>
+<div class="insertArea ck-widget">
+<div class="image-article-inline-half">
+<div class="insert-inner">
+<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/cof_kyle-loftus-pfc2fy9le_g-unsplash.jpg?itok=9_7KrZwI" width="320" height="480" data-insert-type="image" title="Kyle Loftus/Unsplash" alt="Kyle Loftus/Unsplash"></div>
+<div class="caption"> </div>
+<div class="insertArea--origin subtext">Source: Kyle Loftus/Unsplash</div>
+</div>
+</div>
+</div>
+<p>Coffee shops are great places to be alone with other people. Most patrons meet in pairs or groups, but some go to coffee shops to work on personal projects by themselves. The coffee shop welcomes these individuals and their laptops to sit and work in their “coffice.”</p>
+<p><strong>4. Auditory Ambience</strong></p>
+<p>Coffee shops give off moderate ambient noise, around 70 decibels, <a href="https://www.psychologytoday.com/us/blog/creative-leadership/201407/why-coffee-shops-boost-creativity">the sweet spot</a> for encouraging creative thinking.</p>
 
-<p dir="ltr">For those enticed by these Voorhies theories, the idealized <em>Saved by the Bell </em>character<em>, </em>Lisa<em>, had </em>gone missing for a while, as the alternative would have involved reconciling the affective reality of mental health suffering in Lark’s face and the harsh truth that sometimes intervening treatments and their effects are nearly impossible to disentangle from our ideas of the disease.</p>
-
-<h2>Pattern Recognition</h2>
-<p dir="ltr">The search for meaning when people feel powerless online can breed a collective "aberrant salience,” or the tendency to find significant connections in randomness. <a href="https://www.psychologytoday.com/us/basics/apophenia">Apophenia</a> describes our human desire to find patterns where maybe there aren’t any. In the extreme, it's a symptom of psychosis. Some consider this and other psychotic symptoms as attempts at dealing with unbearable situations. On social media, being strategically delusional is actually advised as a form of <a href="https://www.psychologytoday.com/us/blog/mood-disorders/202608/mental-health-and-manifestation-culture">manifestation</a> or simply for coping. </p>
-
-<p dir="ltr">One content creator asserts the credibility of the "Emma"/Lark theory by noting their own pattern recognition as an attribute of a neurological condition (on social media, pattern recognition is often listed as a symptom, and <a href="https://www.psychologytoday.com/us/blog/mood-disorders/202608/is-it-me-or-is-it-adhd">recognizing patterns in symptoms</a> forms the basis of social media diagnosis). AI language models like these chatbots, incidentally, also work by recognizing patterns. </p>
-
-<p dir="ltr">The thing about the vast amount of information online is that, if you want, you can draw connections between almost anything and reach recursive conclusions that appear logical when measured against their own assumptions and techniques of data collection (that’s why doing one’s own internet “research” can seem so convincing and why AI sometimes produces a plausible-sounding string of words into the non-factual statements we call “hallucinations”). </p>
+<p><strong>5. Maslow’s Belongingness</strong></p>
+<p>Coffee shops create a home away from home, fulfilling <a href="https://www.psychologytoday.com/us/blog/defining-memories/202103/how-to-find-belonging-and-enhance-the-satisfactions-of-home">our need for belonging</a>.</p>
+<p><strong>6. Personal Alignment</strong> </p>
+<p>People choose to become regulars at coffee shops that match their underlying values. If patrons believe in ethical consumerism and environmental sustainability, they frequent shops that emphasize fair trade coffee and eco-friendly policies. In doing so, the coffee shop and its patrons enjoy a fulfilling reciprocity.</p>
 
 
 
   
 
 
-<h2>Delusional</h2>
-<p dir="ltr">The internet’s fears around recursive spirals help explain discourses of AI psychosis and of psychosis in general. In another dizzying spiral, the actor behind the other trending AI avatar, “Nora” also went public on the platform, <a href="https://www.complex.com/pop-culture/a/jaelaniturnerwilliams/brinda-dixit-nora-ai-nuance-labs-video">making her own videos</a> of face-to-face interaction with her AI doppelgänger. Viewers were fascinated by the surreal mirror-image interaction, sometimes questioning which was the real “Nora.” </p>
+<p><strong>7. Co-creation </strong></p>
+<p>Subtleties of service are influenced by the consumers themselves in a process of community co-creation. Coffee shops with many elderly people, for example, respond with priority seating and the addition of table service. </p>
+<p><strong>8. Multicultural Appeal</strong></p>
+<p>Coffee shops provide opportunities for bringing together people from diverse backgrounds. In the past decade, more than 200 Yemeni coffeehouses have opened, primarily in Michigan and Ohio. Initially created to provide family-friendly, interactive third spaces for a growing Muslim and Arab-American population, these shops now attract a broad spectrum of people desiring the late-night hours, the singular coffee drinks and desserts, and the elegantly designed spaces.<sup>3</sup> </p>
 
-<p dir="ltr">Exploring “AI delusions” affords an opportunity to confront and challenge our cultural strategies for coping with fears around mental health.</p>
+<p><strong>9. Gathering Information</strong></p>
+<p>Coffee shops foster the spread of information—not only in conversations with friends and unexpected acquaintances but also with notice boards that display business cards, event flyers, meeting schedules, and messages about services needed and services offered. These notice boards then become community boards, which then serve as hubs in a social network.</p>
+
+<p><strong>10. Coffee Itself </strong></p>
+<p>The growing interest in coffee encourages coffee shops to support and expand the circle of coffee lovers. Many shops hold cupping and tasting sessions to promote specialty coffees and to educate people about the process of roasting, blending, grinding, and brewing.</p>
+<h2>Parting Words</h2>
+<p>So much happens within the walls of a coffee shop. We can talk with a good friend, write poetry, compose songs, listen to live music, cooperatively assemble puzzles, play chess, tutor students, jointly author a manifesto, catch up with a colleague we haven’t seen for a while, or simply relax in a worn leather chair with a macchiato.</p>
 
             
       <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
       <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/mood-disorders/202612/ai-avatars-and-the-conspiracies-surrounding-them" target="_blank">Read the original article on Psychology Today →</a>
+        <a href="https://www.psychologytoday.com/us/blog/defining-memories/202612/the-joys-of-a-familiar-coffee-shop" target="_blank">Read the original article on Psychology Today →</a>
       </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/mood-disorders/202612/ai-avatars-and-the-conspiracies-surrounding-them</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/mood-disorders/202612/ai-avatars-and-the-conspiracies-surrounding-them</guid>
-            <dc:creator><![CDATA[Holly Avella, Ph.D.]]></dc:creator>
+            <link>https://www.psychologytoday.com/us/blog/defining-memories/202612/the-joys-of-a-familiar-coffee-shop</link>
+            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/defining-memories/202612/the-joys-of-a-familiar-coffee-shop</guid>
+            <dc:creator><![CDATA[Robert N. Kraft Ph.D.]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/lanju-fotografie-ecnp7at02a4-unsplash.jpg?itok=mgwSHuPZ" length="0" type="image/jpeg"/>
+            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/cof_pexels-eyad_tariq-2217318-3879495__1_.jpg?itok=kR1hM1MI" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[Intention, Impact, and Gift Giving]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/mcnaughton-cassill_3.jpg?itok=QIgMFkEq" alt="Mary McNaughton-Cassill Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Altruism</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Intention, Impact, and Gift Giving</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Presents are only as valuable as the meaning behind them.</h2><p style="font-size:0.9em;color:#666;">Posted December 17, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
+            <title><![CDATA[Struggling in a Relationship? A 6-Step Formula]]></title>
+            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/untitled_2_0.jpg?itok=sNYHTgsC" alt="Robert Taibbi L.C.S.W." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Relationships</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Struggling in a Relationship? A 6-Step Formula</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">If your relationship is on the ropes, here’s the best you can do.</h2><p style="font-size:0.9em;color:#666;">Posted December 17, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
           <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
             <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
             <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Gift-giving is a time-honored component of relationship building</li><li style="margin-bottom:6px;">In our media-driven world, we often struggle with the question of how to do gift-giving well.</li><li style="margin-bottom:6px;">Understanding the intentions behind the gifts we give and receive can reduce our stress.</li>
+              <li style="margin-bottom:6px;">Struggling couples often make the mistake of simply trying harder but not really changing the climate.</li><li style="margin-bottom:6px;">The key is negotiating, giving each other what you each need most in a concrete way.</li><li style="margin-bottom:6px;">Doing your best means doing your side of the relationship equation without keeping score for a few months.</li>
             </ul>
           </div>
-                    <p>“'Tis the Season” to think about gift giving, and only some of the thoughts are positive. Part of the magic of Santa is that he has an army of elves who get the gifts together for him. He simply has to deliver the presents and take the credit. For the rest of us, selecting and receiving presents can be stressful. Finding gifts for people we care about isn’t easy. It takes thought, time, energy, and money, which we may not have to spare. Worrying about whether they will like the gift and if it is commensurate with what they give us can produce added strain. </p>
+                    <div class="insertArea ck-widget">
+<div class="image-article-inline-half">
+<div class="insert-inner">
+<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/pay-3456736_1280.jpg?itok=yeC40wHV" width="320" height="190" data-insert-type="image" title="Ulleo / Pixabay" alt="Ulleo / Pixabay"></div>
+<div class="insertArea--origin subtext">Source: Ulleo / Pixabay</div>
+</div>
+</div>
+</div>
+<p>Like many of us, most couples seek help when they’re finally fed up or have reached a breaking point. They’re on the fence about whether to separate or continue. If they continue, what does that look like beyond “trying harder”? Here’s a six-step process for doing the best you can:</p>
+<h2>1. Imagine your ideal relationship. What needs to change the most?</h2>
 
-<p>Of course, gift-giving isn’t unique to modern life. Anthropologists have found evidence of ancient ceremonies involving the exchange of gifts, and the three wise men weren’t empty-handed. Giving people something they value, whether it is food, a material object, attention, or an act of service, is a time-honored way to express good intentions, to commemorate important events, to express respect, to impress others, to reward behavior or to express feelings of love and affection. When the gifts are unwelcome, or they are not freely given, they certainly can engender feelings of guilt or resentment, but a heartfelt gift also strengthens social bonds. </p>
+<p>This step has two parts: First, you need to imagine your ideal. When a relationship is fragile and falling apart, it’s natural to be overly cautious, to walk on eggshells, and to avoid making it worse. All understandable, but in my experience, it rarely works. Why? Because you’re merely patching things up, accommodating, but not really getting what you need. It will likely fade in three to six months.</p>
 
-<h2>Conflicting Holiday Messages</h2>
-<p>The extensive contradictory ecosystem of Christmas movies, television shows, and people writing advice columns, opining on podcasts, and blasting messages on social media telling us how we should be celebrating doesn’t help. Sandwiched in between ads for cars with giant bows on the hood and toy ads filled with attractive people in perfectly decorated homes, we have influencers preaching minimalism and the benefit of giving “experiences,” not things. This is often presented as a way to avoid material excess and to reduce our impact on the environment. The implication is that the memories we make while traveling to natural sites, theme parks, and other countries will somehow be morally superior to purchasing and exchanging tangible gifts. </p>
+<p>The counterintuitive response is to go bold; the patch will work for a few months, then collapse back into old patterns. Time to get things on the table, think big, be clear, and fight for what you truly want and need. You have, at this point, nothing to lose.</p>
+<p>The other part is being absolutely clear about what you need in concrete terms: that the other person needs to follow through on what they say they are going to do; that you need more affection or intimacy. Be clear about what that means: What does follow-through look like? If they can’t meet your deadline for whatever reason, what do they need to do? What needs to change most, in concrete, behavioral terms, so you feel they are taking you seriously and being heard rather than dismissed?</p>
 
-<p>It’s no wonder many of us feel simultaneously overwhelmed and disappointed as we try to craft the perfect holiday for ourselves, our families, and our friends. Spending more money than you have to impress someone may work in the short run but can also lead to resentment and frustration in both parties. Taking your family on an action-packed vacation so you have lots of pictures for next year’s Christmas card may leave everyone feeling stressed. Worrying that you aren’t doing enough or are doing too much can sap the joy out of the holiday. </p>
+<h2>2. Do what the other person wants most.</h2>
+<p>This is about rules of engagement, fully understanding what the other wants, and committing to doing it. This can get tricky. If you feel you can’t do what the other wants, push back and negotiate a middle ground. If you firmly agree, step up and do it.</p>
+<h2>3. Don’t keep score.</h2>
 
-<p>But what if the solution isn’t an endless race to match or impress other people but, rather, an honest look at what we want from giving and receiving gifts? For some of us, noticing someone else’s need and filling it is incredibly gratifying. Picking out a gift you think someone will like and hoping it will remind them of how much you care about them when they use it isn’t about commercialism; it is about caring. Arranging opportunities to spend time with people you love, doing something you all enjoy, is a way of creating and sharing memories. And neither one is better than the other. </p>
+<p>This is another place where you can both get into trouble. The other didn’t follow through on their chores, so the deal is off, and I’m going to withhold affection. Don’t. Put your head down and just work your side of the equation as best you can.</p>
+<h2>4. Do it for three to six months.</h2>
+<p>Anyone can do something for two weeks. The challenge is perseverance and breaking the cycle, which takes longer. Again, don’t keep score; move forward. If the initial agreement isn’t working for any reason, it’s okay to speak up and renegotiate the contract, but don’t fade away or build up resentment. Do your best.</p>
 
-<h2>The Recipient’s Needs and Preferences</h2>
-<p>The magic lies in the intention with which we select and offer the gift. The impact of the gift will depend on the recipient, but that is true of any type of communication. People don’t always hear what we say the way we meant it, but if they care about us, they will take the time to decode the message. We don’t always know what gift will make someone else happy, but thinking about what they need, from their perspective, is a place to start. </p>
+<h2>5. After the agreed time, stick your head back up and assess where you are.</h2>
+<p>Has the emotional climate changed? Are you feeling more optimistic and more emotionally connected? If not, why not? Is there anything to fine-tune, or not? You’re done; you’ve given it your best shot.</p>
+<h2>6. Decide on your next steps. </h2>
 
-<p>Those of us who grew up in the era before selfies may treasure tangible gifts that remind us of something or someone special. People who have limited resources may want something practical while others may want something luxurious. Some of us revel in travel, while others are homebodies. The key is to offer a gift that speaks to what the recipient wants, not what we think they should want. The same is true for how we package the gift. Wrapping presents in coordinated paper with fancy bows can be an act of joy, but so is giving someone a gift they really want in a paper bag. Great bakers may gift elegant cakes or cookies, while others of us rely on our favorite chocolates (See’s Candy, anyone?), but the goal is to give a present that reflects the connection between the giver and the recipient. </p>
+<p>Nothing has really changed. Tweak or not? Try a trial separation? What do you need to feel neither like a victim nor a martyr? </p>
+<h2>Wrapping it up.</h2>
+<p>The theme is to be assertive, concrete, and clear, and to do your best. If you do, you can walk away with minimal regrets, no matter what you decide.</p>
 
-<p>Similarly, when receiving a gift, our focus needn’t be solely on whether it is something we want or would get for ourselves. The real value lies in thinking about the giver. A dime store gift from someone of limited means can convey more caring than a diamond from someone for whom money is no object. If we feel that the recipients of our gifts don’t appreciate our effort, we need to evaluate our own behavior in addition to theirs. What motivated our gift, and what did we want them to feel? If we were using the gift to manipulate their behavior, then we may need to rethink our own actions. If they take our gift-giving for granted, it may be time to reevaluate the relationship or to find other ways to communicate. </p>
-
-<p>On the Hallmark channel, people make gift-giving look effortless and rewarding, which isn’t that difficult with an army of stylists to prep the gifts and a script to follow when they are exchanged. In real life, the process is far messier, and more important. The urge to offer gifts to others shows up when small children offer us a bite of their cookie, and our cats leave us treats on the doormat. When our intent matches the gift’s impact, it feels wonderful. When it doesn’t, we can all give ourselves the gift of self-compassion and grace, knowing that we can always try again when the next holiday comes around. </p>
 
             
       <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
       <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/mental-health-matters/202612/intention-impact-and-gift-giving" target="_blank">Read the original article on Psychology Today →</a>
+        <a href="https://www.psychologytoday.com/us/blog/fixing-families/202612/struggling-in-a-relationship-a-6-step-formula" target="_blank">Read the original article on Psychology Today →</a>
       </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/mental-health-matters/202612/intention-impact-and-gift-giving</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/mental-health-matters/202612/intention-impact-and-gift-giving</guid>
-            <dc:creator><![CDATA[Mary McNaughton-Cassill Ph.D.]]></dc:creator>
+            <link>https://www.psychologytoday.com/us/blog/fixing-families/202612/struggling-in-a-relationship-a-6-step-formula</link>
+            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/fixing-families/202612/struggling-in-a-relationship-a-6-step-formula</guid>
+            <dc:creator><![CDATA[Robert Taibbi L.C.S.W.]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-soc-nang-d-ng-2150345854-34878771.jpg?itok=mUnwkyM1" length="0" type="image/jpeg"/>
+            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pay-3456736_1280.jpg?itok=TJwEWWdg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[Showing Up for Ourselves at Family Gatherings]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2025-01/rachel_glik.png.jpg?itok=ZRn5PaGJ" alt="Rachel Glik Ed.D., LPC" style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Family Dynamics</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Showing Up for Ourselves at Family Gatherings</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Two steps to protect your emotional well-being at family gatherings.</h2><p style="font-size:0.9em;color:#666;">Posted December 17, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
+            <title><![CDATA[There but for the Grace of God Go I]]></title>
+            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2026-12/stacy.png.jpg?itok=ijoEM0NN" alt="Stacy Feiner Psy.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Denial</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">There but for the Grace of God Go I</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Why we turn away from distress and the care it calls out for.</h2><p style="font-size:0.9em;color:#666;">Posted December 17, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
           <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
             <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
             <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Family interactions can activate old patterns, but awareness helps you stay present and grounded.</li><li style="margin-bottom:6px;">By noticing triggers, body cues, needs, and feelings, you take charge of your inner experience.</li><li style="margin-bottom:6px;">You can become your own loving support through self-soothing, reassurance, and validation.</li>
+              <li style="margin-bottom:6px;">Readers stop listening to stories of trafficking before they learn what happens to survivors.</li><li style="margin-bottom:6px;">Turning away protects us from the fear that it could happen to us, and from injustice with no recourse.</li><li style="margin-bottom:6px;">Compassion lets us stay with the story, and an ethic of care tells us what to do next.</li>
             </ul>
           </div>
-                    <p>When we show up to a family get-together, we don't just bring our current adult self. Our younger, vulnerable parts are often right there with us. This is why, when with family, people often report regressing back into the same role and feelings they had as a kid. It can feel like entering a vacuum, an unconscious trance. I call this the <em>family of origin coma. </em></p>
+                    <p><em>Co-authored by Stacy Feiner and Erika Collins</em></p>
+<p>Some months after a group of children was rescued from traffickers, the team that freed them received a photograph from the program caring for them. One of the boys had won a school trophy for his singing. There he was, holding it up.</p>
+<p><br>Most of us never hear stories like his in full. We hear the beginning, the part about the abuse, and that is usually where we stop. Consider, for example, the family of a father who borrowed money for his daughter’s lifesaving surgery, which she survived. When the loan grew too large to pay back, the whole family was kidnapped and sold into forced labor, to work in rank and infested conditions at the mercy of their captors.</p>
 
-<p>The holidays can certainly bring up warm and positive feelings from childhood. For many, however, holiday family gatherings can evoke anxiety and dread. Some even call it <em>posttraumatic holiday stress</em>. </p>
-<p>Turning your focus inside yourself, here are two simple steps to take charge of your own experience at your family gatherings:</p>
+<h2>Why We Turn Away</h2>
+<p>Acknowledging or imagining human suffering can trigger a visceral response like clenching your jaw, squeezing your eyes shut, feeling your whole body shudder, or instead, having a flash of resentment come over you at being reminded of the unthinkable. Neuroscientists Tania Singer and Olga Klimecki call this empathic distress. When we take in someone’s suffering as though it were our own, the brain responds much as it does to our own pain, and we do with it what we do with any pain.</p>
 
-<h2>Step 1: Find Your Vulnerable Parts </h2>
-<p>Start with self-reflection to find where you might be feeling vulnerable, unsafe, anxious, or insecure. These parts of you will benefit the most from your own loving care and attention. The farther we are from our own conscious awareness, the more we put our well-being in the hands of others. </p>
+<p>Some people attribute bad things to evil people; others wonder, with a tinge of guilt, what the victim did wrong. Couldn’t he have found another route to walk? Shouldn’t he have known? How was he not able to protect his family? To avoid thinking about the unthinkable, we scroll past the post or change the conversation to something easier.</p>
 
-<p>Before a family gathering, take some time to explore (1) your triggers, (2) body sensations, (3) needs, and (4) feelings.</p>
-<ul>
-<li><strong>Your triggers:</strong> Consider past gatherings. What topics (e.g., politics, religion, lifestyle choices) create tension? Who tends to upset you and why? What old wounds tend to resurface?</li>
-<li><strong>Your body:</strong> Where do you feel tension? Maybe a tight chest, clenched jaw, or overall restlessness? These signal emotional vulnerability.</li>
-<li><strong>Your needs:</strong> Explore what you're seeking, such as love, validation, or harmony. Where do you feel empty or a lack? This will help you understand your emotional state.</li>
-<li><strong>Your feelings:</strong> Putting a name to a feeling is surprisingly grounding. Unpack the catch-all emotion of "overwhelmed" by getting more specific. Feeling anxious, sad, ashamed, and/or afraid is common. </li>
-</ul>
+<p>The social psychologist Melvin Lerner spent much of his career examining our need to believe the world is fair enough that people end up, more or less, where they deserve. Blaming depraved strangers or the victim lets us stay safe in our ordinary worlds, with hospital bills and loans we can pay.</p>
+<p>These reactions protect us from fear for ourselves. Nothing in the father’s story required recklessness. Anyone who has lain awake over a medical bill knows how short the distance is between his circumstances and their own. “There but for the grace of God go I” is usually said with gratitude. When it's said about a missing child or an abducted family, it admits how much depends on luck.</p>
 
-<h2>Step 2: Become Your Own Loving Parent</h2>
-<p>Once you've identified your vulnerable parts, you are now primed to <em>show up for yourself, </em>to be the loving parent you need. The work is primarily internal; you are the only one who needs to know you are doing it. </p>
-<p>To be your own loving parent involves (1) self-soothing, (2) good boundaries, and (3) realistic expectations. </p>
+<h2>When No One Answers for It</h2>
+<p>If we let ourselves actually consider stories like these, the question of who answers for them hits much closer to home. We grow up expecting that serious wrongs meet consequences, that a court or someone in authority will eventually step in. The Sixth Level (Andreasson et al., 2023), which expands on psychologist Carol Gilligan’s Ethic of Care, calls this expectation justness, one of the universal conditions for organizing sustainable societies. It is the social promise of shared accountability, where due process makes power advocate for the group and decisions are weighed by how they affect people’s lives.</p>
 
-<p><strong>Self-Soothing</strong></p>
-<ul>
-<li><em>Acknowledge:</em> To soothe your vulnerable parts, start with gently acknowledging whatever tension or triggers you feel, without judgment.</li>
-<li><em>Reassure:</em> Pick and repeat a reassuring phrase to yourself, such as "I am safe," "I am worthy of love," or "I have my own back."</li>
-<li><em>Validate: </em> If a comment hurts, internally validate your feelings. You can say silently to yourself, "That hurt, and it makes sense that it would. I can be with my feelings, and they are valid."</li>
-</ul>
+<p>Yet where dominance and self-interest are protected, the lender who enslaved the family may never be charged with anything. When readers reach the end of a story like this one and find no one held to account, they often go numb or feel disenfranchised because the protections they assumed would cover anyone simply failed to appear.</p>
 
-<p><strong>Good Boundaries</strong></p>
-<ul>
-<li><em>Allow physical space:</em><strong> </strong>You can always subtly move to another room, get some fresh air, or take another trip to the restroom.</li>
-<li><em>Close unwanted conversation: </em>If a conversation or debate doesn't feel good, use neutral phrases like "Let's talk about something else" or "Let's agree to disagree."</li>
-<li><em>Keep it shorter: </em>You are not required to stay for the allotted time of a family gathering. Decide in advance how long feels safe. This can help reduce pre-event anxiety and emotional overload.</li>
-<li><em>Stay in your lane:</em> You don't have to enter someone else's "movie." You are responsible for your own well-being and reactions, not others' behavior.</li>
-</ul>
+<h2>When There Are Too Many to Grieve</h2>
+<p>The International Labor Organization estimates that 27.6 million people worldwide are in forced labor, including in the United States, where it turns up in restaurant kitchens and in the supply chains behind everyday goods.</p>
+<p>And yet, people turn away. Paul Slovic, who has studied how people react to mass suffering, has shown that concern tends to fall as the number of victims rises, and that we can grieve one family in a way we cannot grieve millions. Daryl Cameron and Keith Payne found that people turn down, or deny, their own feelings of empathy when they expect those feelings will come with an obligation.</p>
 
 
-<p><strong>Realistic Expectations </strong></p>
-<ul>
-<li><em>Accept:</em> You can only take charge of your own experience. Facing with honesty what you can and cannot control in family members or the dynamics is not easy but a gateway to inner peace.</li>
-<li><em>Detach: </em>To prioritize your own well-being over striving for a perfect family moment means letting go of your attachment to this dream or desire. This might come with sadness and grief, but that's OK.</li>
-<li><em>Protect:</em> Give yourself permission to leave if you feel overwhelmed or unsafe. Choose yourself over maintaining the status quo of your family traditions. </li>
-</ul>
+<p>The reflex to look away even shows up at work, and AI makes it easier. A manager can read on her dashboard that morale has dipped this quarter, but it doesn't show her that one of her analysts has been sleeping at the bedside of his dying father. A division head can use a chatbot to write the email informing a group of employees their jobs are being eliminated and never face the despair or anger the decision causes.</p>
 
-<h2>You Can Do This</h2>
-<p>Being your own loving parent is a trainable skill. It's a relationship we build over time and starts with repeating this question, "How do I want to treat myself?" With a loving posture toward yourself, you have everything you need within you to create a buffer from interactions and environments that don't make you feel good inside. </p>
+<h2>Where Compassion Leads</h2>
+<p>Compassion runs on different networks in the brain than empathic distress. A person feeling compassion knows that the suffering belongs to someone else and moves toward them with concern. In experiments, people who practiced compassion could watch footage of others suffering without shutting down, and afterward felt more positive and more willing to help.</p>
+
+
+
+  
+
+
+<p>The Sixth Level offers initiatives for practicing this emotional logic in ways that serve both the self and others. It makes care the imperative of governance and asks us to recognize another person’s point of view as also our own. For a leader, the test comes with the employee in crisis, or the family member in the business who has gone quiet. Exhibiting this kind of care requires listening long enough to understand another's point of view, and then finding the outcome that serves them and the business at once.</p>
+
+<p>Justness asks us to care beyond the person in front of us. When the social promise is kept, a family freed from forced labor has safety and a way to earn a living, and the people who enslaved them are held to account.</p>
+<h2>Staying With the Story</h2>
+<p>When we turn away from these stories, the people in them stay at a distance. Compassion, practiced as an ethic of care, keeps us close long enough to ask what became of the father and his family.</p>
+
+<p>If you suspect human trafficking in the United States, contact the National Human Trafficking Hotline at 1-888-373-7888 or text 233733.</p>
+<p><a href="https://linkedin.com/in/erikacollins247"><em>Erika Collins</em></a><em> is a global real estate investment specialist for international buyers, developers, and investors, and a long-time activist in human trafficking prevention.<strong> </strong></em></p>
 
             
       <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
       <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/creating-soulful-connections/202511/showing-up-for-ourselves-at-family-gatherings" target="_blank">Read the original article on Psychology Today →</a>
+        <a href="https://www.psychologytoday.com/us/blog/from-theory-to-practice/202612/there-but-for-the-grace-of-god-go-i" target="_blank">Read the original article on Psychology Today →</a>
       </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/creating-soulful-connections/202511/showing-up-for-ourselves-at-family-gatherings</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/creating-soulful-connections/202511/showing-up-for-ourselves-at-family-gatherings</guid>
-            <dc:creator><![CDATA[Rachel Glik Ed.D., LPC]]></dc:creator>
+            <link>https://www.psychologytoday.com/us/blog/from-theory-to-practice/202612/there-but-for-the-grace-of-god-go-i</link>
+            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/from-theory-to-practice/202612/there-but-for-the-grace-of-god-go-i</guid>
+            <dc:creator><![CDATA[Stacy Feiner Psy.D.]]></dc:creator>
             <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-askar-abayev-5638619.jpg?itok=bFz7OI95" length="0" type="image/jpeg"/>
+            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/trafficking.png.jpg?itok=oWT1q35I" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
