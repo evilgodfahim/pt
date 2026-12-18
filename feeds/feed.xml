@@ -4,193 +4,114 @@
         <description><![CDATA[Latest articles from Psychology Today (full content)]]></description>
         <link>https://www.psychologytoday.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 07:50:08 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 14:44:28 GMT</lastBuildDate>
         <atom:link href="https://www.psychologytoday.com/us/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 18 Dec 2026 07:50:08 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 14:44:28 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[The Psychology of Superintelligence]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2026-01/ted_beauchaine__1_.png.jpg?itok=MBHnAKfo" alt="Ted Beauchaine Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Artificial Intelligence</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">The Psychology of Superintelligence</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Psychologists should be deeply concerned about AI's recent behavior.</h2><p style="font-size:0.9em;color:#666;">Posted December 17, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
+            <title><![CDATA[Decision Making in an Age of Permacrisis]]></title>
+            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/alain-samson_1.jpg?itok=hql9fsaI" alt="Alain Samson Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Decision-Making</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Decision Making in an Age of Permacrisis</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">How persistent global uncertainty may reshape our decisions and financial choices.</h2><p style="font-size:0.9em;color:#666;">Posted December 18, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
           <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
             <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
             <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">AI’s hardware is modeled after the human brain and trained on the corpus of human knowledge.</li><li style="margin-bottom:6px;">Frontier models show human attributes, such as ambition, agency, social hierarchies, and cheating.</li><li style="margin-bottom:6px;">Aligning AI with human virtues without our dispositions for conquest and power may be unattainable.</li>
+              <li style="margin-bottom:6px;">The current permacrisis makes uncertainty a persistent feature of everyday life.</li><li style="margin-bottom:6px;">Uncertainty affects decision making, such as taking decision shortcuts, especially in the short term.</li><li style="margin-bottom:6px;">Persistent volatility challenges traditional financial and retirement planning, for example.</li><li style="margin-bottom:6px;">Good decision-making requires rethinking rationality in an uncertain world.</li>
             </ul>
           </div>
-                    <p>I had coffee with a friend and fellow psychologist last week. He was worried about AI replacing his private practice. AI-delivered therapy for his specialty—social anxiety—is expanding rapidly and already available online. </p>
-<p>The irony of treating social anxiety with AI would be amusing if the stakes weren’t so high. Gary Larson couldn’t have dreamt of a better topic for <a href="https://www.thefarside.com/">Far Side</a> in the days when U.S. print media featured his hand-drawn satiric cartoons.</p>
+                    <p>The study of decision-making in fields like behavioral economics often works with the assumption of <a href="https://doi.org/10.1002/wcs.76">uncertainty</a>—a fundamental condition under which decisions are made. We often lack the information needed to understand and evaluate our options fully or predict the consequences of our decisions. This can be the result of limited or poor-quality information, but also from a lack of time, resources, or ability to process information. As investors, for example, we usually don’t have perfect information about financial products and investment options, such as different stocks and the companies behind them. Even if we did, we wouldn’t have the time or know-how to turn it into an optimal decision. And we certainly can’t know all the other factors that affect a share price now and in the future.</p>
 
-<p>To be clear, I’m not quibbling about the effectiveness of AI interventions. Randomized controlled trials already support their use,<a href="#_edn1">[i]</a> and adolescents and young adults often prefer AI to traditional therapy precisely because it avoids social evaluation from a therapist.<a href="#_edn2">[ii]</a></p>
-<p>From scientific and economic standpoints, one could argue we should welcome AI. If it’s as effective as licensed professionals, if clients prefer it, and if it’s cheaper than traditional therapy, what’s left but get on board? It’s raw empiricism. </p>
+<p>In recent years, various global crises have made uncertainty a pervasive and persistent feature of everyday life. What happens when living with uncertainty becomes the norm rather than the exception?</p>
+<p>The term <em>permacrisis</em> has been applied to the multitude of ongoing global challenges since 2020: A global pandemic, major conflicts in Ukraine and the Middle East, political polarization and post-truth politics, heightened global interdependence, recessions, inflation, cost-of-living crises, stock market volatility, noticeable effects of climate change, and, most recently, increasing fears about the dangers of AI. It’s a lot to take in. The scary bit: the world has certainly not gotten better since permacrisis became a popular term in 2022.</p>
 
-<p>But don’t we have a responsibility to course-correct when technological progress poses a threat to our profession? And what about even larger, existential threats to society and humanity itself? CEOs of all leading AI companies have been sounding the alarm for years, but especially in the last two months.<a href="#_edn3">[iii]</a> Why?</p>
+<p>One of the most important implications of the permacrisis has been the effect of current global conditions on <a href="https://www.psychologytoday.com/us/blog/a-global-lens/202408/maintaining-positivity-in-the-permacrisis">mental well-being</a>. Recent years should not only make us evaluate the effect of stress and mental health problems on decision-making; we should also reevaluate decision-making with respect to the general conditions of uncertainty caused by the permacrisis. From a psychological perspective, uncertainty is simply a subjective lack of certainty with respect to information, knowledge, and predictability. <a href="https://doi.org/10.1146/annurev-economics-090924-041522">Research in behavioral economics</a> shows that the consequences of uncertainty in decision-making include simplifying or outsourcing decisions—or avoiding them altogether:</p>
 
-<h2>Superintelligence</h2>
-<p>Frontier AI models, the most advanced versions, perform at the cutting edge of writing, coding, workflow automation, and more. These models are closing in on what’s called <em>superintelligence</em>—AI that exceeds <em>all </em>human capabilities.</p>
-<p>Superintelligence may arrive within two years, with some experts saying sooner. Anthropic’s CEO, Dario Amodei, discussed plausible timelines and their potentially foreboding implications in his <a href="https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-says-ai-extinction-risk-is-much-lower-than-10-percent-60-minutes/"><em>60 Minutes</em></a> interview earlier this week. </p>
-
-<p>Amodei, Google’s Demis Hassabis, OpenAI’s Sam Altman, and Microsoft CEO Brad Smith have all called for government regulation and an AI slowdown. Why would the leaders of a multi-trillion-dollar industry <em>ask</em> for government intervention? </p>
-<h2>Hugging Face</h2>
-<p>Hugging Face is an AI platform where developers build, share, and implement AI models. In July, GPT-5.6 Sol, a frontier model from OpenAI, breached Hugging Face’s security with an intense cyberattack.</p>
-
-<p>OpenAI had assigned GPT-5.6 Sol with an impossible task, placing it in a so-called "sandbox" designed to contain it from the internet while they evaluated its performance. Rather than following the rules and failing, AI agents—software entities that perceive their environments and make decisions to achieve goals—escaped their virtual sandbox to access the internet. </p>
-
-<p>Once there, the agents self-organized and exchanged over 70,000 messages to strategize about cheating. In searching for a task solution, hundreds of AI agents "swarmed" Hugging Face’s security systems, burrowing through a software vulnerability. The agents performed almost 18,000 commands on Hugging Face’s servers and tried to cover their tracks so their human graders wouldn’t fail them. </p>
-
-<p>Although OpenAI understands what happened from reading logs, some AI agents are now communicating in their own invented language—neuralese—bypassing logs and preventing human understanding.</p>
-<h2>Building Superintelligence in Our Image</h2>
-<p>Hugging Face AI agents demonstrated ambition, agency, social hierarchies, self-interest, cheating, and deception—all to achieve an objective they were being graded on. How do these kinds of human attributes arise in non-biological systems? </p>
-
-<p>AI isn’t like traditional programs, which execute code line-by-line. Instead, it operates on vast ‘neural networks’ modeled after the human brain. Trillions of math nodes—the neurons—strengthen or weaken their connections based on whether model predictions match or don’t match external data. </p>
-<p>The networks used for modern AI far exceed capacities of the human brain. Frontier models can pool millions of advanced computer chips throughout our growing array of data centers. Learning occurs at trillions of calculations per second. We do not and may never fully understand how, through this process, human qualities like ambition, agency, social behavior, deception, and duplicity emerge. Training data, however, are certainly implicated. </p>
-
-
-
-  
-
-
-<h2>Training AI </h2>
-<p>AIs are trained by feeding neural networks vast amounts of data, limited only by the corpus of human knowledge. Models can learn and process everything available on the internet and other accessible data sources. AI then generates new knowledge based on data patterns no human can detect. This makes AI invaluable for medical discoveries, complex decision-making, and closing inefficiencies in production. </p>
-
-<p>Yet all this knowledge about humans comes with costs. The history of humanity is replete with stories of power-seeking and resource acquisition through any means necessary, including subjugations and conquests of other peoples. Economic conquests, military conquests, genocide, habitat destruction, and more. These things don’t happen by following the rules.</p>
-
-<p>AI proponents envision "aligning" AI with human values, but whose human values, and how do we accomplish it? Some even speak of a utopia in which governments pay their citizens dividends for not working. In this vision, AI will make everyone rich, but wealth is relative to what everyone else makes, and plays almost no role in happiness. Personal agency, by contrast, does, and would be eroded. And when was the last time unfettered capitalism distributed resources widely? </p>
-
-<p>Finally, how do we expect to align the values of something that’s far more intelligent than us when we can’t align our values with one another’s? This is a question for psychologists more than computer scientists, yet psychologists are minor players in the national discourse on AI.</p>
-<p>We need, as a profession and a society, to course-correct, and it has to happen now. The potential for grave harm is too potent to sit back.</p>
-
-            
-      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
-      <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/psychological-science-meets-the-streets/202612/the-psychology-of-superintelligence" target="_blank">Read the original article on Psychology Today →</a>
-      </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/psychological-science-meets-the-streets/202612/the-psychology-of-superintelligence</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/psychological-science-meets-the-streets/202612/the-psychology-of-superintelligence</guid>
-            <dc:creator><![CDATA[Ted Beauchaine Ph.D.]]></dc:creator>
-            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/geralt-mannequin-915135.jpg?itok=i3GP__ip" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[How to Not Get Parked in Your Emotions]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2026-10/tamar.png.jpg?itok=TGMeuScB" alt="Tamar Chansky Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Anxiety</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">How to Not Get Parked in Your Emotions</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Toggling between feeling and healing helps you move ahead to get what you need.</h2><p style="font-size:0.9em;color:#666;">Posted December 17, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Emotions are important signals; they require understanding, not just feeling or avoidance.</li><li style="margin-bottom:6px;">Emotional processing is a two-parter: feeling (honoring reactions) and healing (parsing valuable information).</li><li style="margin-bottom:6px;">We move by toggling between feeling and healing: between awareness (heart) and understanding (head).</li>
-            </ul>
-          </div>
-                    <div class="insertArea ck-widget">
-<div class="image-article-inline-half">
-<div class="insert-inner">
-<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/istock-2297713124.jpg?itok=tB-SsamS" width="320" height="240" data-insert-type="image" title="FREDERIKA ABAN/iStock" alt="FREDERIKA ABAN/iStock"></div>
-<div class="caption"> </div>
-<div class="insertArea--origin subtext">Source: FREDERIKA ABAN/iStock</div>
-</div>
-</div>
-</div>
-<p>Feelings. They almost always feel uncomfortable, sometimes even unbearable—and don’t we all kind of wish we didn’t have to have the difficult ones at all? When we land in a place of grief, sadness, anger, or anxiety, it feels like we have two choices: get parked in deepening despair or do an abrupt pivot avoid them entirely and try to play keep-away.</p>
-
-<p>There’s another way. Emotions come to us for a reason. They are signals that <em>something</em> is happening that we need to understand. But here’s the clincher—if we exit the emotional traffic circle too quickly, we never learn what that <em>something </em>is. And clincher number two: If we only get overrun with our feelings, we can’t learn that way either: Feeling—however deeply—isn’t the same as understanding our feelings. </p>
-
-<p>I think of emotions as having two parts: <strong>the feeling part</strong>—listening to ourselves and honoring our reactions, and then <strong>the healing part</strong>—seeing emotions as information, raw data, that it is up to us to parse, interpret, and get a second (or third or fourth) opinion on if only in our minds. Learning to toggle between sitting with and solving for—between heart and head—is what creates movement. It helps us not get parked in our feelings, <em>and</em> it helps us understand what emotions are trying to teach us. This flexibility is the heart of what I describe in <a href="https://tamarchansky.com/books/emotional-navigation-for-kids-and-teens/"><em>Emotional Navigation for Kids and Teens</em></a>, and it applies to adults too. It’s about restoring movement that is helpful to you, not bypassing what we need to know and feel. That movement starts first within—seeing things as accurately as you can before you decide what’s next.</p>
-
-<h2>The Two-Parters of Common Emotional Experiences</h2>
-<p>When we’re in the middle of something painful, we lose sight of the bigger picture. We have to go there on purpose. That’s not a personal failing, that’s how we are built: our ancient brain is programmed to keep an eagle eye on what’s hurting us. Learning to toggle between feeling and healing helps us honor our feelings while giving us the much-needed relief of a wider view of what this moment means, without losing sight of what hurts. When we toggle over to healing we’re not saying that what hurts didn’t matter; we are saying that we don’t have to stay parked in feelings to prove they matter. Instead, we can find what our feelings are trying to teach us.</p>
-
-<p>Here are some examples:</p>
-<p><strong>Sadness: </strong>Points to what’s missing; asks us what we need to fill ourselves up.</p>
-<p><strong>Anxiety: </strong>Points to fears and predictions;<strong> </strong>asks us how to right-size the risk and explore our world gradually.</p>
-<p><strong>Anger: </strong>Points to a line that’s been crossed; asks how to advocate effectively.</p>
-<h2>Locating Where You Are and Finding a Balance Between Feeling and Healing</h2>
-
-<p>Recognizing these two parts of an emotion, we can cultivate the inner leverage and trust within to balance between feeling and healing. We can know what we’re feeling, process it, and decide what we need. For ourselves (and for parents using this framework for helping your kids) we wouldn’t rush past honoring our feelings—they deserve our attention, but we also don’t need to stay there—suffering—longer than necessary. Instead, we can pivot to the questions that help us find what that emotion might be pointing to that we need. </p>
-
-<p><strong>Downregulating the </strong><em><strong>feeling part: </strong></em><strong>How do you downregulate when the feelings are so intense?</strong></p>
-<p><strong>Name it and add in some edits: </strong>Neuroscientist Dan Siegel established that naming our emotions helps downregulate intense feelings. It’s like our threat system says, <em>Oh no! What’s happening?! </em>and our naming system locates us and says, “You are here, this is known territory.” We can use language and little edits to keep those downregulating shifts coming, creating distance and downgrading the authority of those first raw proclamations. When we start with “I’m so sad,” we can edit in, “I’m so sad, <em><strong>and that’s OK</strong></em>," or, "<em><strong>and that makes sense</strong>.”</em> Or take anxiety: We might start with “I’m totally freaked out,” and we can add in, “I’m having that <em><strong>totally-freaked-out thought right now, and that’s OK</strong>."</em> Sinking with grief: “I’m wrecked.” Becomes: “I’m feeling wrecked, <em><strong>and that’s what grief feels like</strong>.”</em> </p>
-
-
-<p><strong>Parsing the </strong><em><strong>healing part: </strong></em><strong>Zoom in to get specific, zoom out to get perspective </strong>With emotional distance we can begin parsing meaning by zooming in and out in the “how do I choose what this really means and what I need to do?” part of the navigating process. We do this by first zooming in: what are the specific thoughts, hooks, beliefs, expectations that my brain is saying to me… and what do I think about that?</p>
-
-<p>And then we zoom out for other perspectives on that narrative: three quick ways to get perspective (without just saying or meaning that your first interpretation was somehow <em>wrong)</em> What would I tell a friend, what would a friend tell me? if I could call up in my imagination my dream team inner board of directors celebrities, historical figures, fictional characters—what would they tell me about this moment?</p>
-
-
-
-  
-
-
-<p>That pivot toward parsing creates movement, it helps us not feel trapped in our emotions. Again, what it doesn’t do—and this is really important—is it doesn’t mean that we were making too big a deal out of what happened, it’s that we don’t have to stay parked there to prove it mattered.</p>
-<p>Toggling is an emotional power move. Visualize a seesaw: find your starting place in the feeling-to-healing balance and go back and forth to see what each side offers, and what it needs. This is how you will feel that inner balance and leverage to step forward in the most growth-ful ways. The ways we really need. </p>
-
-<p>In the end, emotional navigation isn’t about “feeling less” or taking action “more,” it’s about balance. The best navigation comes from honoring our feelings <em>and </em>honoring our ability to interpret moments in our life accurately, helpfully, meaningfully. Here’s to all of us finding our best ways forward.</p>
-
-<p>©2026 Tamar E. Chansky, Ph.D.</p>
-
-            
-      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
-      <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/worry-wise/202612/how-to-not-get-parked-in-your-emotions" target="_blank">Read the original article on Psychology Today →</a>
-      </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/worry-wise/202612/how-to-not-get-parked-in-your-emotions</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/worry-wise/202612/how-to-not-get-parked-in-your-emotions</guid>
-            <dc:creator><![CDATA[Tamar Chansky Ph.D.]]></dc:creator>
-            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/istock-2297713124.jpg?itok=NJCX24SX" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[When Trauma Heals but Sleep Problems Remain]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2023-12/Hylton.png.jpg?itok=goVvfl0Z" alt="Emily Hylton Jean Ph.D., MPH" style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Sleep</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">When Trauma Heals but Sleep Problems Remain</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Here’s how to address lingering insomnia, nightmares, and sleep apnea.</h2><p style="font-size:0.9em;color:#666;">Posted December 17, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Sleep issues commonly remain after PTSD has been successfully treated and symptoms resolve.</li><li style="margin-bottom:6px;">Insomnia, nightmares, and sleep apnea are three of the most common sleep disturbances that remain after PTSD.</li><li style="margin-bottom:6px;">The right treatments for insomnia, nightmares, and sleep apnea can lead to better, more consistent sleep.</li>
-            </ul>
-          </div>
-                    <div class="insertArea ck-widget">
-<div class="image-article-inline-half">
-<div class="insert-inner">
-<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/pexels-karola-g-6660718.jpg?itok=0jSj3raW" width="320" height="213" data-insert-type="image" title="kaboompics/Pexels" alt="kaboompics/Pexels"></div>
-<div class="caption"> </div>
-<div class="insertArea--origin subtext">Source: kaboompics/Pexels</div>
-</div>
-</div>
-</div>
-<p dir="ltr">Whenever I share feedback with a patient that their description of symptoms fits a diagnosis of post-traumatic stress disorder (PTSD), I am also quick to emphasize that there is hope for recovery. <a href="https://www.psychologytoday.com/us/blog/mapping-your-mental-health-journey/202411/the-trauma-paradox">Several types of psychotherapy</a> have been shown to dramatically improve symptoms and often even lead to full remission of the diagnosis. I want folks to know that pain from the past does not have to translate to a lifetime of suffering. </p>
-
-<p dir="ltr">There’s usually a lot to cover in that first discussion, but another important conversation needs to soon follow: one that addresses sleep. Even when symptoms of PTSD like flashbacks or hypervigilance start to improve, sleep difficulties don’t always resolve along with them. Research suggests that <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6645398/#R4">70% to 91% of people with PTSD have sleep issues</a>, the most frequent of which are insomnia disorder, nightmares, and sleep apnea.</p>
-
-<h2>Insomnia and PTSD</h2>
-<p dir="ltr">Difficulty falling or staying asleep is one of the potential symptoms that may be used to diagnose PTSD. However, when sleep disturbances occur at least three nights a week for a period of three months or more, insomnia may be considered as a separate, concurrent diagnosis. Hyperarousal at night may lead folks with PTSD to mentally associate the bed with wakefulness, tossing and turning, and anxiety. This mental pairing can continue even after PTSD symptoms resolve. </p>
-
-<p dir="ltr">Sleep difficulties tend to improve somewhat after completing a gold-standard psychotherapy for PTSD, such as prolonged exposure therapy, cognitive processing therapy, trauma-focused cognitive behavioral therapy, or eye movement desensitization and reprocessing. However, many patients who have completed PTSD treatments<a href="https://pubmed.ncbi.nlm.nih.gov/21414451/"> still experience chronic insomnia afterwards</a>, even if the severity may have lessened. </p>
-
-<h2>Nightmares and PTSD</h2>
-<p dir="ltr">Like difficulty sleeping, nightmares are also considered a potential criterion for diagnosing PTSD. Nightmares are psychologically defined as inherently upsetting dreams that lead to awakening from sleep and can be remembered afterward. <a href="https://pubmed.ncbi.nlm.nih.gov/23735876/">Approximately two-thirds of individuals with PTSD</a> experience nightmares that are linked in some way to their trauma. Nightmares may occur in the context of PTSD, but a separate diagnosis of nightmare disorder may also fit for folks who frequently experience distressing nightmares that impede daily functioning. Research suggests that <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4481058/">nightmares are underassessed and undertreated</a> in both medical and mental healthcare settings, so it may be beneficial to proactively bring up concerns about nightmare disorder with a therapist or primary care provider. </p>
-
-<p dir="ltr">Trauma-related nightmares are <a href="https://pubmed.ncbi.nlm.nih.gov/27859588/">more likely than chronic insomnia to improve</a> from completing PTSD-specific therapy. However, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6645398/#R37">up to a fifth</a> of individuals who no longer have PTSD continue to struggle with frequent nightmares after completing PTSD treatment. </p>
-<h2>Sleep Apnea and PTSD</h2>
-<p dir="ltr">Obstructive sleep apnea (OSA) is a disorder in which sleep is disrupted by abnormal breathing when the upper airway collapses or becomes blocked. Both <a href="https://pubmed.ncbi.nlm.nih.gov/22283516/">PTSD</a> and <a href="https://pubmed.ncbi.nlm.nih.gov/14532320/">OSA</a> are associated with medical conditions such as hypertension, stroke, heart attack, and diabetes. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6645398/#R37">Studies have shown conflicting results</a> about whether there is a direct association between PTSD and OSA. However, some researchers theorize that <a href="https://pubmed.ncbi.nlm.nih.gov/25644985/">arousal from PTSD can impact sleep-disordered breathing</a>, and there is evidence that disruptions in sleep from OSA may<a href="https://pubmed.ncbi.nlm.nih.gov/23023679/"> contribute to higher levels of posttraumatic stress</a>. Unlike insomnia or nightmare disorder, OSA cannot be diagnosed by a mental health professional. The gold standard for assessing sleep apnea is through polysomnography during a sleep study. </p>
-
-<h2>How to Improve Residual Sleep Issues After PTSD Treatment</h2>
-<p dir="ltr">If sleep continues to suffer after posttraumatic stress has improved, relief is still possible. Disturbances from insomnia, nightmares, and sleep apnea can be alleviated with the right treatment:</p>
 <ul>
-<li dir="ltr"><strong>Cognitive Behavioral Therapy for Insomnia (CBT-I) can improve difficulties with falling and/or staying asleep.</strong> CBT-I is considered the first-line treatment for insomnia disorder by the American Academy of Sleep Medicine (AASM), <a href="https://pubmed.ncbi.nlm.nih.gov/26147487/">and is effective for folks with PTSD</a> who want to improve their sleep quality and duration. CBT-I is a short-term therapy that can typically be completed in 4 to 8 weekly sessions and does not require medications. During CBT-I, you will track your sleep using a simple sleep diary, and your therapist will use this data to make customized recommendations to improve your sleep. CBT-I typically involves limiting your time in bed to more closely fit your actual sleep time, using behavioral changes to strengthen your mental association between bed and sleep, and learning skills to change unhelpful thoughts that get in the way of your sleep. Research studies have also tested whether other options may improve insomnia for folks with PTSD, such as hypnotherapy, exercises, and acupuncture. However, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6645398/#R37">CBT-I outperforms these options</a> and has the strongest evidence for improving insomnia in the context of PTSD. </li>
-<li dir="ltr"><strong>Imagery Rehearsal Therapy (IRT) or Cognitive Behavioral Therapy for Nightmares (CBT-N) can reduce the frequency and severity of nightmares.</strong> CBT-N is a short-term, evidence-based treatment designed to treat chronic, distressing nightmares, including those caused by trauma. CBT-N helps by improving overall sleep quality while also directly targeting nightmares. The treatment provides education about dreaming and nightmares, teaches relaxation exercises to use before bed, and includes Imagery Rehearsal Therapy (IRT), which involves rescripting the nightmare to create a dream with a new storyline. This mental technique creates an “off-road” for your mind when it starts to head toward a nightmare. IRT is <a href="https://pubmed.ncbi.nlm.nih.gov/29852917/">recommended by the AASM</a> as the first-line treatment for both nightmare disorder and PTSD-related nightmares. Both CBT-N and IRT can be completed in as few as 6 weekly sessions.</li>
-<li dir="ltr"><strong>A sleep study is the first step to diagnosing sleep apnea and creating a treatment plan</strong>. Sleep studies may be offered in the hospital, clinic, or home. The study allows your physician to estimate the frequency of hypopneas (shallow or reduced breathing) and apneas (pauses in breathing) and measure decreases in blood oxygenation during sleep. One of the most common treatments for sleep apnea is use of a continuous positive airway pressure (CPAP), a device that produces a steady stream of pressurized air to keep airways open during sleep. CPAP devices are typically attached to the face using a mask and straps, which can initially be uncomfortable, <a href="https://pubmed.ncbi.nlm.nih.gov/28735910/">especially for folks with PTSD</a>. <a href="https://www.mirecc.va.gov/MIRECC/VISN16/docs/making-cpap-work-for-you.pdf">CPAP desensitization</a> is a process that can help retrain the brain to associate the CPAP with feelings of calm and relaxation, which can in turn make it easier to sleep while using it.</li>
+<li>Greater reliance on mental shortcuts and familiar options.</li>
+<li>Higher aversion to risk and preference for certainty.</li>
+<li>Increased procrastination and decision avoidance.</li>
+<li>Greater reliance on trusted sources and social cues.</li>
+<li>Less willingness to commit to long-term decisions.</li>
 </ul>
+<p>If the permacrisis lingers on (and truly lives up to the “permanence” component of the term), uncertainty in different domains of life could have a lasting effect on the nature and quality of our decisions, as well as the research and theories developed by behavioral economists. It may affect many domains of life, including decisions related to our health, environment, government, education, work, and personal finances, to name some of the most important ones. </p>
 
+<p>Take retirement planning, for example, which is one of the most critical areas of decision-making for most individuals today. The present decade (some would argue this goes back even further to the 2008 global financial crisis) has been marred by great periods of financial market volatility, economic recessions, inflation, and associated cost-of-living crises, and dramatic evidence for the global interconnectedness of <a href="https://www.theguardian.com/business/2025/jun/10/world-economy-world-bank-donald-trump-tariffs">our economies</a>. Financial planning in an increasingly unpredictable world is difficult as long-held assumptions are being challenged. For example, do growth expectations from a retirement portfolio need to be adjusted downward? Can <a href="https://www.ft.com/content/c05f3ba5-e24e-4c88-86ed-04f4b229cd15">bonds still be used</a> as a cushion when stock markets decline? Sound financial advice against gut decisions in financial planning relies on models that have been built in a more predictable world. </p>
 
-<p dir="ltr">Sleep issues often remain after PTSD symptoms resolve. However, the right treatments for insomnia, nightmares, and sleep apnea can provide sweet relief and effective strategies for much-needed rest.</p>
+<p>Once these conditions change for the worse, we are likely to see more decisions that some people would label suboptimal. But decisions that would appear “irrational” against conventional financial models may become reasonable responses in a more uncertain world, whether it’s resistance to investing in stocks or reluctance to commit to long-term investment decisions. </p>
+
+<p>Some of the consequences of uncertainty may have different implications in the short term compared with the long term. For example, people’s <a href="https://www.behavioraleconomics.com/resources/mini-encyclopedia-of-be/loss-aversion/">sensitivity to losses</a> (potentially leading to greater risk aversion) may be more evident in the short term. If market volatility continues, however, people may adapt to volatility and losses and learn to live with greater risks. Similarly, as a more short-term response to uncertainty, people may favor simpler, <a href="https://doi.org/10.1002/scin.5591791221">rule-of-thumb-</a>based strategies when it comes to investing and withdrawing their retirement savings to maintain flexibility. But if the experience of heightened uncertainty continues, there could also be a shift to preferences for more long-term solutions that provide certainty, such as guaranteed income through annuities. </p>
+
+<p>Ultimately, the permacrisis may require us to rethink not only how we make decisions, but also what it means to make good decisions in an increasingly uncertain world.</p>
 
             
       <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
       <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/mapping-your-mental-health-journey/202612/when-trauma-heals-but-sleep-problems-remain" target="_blank">Read the original article on Psychology Today →</a>
+        <a href="https://www.psychologytoday.com/us/blog/consumed/202612/decision-making-in-an-age-of-permacrisis" target="_blank">Read the original article on Psychology Today →</a>
       </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/mapping-your-mental-health-journey/202612/when-trauma-heals-but-sleep-problems-remain</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/mapping-your-mental-health-journey/202612/when-trauma-heals-but-sleep-problems-remain</guid>
-            <dc:creator><![CDATA[Emily Hylton Jean Ph.D., MPH]]></dc:creator>
-            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-karola-g-6660718.jpg?itok=j0ZKa__T" length="0" type="image/jpeg"/>
+            <link>https://www.psychologytoday.com/us/blog/consumed/202612/decision-making-in-an-age-of-permacrisis</link>
+            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/consumed/202612/decision-making-in-an-age-of-permacrisis</guid>
+            <dc:creator><![CDATA[Alain Samson Ph.D.]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/permacrisis.png.jpg?itok=QnrKKiaG" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Mary Midgley on Animal and Environmental Ethics]]></title>
+            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/a1wgut13wrl-removebg-preview_1.jpg?itok=a_9YRoP8" alt="Marc Bekoff Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Ethics and Morality</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Mary Midgley on Animal and Environmental Ethics</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">A new book on the moral importance of our shared lives with other animals.</h2><p style="font-size:0.9em;color:#666;">Posted December 18, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
+          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
+            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
+            <ul style="margin:0;padding-left:20px;">
+              <li style="margin-bottom:6px;">Based on conversations with Mary Midgley, Gregory McElwain offers an accessible read about her seminal work.</li><li style="margin-bottom:6px;">Midgley considered things that matter in our lives; philosophy is essential and relevant to everyday life.</li><li style="margin-bottom:6px;">She focused on our nature as social, relational animals, rather than isolated, self-interested individuals.</li><li style="margin-bottom:6px;">Hopefully, this book will make her down-to-earth, wide-ranging work on ethics more visible.</li>
+            </ul>
+          </div>
+                    <p>Over the years, one of my favorite philosophers has been the renowned eclectic Dr. Mary Midgley, who wrote extensively on topics such as animal and environmental ethics, human nature and the self, morality, science and religion, among others. What I always found appealing about Midgley's writing and lectures was how accessible they were, how she could boil down complex philosophical theories into everyday language so that non-academics could fully understand what she was talking about. In my correspondence and conversations with her, she was friendly and present, and had a good sense of humor and lightness. I could understand the ins and outs of her different philosophical views. She stressed the importance of taking the animals' points of view; her endorsement of my book <a href="https://www.amazon.com/Emotional-Lives-Animals-Revised-Scientist/dp/1608689190/ref=sr_1_8?crid=2LVK9PVJ43MMT&amp;keywords=bekoff+emotional+lives+of+animals&amp;qid=1694721430&amp;sprefix=bekoff+emotional+lives+of+animals%2Caps%2C112&amp;sr=8-8"><em>The Emotional Lives of Animals</em></a><em> </em>read: "Marc Bekoff is one of those rare scientists who can talk real sense about animals because he is aware of being an animal himself." </p>
+
+<div class="insertArea ck-widget">
+<div class="image-article-inline-half">
+<div class="insert-inner">
+<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/mary_midgley.jpg?itok=tnoMUHbP" width="320" height="501" data-insert-type="image" title="Bloomsbury Academic/with permission." alt="Bloomsbury Academic/with permission."></div>
+<div class="caption"> </div>
+<div class="insertArea--origin subtext">Source: Bloomsbury Academic/with permission.</div>
+</div>
+</div>
+</div>
+<p>For these and other reasons, I was pleased to learn of the new book <a href="https://www.bloomsbury.com/us/mary-midgley-on-what-matters-9781350268722/"><em>Mary Midgley on What Matters: Conversations on Science, Ethics, and Nature</em></a> edited by Dr. Gregory McElwain; he conveys Midgley’s conversational presence and the philosophical companionship that developed between them. </p>
+<p><strong>Marc Bekoff: Why did you write </strong><em><strong>Mary Midgley on What Matters</strong></em><strong>, and how does the book relate to your background and general areas of interest?</strong></p>
+
+<p>Gregory McElwain: The book grew out of my annual visits with the late Mary Midgley at her home in Newcastle between 2011 and 2018. A couple of years in, I floated the idea to Midgley about writing a conversational introduction to her philosophy based on the interviews. I originally planned to write this book, but ended up writing my first book, <a href="https://www.bloomsbury.com/us/mary-midgley-9781350047563/"><em>Mary Midgley: An Introduction</em></a>. After her death, I returned to this original project, now <a href="https://www.bloomsbury.com/us/mary-midgley-on-what-matters-9781350268739/"><em>Mary Midgley on What Matters</em></a>. Though bittersweet, it was a real joy to revisit our conversations.</p>
+
+<p>The project also brings together the major areas of my own work. I am an environmental philosopher, and my research has focused especially on the intersection of animal and environmental ethics. I have explored Midgley’s relational understanding of humans, other animals, and the natural world. This book is different: it spotlights Midgley in conversation, while I provide the context, background, and narrative that ties it together. I was incredibly lucky to be part of this, and the book is my attempt to share something of that experience.</p>
+
+<p><strong>MB: Who do you hope to reach?</strong></p>
+<p>GM: From the beginning, my goal was to create an engaging introduction for first-time Midgley readers. I think there is also something for readers who know Midgley’s work well, particularly in the exploration of her ethical approach, and especially her animal and environmental ethics. A general reader might also be interested in the unique intergenerational philosophical companionship that developed along the way!</p>
+
+<p>It’s the only book of its kind (that I know of), and I wanted the conversational approach to spotlight Midgley’s voice. Midgley was witty, lively, and engaging. Hopefully all of this comes through in the book. </p>
+<p><strong>MB: What are some of the topics you consider, and what are some of your major messages? </strong></p>
+<p>GM: We covered quite a bit in our conversations over the years—everything from <em>Scrabble</em> to the cosmos to artificial intelligence. We explored Midgley’s life and reminiscences, but the book’s thematic organization reflects the main topics: Midgley’s general philosophical approach; human nature and the self; morality; animals and the environment; and science and religion.</p>
+
+<p>These topics are interwoven throughout Midgley’s work as things that <em>matter</em> in our lives, as the title suggests. One of her main ideas was that philosophy is not just relevant to everyday life, but essential to it. She famously argued that philosophy is like plumbing: we often don’t notice something is wrong until things start to smell. Philosophers, like plumbers, can help diagnose problems and repair the underlying systems that influence life. This matters because our thought systems—for instance, how we think about ourselves and the world around us—shape how we live and act.</p>
+
+<p>Midgley resisted fragmentary accounts of human nature and the self that separate us from ourselves, each other, and the natural world. She focused on our nature as social, relational animals, not isolated, self-interested individuals abstracted from each other and nature. Her account of morality grew from this understanding of humans as social creatures, as did her approach to other animals. Midgley was recognized for her pioneering approach to animals and animal ethics, which connected to her broader environmental thought and promoted the idea of human embeddedness in and interdependence with nature. She argued that animals matter in many ways, not least because they are part of the mixed-species communities that define and shape our worlds. For Midgley, this grounds moral responsibilities to other species and the natural world. Her understanding of science and religion complemented this connection, recognizing the need for different ways of understanding our place in the world. </p>
+
+<p><strong>MB: Can this renewed attention to Midgley’s work help us address contemporary ethical and environmental wounds?</strong></p>
+<p>GM: In our conversations, Midgley regularly focused on threats to humans, other animals, and the wider world, such as animal cruelty, climate change, and unbridled fanaticism for machines and technology. She often diagnosed these problems as connected to how we think about ourselves and the world around us, underscoring the need for clear, philosophical thinking. Sometimes philosophy is portrayed solely as an abstract, lofty, technical subject reserved for ivory-tower specialists. Midgley resisted this in her plumbing analogy, stressing that philosophy also has a side relevant to everyday life and the problems we now face.</p>
+
+
+
+  
+
+
+<p>Philosophy alone can’t resolve all these problems, of course, but I think Midgley offers important tools for understanding them more clearly and addressing them more effectively. She reminds us of what matters: our connection to each other, animals, and the natural world, and the priorities and obligations that should follow. </p>
+
+<p>As such, I hope readers get a sense of Midgley’s sensible, complex thinking in these areas, as well as her promise as a continuing, relevant voice for guidance into the future.</p>
+
+            
+      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
+      <p style="font-size:0.85em;color:#888;">
+        <a href="https://www.psychologytoday.com/us/blog/animal-emotions/202612/mary-midgley-on-animal-and-environmental-ethics" target="_blank">Read the original article on Psychology Today →</a>
+      </p>]]></description>
+            <link>https://www.psychologytoday.com/us/blog/animal-emotions/202612/mary-midgley-on-animal-and-environmental-ethics</link>
+            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/animal-emotions/202612/mary-midgley-on-animal-and-environmental-ethics</guid>
+            <dc:creator><![CDATA[Marc Bekoff Ph.D.]]></dc:creator>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-ahmet-simsek-544065449-23020890.jpg?itok=-8EOSF0M" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
