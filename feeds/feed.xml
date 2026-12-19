@@ -4,897 +4,242 @@
         <description><![CDATA[Latest articles from Psychology Today (full content)]]></description>
         <link>https://www.psychologytoday.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 19:34:57 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 22:49:38 GMT</lastBuildDate>
         <atom:link href="https://www.psychologytoday.com/us/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 19 Dec 2026 19:34:57 GMT</pubDate>
+        <pubDate>Sat, 19 Dec 2026 22:49:38 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[What 'The Debut' Teaches Us About Being Human]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2026-11/nisha.png.jpg?itok=gST0Lbvn" alt="Nisha Sajnani Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Authenticity</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">What 'The Debut' Teaches Us About Being Human</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">A part in a community musical reveals truths about belonging and being seen.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
+            <title><![CDATA[Can an AI Model Learn to Read Your Thoughts?]]></title>
+            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/dr_jeff_pickens.jpg?itok=CEjOtf_7" alt="Jeffrey N Pickens Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Artificial Intelligence</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Can an AI Model Learn to Read Your Thoughts?</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Training AI models to read brain signals creates both benefits and risks.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
           <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
             <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
             <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Playing a role lets people rehearse a new way of being and carry it back into their own lives.</li><li style="margin-bottom:6px;">Theater meets basic human needs: to choose, to grow capable, to belong, and to matter.</li><li style="margin-bottom:6px;">Making mistakes often shows a person that they can recover, and that others will help.</li>
+              <li style="margin-bottom:6px;">Meta's Universal Brain Model was trained on over 113,000 hours of brain recordings from over 35,000 people.</li><li style="margin-bottom:6px;">The AI model accurately identifies sleep stages and outperformed other models at detecting epileptic seizures.</li><li style="margin-bottom:6px;">While a "mind-reading" AI will be valuable aid in medical diagnosis, it could be misused to invade privacy.</li>
             </ul>
           </div>
                     <div class="insertArea ck-widget">
 <div class="image-article-inline-half">
 <div class="insert-inner">
-<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/thedebut_still02r.jpg?itok=-BW4afHo" width="320" height="173" data-insert-type="image" alt="Paul Giamatti and Julianne Moore in “The Debut.”" title="A24"></div>
-<div class="caption">Paul Giamatti and Julianne Moore in “The Debut.”</div>
-<div class="insertArea--origin subtext">Source: A24</div>
+<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/neon_brain-computer_interface_edited.png.jpg?itok=JjRjysJ-" width="320" height="201" data-insert-type="image" alt="Will AI models eventually use brain activity to read a person's thoughts?" title="AI generated/ChatGPT "></div>
+<div class="caption">Will AI models eventually use brain activity to read a person's thoughts?</div>
+<div class="insertArea--origin subtext">Source: AI generated/ChatGPT </div>
 </div>
 </div>
 </div>
-<p>In Jesse Eisenberg’s new film, "The Debut," a community theater director asks a shy New Jersey housewife a brutal question: “How does it feel to not exist?”</p>
-<p>Mona, played by Julianne Moore, could tell him. Her family looks right past her. As a child, she was left outside restaurants while her parents ate, and made friends with the dogs tied up on the sidewalk. She can’t sing, dance, or act. But she has a small part in a local musical, and people are waiting for her to learn it.</p>
+<p>Much has been written about AI lately, from the exciting promise of AI-driven advances in engineering and medicine to the dire warnings of an AI-mediated apocalypse. One new focus is on AI models being trained to read body scans and blood tests to help medical professionals make more accurate diagnoses or treatment plans. In fact, AI researchers are training models on human electroencephalograms (EEGs) and other brain scans to analyze our brain-wave patterns. The question is, might these new brain-based AI models eventually recognize our brain patterns to identify our inner words and thoughts? </p>
 
-<p>The scene that stayed with me is a rehearsal. Mona is playing the superintendent of an apartment building, and the director, played by Paul Giamatti, urges her to demand the rent. But Mona has gone years without asking anyone for what she is owed. Here, in someone else’s words, she begins to collect.</p>
+<p>Many interesting patterns can be recognized in our EEGs or brain-wave recordings. No, we are not electric eels, but our brains do produce electric signals. Each nerve cell generates very low power, measured in millivolts. But when combined across about 100 billion neurons in the brain, this adds up to a human brain running on roughly 20 watts, the same as a small light bulb. Compare that with a supercomputer that supports AI, which requires about 1 million times more power, or 20 megawatts, to perform. Human brains are certainly more efficient, but AI is built to draw massive computing power to process vast datasets and can exceed human capacity.</p>
 
-<p>A debut is a first appearance. "The Debut" is a comedy, but it is also about coming into existence fully as a person. The appearance that matters most happens long before opening night, when Mona begins to show up in her own life. No one does that alone. It takes a room full of other people.</p>
-<h2>Someone Is Waiting for You</h2>
+<h2>Meta’s Universal Brain Model (UBM)</h2>
+<p>Tech giant Meta is training AI models on huge datasets of brain recordings, including EEG, intracranial EEG, MEG (magnetic scans), fMRI, fNIRS (blood oxygen measurements), and other brain imaging. Meta’s Universal Brain Model was trained on over 113,000 hours of brain recordings from 526 studies and more than 35,000 people. This large universal brain model ultimately aims to recognize specific brain patterns, from sleep analysis to predicting epileptic seizures and more. </p>
 
-<p>After work, in church basements and school gyms, people with day jobs and every level of experience gather to make something that could go wrong at any moment. No one requires it of them. They do it anyway, and decades of research suggest why. Psychologists who study motivation describe <a href="https://doi.org/10.1037/0003-066X.55.1.68">three basic needs</a>: to act by choice, to grow capable, and to <a href="https://doi.org/10.1037/0033-2909.117.3.497">belong</a>. Community theater meets all three. You choose to be there. You learn the harmony. Someone is counting on you to show up on Thursday.</p>
+<p>The Meta universal brain model was found to be more accurate than other existing AI models and identified sleep stages with about 80 percent accuracy. This AI also outperformed other models on epileptic seizure detection. Of course, this AI also recognizes images and words, and even detects diseases.<sup>1</sup></p>
 
-<p>There is another need, one Mona knows by its absence: <a href="https://doi.org/10.1002/ajcp.12368">to matter</a>, which means both feeling valued and having something of value to give. It may be the closest science comes to answering that director’s question.</p>
-<p>As children, we find out what we can do <a href="https://doi.org/10.1542/peds.2018-2058">through play</a>. Most of us stop, though <a href="https://psycnet.apa.org/record/2024-48722-001">early evidence</a> suggests that play can support our mental health as adults, too. Theater lets us start again. There is a reason we call it a <em>play</em>. Viola Spolin understood this. In Chicago around 1940, she made theater with children and immigrants, developing games that helped them play across language and background. Those games shaped modern improvisation. “Everyone can act,” she wrote. “Everyone can improvise.”</p>
-
-<h2>What a Role Can Open Up</h2>
-<p>Mona gets the part of the superintendent, Miss Danielle, mostly because no one else wants it. But to demand the rent, a woman long overlooked has to take up space. She has to be heard. To play someone who exists, she has to discover that she does.</p>
-<p>Most of us are handed our roles early: the responsible one, the quiet one, the one who can’t sing. We play them so long we forget we were cast. Robert Landy, who founded the drama therapy program I now direct at New York University, saw well-being as depending on our capacity to live with <a href="https://www.guilford.com/books/Persona-and-Performance/Robert-Landy/9780898625981/summary">many roles, even contradictory ones</a>. Drama therapists call this role flexibility: the ability to take on new roles and move between them. In a <a href="https://doi.org/10.3389/fpsyg.2021.635975">synthesis of four studies</a>, acting out life stories with others helped older adults expand the roles open to them, from patient to creator and contributor.</p>
-
-<p>A role, and the experience of being in an ensemble, can also turn our attention outward. At one point, Mona ad-libs a line as Miss Danielle: “Everyone who lives here has their own story.” The woman no one noticed has begun to notice everyone else. When psychologist Thalia Goldstein <a href="https://eric.ed.gov/?id=ED663852">studied teenagers’ acting classes</a>, she found them practicing skills like these: letting go of inhibitions, regulating emotion, and developing empathy.</p>
-
-<h2>Carrying the Role Home</h2>
-<p>The rent scene works because Mona is two people at once. She is Miss Danielle, who will not be put off, and she is Mona, hearing herself say so. Some acting theorists call this double consciousness, and Landy saw the same paradox in drama therapy: We are in the role and not in the role at the same time. To be <em>and</em> not to be.</p>
-
-<p>Being both at once may leave a trace in the brain. In a small study, neuroscientist Steven Brown and his colleagues <a href="https://doi.org/10.1098/rsos.181908">scanned actors’ brains</a> as they answered questions in character as Romeo or Juliet. Areas involved in thinking about the self grew quieter, and the researchers saw hints that attention might be divided between actor and character.</p>
-
-
-
-  
-
-
-<p>Mona says that behind the mask of Miss Danielle, she can do anything. When she takes it off, she is Mona again, and invisible. But the contented housewife was a mask, too. It was just the one no one thought to question.</p>
-<p>And whatever Miss Danielle does, Mona has now done, too. She carries it out of the theater and into the life where she has been overlooked, which is exactly where she needs it. It isn’t tidy. For a while the role takes over, and the people who welcomed her pay for it. Part of a drama therapist’s work is helping people set a role down and choose what to keep. In this case, the keeping is the point.</p>
-
-<h2>Why the Mess Matters</h2>
-<p>I see this in my classroom, in the theater, and in the hospitals, schools, and community centers where my students support first-time performers in telling their stories. The moment that matters is rarely the polished one. It’s the wobbly line, the forgotten word, the laugh when a scene falls apart and someone else steps in. Mistakes teach us that we can recover, and that others will help us do it. That is how bonds form.</p>
-
-<p>And then we clap. We clap for the line that landed and the line that didn’t, and for the person who nearly stayed home. Applause is how a room says: We saw you. You were here.</p>
-<h2>An Invitation</h2>
-<p>Which of your masks has no one thought to question? Before the winter is out, set it down for an evening and make an entrance:</p>
+<h2>From Brain Patterns to Thoughts and Words</h2>
+<p>Most recently, and perhaps the most revolutionary finding, this AI can recognize brain patterns associated with many other human cognitive activities. It can recognize, from analysis of brain scan data, when a person is performing various tasks or behaviors,<sup>2</sup> and was even able to decode some sounds, speech, words, and sentences a person hears, reads, or produces. Using EEG and other brain data, the Meta UBM AI model identified: </p>
 
 <ul>
-<li>Say yes to a part you aren’t sure you can play, or paint the set for someone who did.</li>
-<li>Read a play aloud at the kitchen table, and trade parts halfway through.</li>
-<li>Sit close at a small local show, and clap until your hands are sore.</li>
+<li>Sounds and images, and their combinations</li>
+<li>Music being heard</li>
+<li>Speech being heard, read, produced, and even typed on a keyboard</li>
+<li>Vocal intonation of speech</li>
 </ul>
-<p>Then look around for whoever has been left out on the sidewalk, and save them a seat.</p>
+<p>Whenever you speak or think in words, this generates specific brain-wave patterns as you formulate and articulate speech. One implication is that the new AI brain models will be able to identify and process our words as we think them… eventually recognizing our thought patterns. We think with language, each of us using our own “inner voice.” Imagine the future impact if AI models recognize brain patterns well enough to deduce the very words we are thinking. With the right technology—such as smart accessories, brain-computer interfaces, and remote monitoring—it may not be very long before the AI UBMs can read our thoughts.</p>
+
+<h2>Convenience or Intrusion?</h2>
+<p>Developers might say, “What’s wrong with that?” After all, the AI would just be “reading” your next prompt—anticipating your needs to fulfill a task, similar to how a "smart" refrigerator will check if groceries are running low and proactively order things before you run out. The next generation of AI might read your brain waves and thoughts to anticipate your needs. This could be viewed as the evolution of another modern convenience, much like how we speak commands to our AI assistants. Or would the concept of a mind-reading AI just be yet another intrusion of technology into our lives and privacy? It’s hard to keep secrets if the machines can read our minds.</p>
+
+<p>This is not science fiction. It is the reality of today’s rapidly developing AI technology. Like all new tools, universal brain models can be used to benefit us all, helping us to better understand the human brain or, in clinical settings, to detect seizures or markers for diseases or dementia. However, like any new technology, these neural AIs could one day be used for unethical purposes, such as reading brain waves and keystrokes to pirate our passwords, invade our privacy, or worse. It will be up to all of us to collectively decide how to best utilize and safeguard this new technology.</p>
 
             
       <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
       <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/the-art-of-being-human/202612/what-the-debut-teaches-us-about-being-human" target="_blank">Read the original article on Psychology Today →</a>
+        <a href="https://www.psychologytoday.com/us/blog/psychology-through-technology/202612/can-an-ai-model-learn-to-read-your-thoughts" target="_blank">Read the original article on Psychology Today →</a>
       </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/the-art-of-being-human/202612/what-the-debut-teaches-us-about-being-human</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/the-art-of-being-human/202612/what-the-debut-teaches-us-about-being-human</guid>
-            <dc:creator><![CDATA[Nisha Sajnani Ph.D., RDT-BCT]]></dc:creator>
+            <link>https://www.psychologytoday.com/us/blog/psychology-through-technology/202612/can-an-ai-model-learn-to-read-your-thoughts</link>
+            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/psychology-through-technology/202612/can-an-ai-model-learn-to-read-your-thoughts</guid>
+            <dc:creator><![CDATA[Jeffrey N Pickens Ph.D.]]></dc:creator>
             <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/thedebut_still02r.jpg?itok=1lIP9eKn" length="0" type="image/jpeg"/>
+            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/neon_brain-computer_interface_edited.png.jpg?itok=NAUJDMDZ" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[In Praise of Taking Your Partner’s Love for Granted]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/authors/aaron_ben_zeev.jpg?itok=m8mK2epE" alt="Aaron Ben-Zeév Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Relationships</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">In Praise of Taking Your Partner’s Love for Granted</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Why romantic calmness can be a sign of profound love.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
+            <title><![CDATA[Why Might We Eschew in Others What We Ourselves Often Do?]]></title>
+            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/grant-brenner.jpg?itok=4DuQiKcn" alt="Grant Hilary Brenner MD, DFAPA" style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Bias</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Why Might We Eschew in Others What We Ourselves Often Do?</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Something kind of primal happens when core social emotions activate.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
           <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
             <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
             <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Taking your partner's love for granted can express profound trust rather than indifference.</li><li style="margin-bottom:6px;">Romantic security does not diminish passion; under the right conditions, it makes deeper passion possible.</li><li style="margin-bottom:6px;">Romantic calmness allows passion to flourish without constant anxiety or reassurance.</li><li style="margin-bottom:6px;">Profound love accepts imperfections without repeatedly questioning the entire relationship.</li>
+              <li style="margin-bottom:6px;">A person will often interrupt the very person they've just asked to listen without interrupting.</li><li style="margin-bottom:6px;">Someone can genuinely want to be more self-aware and still miss something obvious to someone else.</li><li style="margin-bottom:6px;">Even a small amount of sincere reciprocal attention can feel like a lifeline.</li><li style="margin-bottom:6px;">Feeling heard during a disagreement can make it easier to reflect without getting defensive.</li>
             </ul>
           </div>
-                    <p>One of the most common pieces of relationship advice is: "Never take your partner for granted." But is this advice always appropriate? Surprisingly, taking your partner for granted can sometimes be a sign of profound love. The apparent paradox arises because the expression has two distinct meanings: failing to appreciate someone's value, or trusting in the security of their love. The first can damage a relationship; the second can help it flourish. Taking your partner's love for granted without taking your partner as a person for granted is central to romantic calmness.</p>
+                    <p>Imagine this abstracted interpersonal situationship: Person A gets upset when Person B interrupts and demands that Person B listen without interrupting. Person B listens without interrupting—but when it is B’s turn to speak, Person A interrupts almost immediately, saying B is sharing too many ideas to follow. When B asks A for the same consideration, A becomes angry and stops listening.</p>
 
-<h2>The Positive Value of Calmness</h2>
-<p><em>"Mature calmness is exciting. I am so thrilled by the calmness and acceptance of my older lovers who focus on the moment without calculating future prospects." </em>—A young man dating older women</p>
-<p>Calmness is commonly understood as the absence of agitation and tension. Yet it is more than the absence of negative attitudes. It also involves positive qualities that contribute to human flourishing. One central feature is acceptance. Rather than endlessly struggling to control what lies beyond our power, we acknowledge the limitations of our influence over circumstances, other people, and even ourselves. Such acceptance is not resignation. It allows us to devote our energy to what matters rather than exhausting ourselves trying to change the unchangeable (Kambartel, 1989/2017).</p>
+<p>Here is one of the most common distortions I see in the human psyche, not surprisingly organized around self-awareness and the dynamisms of social information processing: Person A does not realize that Person B is offended by something Person A did to Person B that Person A would be offended by if Person B did that to Person A. One of the issues is that Person A is not listening to Person B in the first place, so when Person B shares that meta-observation, it is not going to land—because of the original problem. A logical-emotional labyrinth.</p>
 
-<p>Calmness does not mean inactivity, emotional indifference, or an absence of passion. We can be energetic, sexually aroused, and deeply engaged while remaining fundamentally calm. Genuine calmness can be found within meaningful activities. This dynamic form of calmness enables us to participate fully in life without being constantly disturbed by uncertainty and anxiety. In romance, calmness allows lovers to enjoy their relationship without continually questioning their partner's love. Rather than weakening passion, it can create the conditions in which profound passion flourishes (Ben-Ze'ev, 2019).</p>
+<p>It’s easier to see bias in others than in ourselves (Pronin et al., 2002). For that matter, B may very well be sharing too many ideas to follow, or communicating disappointment non-verbally. The feeling of being overwhelmed can be used, or not used, for defensive purposes. Awareness makes choice possible, but not guaranteed.</p>
 
-<h2>Two Types of Romantic Taking for Granted</h2>
-<p><em>"Being taken for granted can be a compliment. It means that you've become a comfortable, trusted element in another person's life." </em>—Joyce Brothers</p>
-<p>We can distinguish between two types of romantic taking for granted: (a) taking your partner as a person for granted, and (b) taking your partner's love for granted.</p>
+<h2>Primal Colors</h2>
+<p>Perhaps on some deeper level, even though Person B appears more open than Person A, they are both adamantly trying to protect their own sense of self-integrity.</p>
+<p>Something from early in neuroevolutionary time. Rocks clash and break apart. Sparks fly. Galaxies collide. Atoms jiggle and smash, and/or work together. Things repel, don’t interact much if at all, and to varying degrees do attract—and things that are attracted too strongly can also collide with each other. Do things fall together or do they fly apart? The answer is stranger than the brain can comprehend, and no doubt more simple.</p>
 
-<div class="insertArea ck-widget">
-<div class="image-article-inline-half">
-<div class="insert-inner">
-<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/pexels-vlada-karpovich-4617329.jpg?itok=Xi0Mxi-l" width="320" height="480" data-insert-type="image" title="Vlada Karpovich/Pexels" alt="Vlada Karpovich/Pexels"></div>
-<div class="insertArea--origin subtext">Source: Vlada Karpovich/Pexels</div>
-</div>
-</div>
-</div>
-<p><em>Taking your partner as a person for granted</em> means failing to appreciate their value, needs, and contributions to the relationship. This harmful attitude can lead to indifference, neglect, or disrespect. <em>Taking your partner's love for granted</em>, by contrast, means trusting in the continuing presence of that love without constantly questioning it. Such trust is central to profound love. When you trust your partner's love, you no longer need to scrutinize every action or demand constant reassurance. This confidence creates the emotional security necessary for romantic calmness.</p>
+<p>Nor are people rocks. I may be projecting something from the history between us, or from other relationships earlier in life, onto the current situation. The current situation may itself fit the pattern, making it a fitting object for projection. Or both. Experiences echo in memory to reproduce familiar behaviors, via structures such as the brain's habit-driving striatum, and the areas keyed in by GLP-1 RA medications like semaglutide and tirzepatide, and new and better hacks on the same systems.</p>
 
-<p>Taking your partner's love for granted resembles the legal presumption of innocence: We do not assume wrongdoing without sufficient evidence. Similarly, romantic trust involves assuming the continuation of love unless there are substantial reasons to question it. This does not mean ignoring troubling behavior or becoming blind to changes in the relationship. Trust should not become naivety. But love should not have to prove its innocence every day. We should never stop appreciating our partner, but we can stop constantly verifying their love.</p>
+<h2>Layers of Not Seeing</h2>
+<p>I can see some things about myself but not others. I can see some things about myself if shown them in some ways. Some things I can’t see, at least at the time, regardless of what I’m shown. Sometimes there’s splitting. Sometimes the boundaries are fuzzy.</p>
+<p>In the moment itself, Person A gets more dug in the more that Person B tries. If B responds in kind, it can really jam. Responding differently may or may not make a permanent divide less likely.</p>
 
-<h2>Three Distinctions That Illuminate Romantic Calmness</h2>
-<p>The connection between taking a partner's love for granted and romantic calmness becomes clearer through three distinctions underlying romantic attitudes:</p>
-<p>1. Intense attraction versus profound love</p>
-<p>2. Specific versus global evaluations</p>
-<p>3. Prevention-focused versus promotion-focused behavior</p>
+<p>What does Person B need?</p>
+<p>Person B would need compassion, recognition, respect—even a small amount of sincere reciprocal attention can feel like a lifeline. Otherwise, the feeling of abandonment and aloneness can be overwhelming, making me feel like I don’t matter to the other person, beyond hatred or indifference—I just don’t exist. Though it is not always so acute or dramatic, and joy also often abounds, flourishing and a positive prospective outlook.</p>
 
+<p>B may be willing to relinquish being right. After a certain point, what B stands to lose is their well-being, and along the way, it can become an exercise in self-negation or even self-neglect.</p>
+<p>So much depends on whether A and B share that certain tendency to need to prove something about themselves, to support areas of the self which can't support too much weight, in the course of these all-too-common interpersonal interactions we love to hate... and hate to love.</p>
 
-<p>In each case, the second element is particularly compatible with calmness and the positive form of taking for granted.</p>
-<p><strong>1. Intense Attraction and Profound Love</strong></p>
-<p><em>"Heaven on earth, that's what you've made for me since the day we met." </em>—The Platters</p>
-<p><em>Romantic intensity</em> involves emotional peaks of desire and excitement. Often fueled by novelty, change, and uncertainty, these experiences can be exhilarating. Yet they can also make lovers excessively attentive to their partner's behavior and to circumstances that might threaten the relationship. <em>Romantic profundity</em>, by contrast, reflects a broader and more enduring orientation toward the beloved. It develops through familiarity, mutual understanding, shared experiences, and the flourishing of both partners.</p>
-
-<p>This distinction matters because when love depends primarily on intensity, fluctuations in desire may be interpreted as signs that something is wrong. When love is profound, temporary fluctuations need not threaten the relationship's stability. Profound lovers can take their partner's love for granted without taking their partner's value and needs for granted. The security associated with profound love also creates room for excitement. When lovers are not preoccupied with the possibility of losing each other, they can devote more attention to enjoying and developing their relationship. Romantic calmness is not necessarily the opposite of excitement; it can be the secure foundation upon which enduring excitement develops.</p>
+<h2>Blind About Myself</h2>
+<p>The interpersonal psychiatrist Harry Stack Sullivan (1953) described three early personifications of me—the good-me, the bad-me, and the not-me. Tenderness and satisfaction figure in the good-me, increasing anxiety in the bad-me. With the not-me, the anxiety is so intense I may be doing something quite meaningful to you of which I myself am completely unaware.</p>
 
 
 
   
 
 
-<p><strong>2. Specific and Global Evaluations</strong></p>
-<p><em>"Never give up on a good thing. If love is what you got, you've got a lot." </em>—George Benson</p>
-<p>Our evaluation of a romantic partner operates at two levels. <em>Specific evaluations</em> concern particular traits and activities. We may admire our partner's intelligence, appreciate their kindness, or become irritated by their occasional thoughtlessness. <em>Global evaluations</em>, by contrast, concern the partner's overall value and suitability as a romantic companion. They integrate numerous particular qualities into a broader judgment of the person and the relationship. Specific evaluations naturally fluctuate. A positive global evaluation provides greater stability by recognizing the partner's overall suitability despite inevitable imperfections.</p>
+<p>Call it being blind about myself. No acronyms today.</p>
+<p>I wonder if the not-me can turn into the bad-me, and maybe even the good-me, over time. Having someone listen when we disagree can make it easier to reflect without getting so defensive (Itzchakov et al., 2024). I may feel safer with myself around the not-me experiences. In many cases, it is something akin to self-compassion.</p>
 
-<p>This distinction explains why profound lovers can remain calm even when disappointed by particular aspects of their partner's behavior. They do not need to reassess the entire relationship whenever something goes wrong. A partner can be imperfect in specific respects while remaining deeply valuable as a whole. This does not eliminate criticism or the need for improvement; it simply prevents every imperfection from becoming a romantic crisis.</p>
+<p>But what happens when the person I need to listen to me needs me to listen to them?</p>
+<h2>Not Only Psychoanalysis</h2>
+<p>Michael Balint (1968) distinguished the “basic fault” from a conflict. He explicitly referred to the way the word <em>fault</em> is used in geology and crystallography. An irregularity in the underlying structure may go unnoticed until, under sufficient stress, something gives. Think of a fault in the Earth’s crust. The movement may be imperceptible. Or there’s an earthquake.</p>
 
-<p><strong>3. Prevention-Focused and Promotion-Focused Behavior</strong></p>
-<p><em>"You give me hope and consolation, you give me strength to carry on." </em>—Elvis Presley</p>
-<p>Another important distinction concerns two basic orientations toward our activities: prevention and promotion. Prevention-focused behavior emphasizes protection, safety, and avoiding negative outcomes, such as betrayal, conflict, and separation. Promotion-focused behavior emphasizes growth and positive outcomes, such as nurturing intimacy and supporting each other's flourishing.</p>
+<p>Fault can mean many things—blame, a fracture like a tectonic fault, a mistake in tennis—and it can relate to causality. Whose fault is it anyway? Determining who is at fault matters in justice proceedings. How aware was I of what I was doing? Was it premeditated? Spontaneous?</p>
+<p>What if I leave you alone, thinking I’m giving you some room, and you feel I’ve abandoned you? Is there a form of non-interaction, or interaction, which is neither withdrawal nor approach? Hovering, perhaps, echoing Freud’s (1912) evenly suspended attention? Being there? Presence? But there can be absence as well.</p>
 
-<p>Both orientations are necessary for healthy relationships. However, when prevention dominates, lovers may become excessively preoccupied with possible dangers. They may constantly monitor their partner's behavior and seek repeated reassurance.</p>
-<p>Paradoxically, the constant attempt to protect love can undermine the very calmness that allows it to flourish. Promotion-focused behavior, by contrast, directs attention toward developing the relationship rather than merely preventing its deterioration. When lovers trust their relationship's stability, they can devote less energy to protecting their love and more to enriching it.</p>
+<p>In “The Unobtrusive Analyst,” a chapter in <em>The Basic Fault</em>, Balint wonders how close to or far away from someone one needs to be so they feel neither abandoned nor encumbered. Winnicott (1958) wrote about developing the capacity to be alone in the presence of another person. He wrote: "It is a joy to be hidden, and a disaster not to be found." We used to talk about "finding yourself"... a sabbatical for oneself.</p>
 
-<p>Instead of repeatedly asking, "Does my partner still love me?" they can focus on a more constructive question: "How can we make our love even better?" Taking for granted your partner’s love is therefore not passive. It frees lovers to become more actively engaged in their relationship.</p>
-<h2>Concluding Remarks: Trust Without Complacency</h2>
+<p>There’s being alone in the presence of another person, akin to solitude. And there’s being all alone in the presence of another person, which may be worse than loneliness in some respects.</p>
+<h2>What, If Anything, Helps</h2>
+<p>Hindsight sometimes helps, but the blinders can be in place before and after such events. Don't point out this common human tendency to easily shut things out, to dissociate or deny.</p>
 
-<p><em>"Calmness of mind does not mean you should stop your activity. Real calmness should be found in the activity itself. It is easy to feel calmness in inactivity, but calmness in activity is true calmness." </em>—Shunryu Suzuki</p>
-<p>Taking your partner for granted is destructive when it means failing to appreciate their value and needs. Yet taking your partner's love for granted may express something profoundly positive: confidence that their love is secure and does not require constant verification.</p>
+<p>Hindsight helps when there is a realization. Something breaches our defenses—a bad consequence, reconnecting with difficult memories or feelings, a looming need, reflection over time, therapeutic experience, hearing others’ stories, a personal crisis that demands a readjudication of meaning, and sometimes peak experiences, joyful and positive ones like travel. Compassion can also be a factor. Change requires building the capacity to behold missing aspects or facets of oneself, and that capacity is multilayered.</p>
 
-<p>The crucial distinction is between complacency and trust. Complacency assumes that the relationship needs no further care. Trust provides the security that allows care and growth without constant anxiety. Romantic calmness, therefore, is not the enemy of passionate excitement. Rather, it provides a stable foundation upon which deeper and more enduring forms of excitement can develop. The best relationships are those in which we can take our partner's love for granted while never taking our partner's value and needs for granted.</p>
+<p>Structured approaches to change can help. It gets complicated, because someone can generally want to be aware and still not see specific things. If someone is cultivating being more open-minded, though, then when presented with jarring information, they may pay attention to what is happening.</p>
+<p>Suppose, in the middle of telling you how difficult it is for me to follow what you’re saying, I catch myself interrupting you. How long have I been doing that? How many times have you tried to tell me? Person A is feeling victimized, and Person B is trying not to feel victimized. A and B are the same, and not the same.</p>
+
+<p>We run into the limitations of our own minds, brains, and social structures. There are whole parallel worlds where people don't act this way, social circles which have different local norms and ways of resolving conflict. The level of neurosis is a key factor, as are safe-enough attachment patterns over time, which ebb and flow. A final concept here is "self-esteem regulation," essentially governing the experience of narcissism, in all its splendor. Sense of self is a big part of resilience, a shock absorber for tricky social emotions which often evoke "social pain" related to rejection and exclusion. This is a matter of survival: to be part of the group.</p>
 
             
       <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
       <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/in-the-name-of-love/202612/in-praise-of-taking-your-partners-love-for-granted" target="_blank">Read the original article on Psychology Today →</a>
+        <a href="https://www.psychologytoday.com/us/blog/experimentations/202612/why-might-we-eschew-in-others-what-we-ourselves-often-do" target="_blank">Read the original article on Psychology Today →</a>
       </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/in-the-name-of-love/202612/in-praise-of-taking-your-partners-love-for-granted</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/in-the-name-of-love/202612/in-praise-of-taking-your-partners-love-for-granted</guid>
-            <dc:creator><![CDATA[Aaron Ben-Zeév Ph.D.]]></dc:creator>
+            <link>https://www.psychologytoday.com/us/blog/experimentations/202612/why-might-we-eschew-in-others-what-we-ourselves-often-do</link>
+            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/experimentations/202612/why-might-we-eschew-in-others-what-we-ourselves-often-do</guid>
+            <dc:creator><![CDATA[Grant Hilary Brenner MD, DFAPA]]></dc:creator>
             <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-lauraoliveira-18795822.jpg?h=b500a666&amp;itok=tOfeJXPM" length="0" type="image/jpeg"/>
+            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-timur-weber-8560300_0.jpg?itok=HSFqhk32" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[When They Go Low From On High, Go Wry, Not High]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/jeremy_sherman_white_background_picture.png.jpg?itok=uzxFZbDD" alt="Jeremy E. Sherman Ph.D., MPP" style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Ethics and Morality</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">When They Go Low From On High, Go Wry, Not High</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Self-righteous bullies shrug off decency; irony makes their pose cost more.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
+            <title><![CDATA[Inside the Elizabeth Holmes and Billy Evans POA Debate]]></title>
+            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2026-09/gillian__2_.png.jpg?itok=mwIOgeEd" alt="Gillian O'Shea Brown LCSW, DSW" style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Family Dynamics</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Inside the Elizabeth Holmes and Billy Evans POA Debate</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">The power dynamics of prison prep: Who really pulls the strings?</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
           <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
             <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
             <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Some people go low while lecturing you about decency and posing as the hero.</li><li style="margin-bottom:6px;">Self-righteousness lets impulse wear conscience’s robes, leaving some to feel free to do wrong.</li><li style="margin-bottom:6px;">People rarely drop a righteous pose because it’s wrong. They drop it when it gets too expensive.</li><li style="margin-bottom:6px;">Going wry means observing others' self-image accurately and letting their reaction prove the point.</li>
+              <li style="margin-bottom:6px;">Why a routine legal maneuver before federal incarceration has ignited a fierce debate over psychological.</li><li style="margin-bottom:6px;">The public fascination with "who is in control" speaks to our discomfort with ambiguity.</li><li style="margin-bottom:6px;">It is easier to view Holmes as a calculating mastermind who has engineered a protective bubble through Evans.</li><li style="margin-bottom:6px;">Rather than a fallen executive who has completely surrendered her agency to him.</li>
             </ul>
           </div>
-                    <p>"When they go low, we go high." It's a nice line, but it gets one thing wrong.</p>
-<p>The worst people you'll ever deal with don't just go low. They go low from on high.</p>
-<p>Cartoon villains know they're villains. Real ones think they're the heroes. They lie, bully, and humiliate, all while lecturing you about decency. No deed is too dirty for a saint like them.</p>
+                    <p>When a high-profile figure enters federal prison, the public rarely looks at the paperwork left behind. But in the wake of the recent documentary <em>You Can See Everything</em>, a standard legal filing has transformed into a psychological Rorschach test for onlookers tracking the saga of Theranos founder Elizabeth Holmes and her partner, Billy Evans.</p>
 
-<h2>The Id in a Halo</h2>
-<p>Freud gives us a handy map. The id is our impulsive inner idiot: if it feels good, do it, consequences be damned. The superego is society's voice in your head, or God's, saying "Don't." The ego is the self that negotiates between "I want" and "One shouldn't."</p>
-<p>But there's a cheat code. The id can put on the superego's robes: "I get to do whatever I want, because I'm the one who's right."</p>
+<p>The revelation that Holmes granted Evans Power of Attorney (POA) shortly before reporting to her 11-year sentence in Bryan, Texas, sent the true-crime and psychological communities into overdrive. To some, it is the ultimate proof of an unequal dynamic—a continuation of the narrative that Holmes is either a master manipulator or entirely controlled by those around her. To legal pragmatists, however, the paperwork tells a vastly different story.</p>
 
-<p>Once someone takes that pose, their conscience and their impulses line up perfectly. They're permaffirmed: permanently affirmed, absolutely absolved.</p>
-<p>That's what I'd call evil. It isn't just doing bad things. It's doing them while posing as the good guy. By acting as though they can do no wrong, they're free to do all the wrong they want. They're wolves in sheep's clothing. The devil dressed as the angel.</p>
+<p>To understand who is really "in control," we have to untangle the cold realities of family court and criminal defense from the complex psychology of a couple facing a decade of forced separation.</p>
+<h2>The Pragmatic Shield: Why the Legalese Makes Sense</h2>
+<p>From a purely legal perspective, signing a POA before entering the federal prison system is not just normal; it is highly strategic.</p>
 
-<p>Socrates said everyone wants to be good. I'd say everyone wants to look good, and the worse people are, the louder they insist on it. Name one tyrant who didn't claim to be saving the world.</p>
-<h2>The Narcissus Paradox</h2>
-<p>Here's the irony. Narcissus couldn't stop staring at his own reflection. But try getting a narcissist to look at themselves. You can't.</p>
+<p>Because Holmes and Evans are not legally married, Evans has zero automatic legal authority by default. In the eyes of the law, he is a legal stranger to her individual assets and certain administrative rights, despite the fact that they share two young children. Once an individual is inside a federal facility, executing routine paperwork—whether it involves managing bank accounts, filing taxes, or signing off on medical or school forms for their children—becomes an bureaucratic nightmare requiring specific witnesses and approval processes. A POA bypasses this friction, ensuring that the daily life of their family doesn't grind to a halt.</p>
 
-<p>They're not in love with who they are. They're in love with an idealized image of who they are, and they'll snarl at anyone who smudges the mirror.</p>
-<h2>Why Going High Fails</h2>
-<p>So what does going high even look like against someone like that?</p>
-<p>You could preach decency. But they're already preaching. They're the ones lecturing you on how to behave, especially toward them.</p>
+<p>Furthermore, remaining unmarried keeps a distinct boundary between their finances. Holmes faces a massive $452 million restitution order shared with her former partner, Sunny Balwani. By not legally marrying Evans—a hospitality heir with substantial family resources—Holmes effectively insulates his family assets from her staggering government debt, while the POA allows him to seamlessly pilot their shared domestic life.</p>
 
-<p>You could model decency and hope they return it. They won't. Someone playing God figures they're far above merely decent. Someone playing God's guard dog treats any challenge as an attack on the sacred.</p>
-<p>"Turn the other cheek." "Do unto others, no matter what." "Go high." Lovely ideals. But against a self-appointed holy warrior, they mostly earn you the dignity of losing politely. Pious failure.</p>
+<h2>The Psychological Mirror: Protection or Control?</h2>
+<p>If the legal motivations are so straightforward, why has the POA triggered such intense speculation about psychological dominance?</p>
+<p>In psychology, we often look at control not as a static trait, but as a fluid dynamic that shifts during times of crisis. When an individual who once commanded a multi-billion-dollar empire is stripped of her autonomy, the psychological impulse to secure what remains of her influence is incredibly high. Granting a POA can be an act of profound trust, but it can also be a calculated transfer of agency to a trusted surrogate.</p>
 
-<h2>Raise the Price of the Pose</h2>
-<p>So I run a different golden rule: Whatever you do unto me is fair game for me to do unto you.</p>
-<p>"An eye for an eye leaves the whole world blind," right? Maybe. That one's easy to believe until someone takes your loved one's eye.</p>
-<p>Here's the thing about holy warriors. They almost never give up the halo because it's wrong. They give it up when it gets too expensive. As long as the pose pays, they'll keep posing.</p>
+<p>Whether this arrangement represents a healthy partnership or an unbalancing of power depends entirely on variables hidden from public view. Is it a broad, sweeping POA that grants Evans total dominion over her entire identity, or is it a limited, clinical document strictly tailored to practical childcare and tax obligations? Who initiated the arrangement? In controlling relationships, the dominant partner often orchestrates the surrender of legal rights under the guise of "protection." Conversely, a highly analytical mind like Holmes’s may have initiated the transfer as a way to maintain an organized, executive grip on her family's future from behind bars.</p>
 
-<p>So my goal isn't to model perfect behavior for them. My goal is to raise the price.</p>
-<h2>Two Sets of Rules</h2>
-<p>With decent people, I hold myself to standards. I judge, sure, but I don't hand down verdicts. I'll say, "My guess is you're feeling defensive." Not, "You're being defensive."</p>
-<p>That's because "you're being defensive" is a trap. There's no way to answer it that doesn't seem to prove it. I don't set traps like that for decent people.</p>
 
-<p>Absolutists are different. They don't offer opinions; they make pronouncements. So I don't owe them my caveats. I can talk the way they talk. And that no-win trap they love setting for everyone else? That's exactly where I want them.</p>
-<h2>What Going Wry Looks Like</h2>
-<p>The word "wry" originally meant bent, as in things going awry, twisting back on themselves. Going wry means twisting their behavior back on themselves so they get tangled up in it. It means putting them in a no-win position through savage irony.</p>
+<p>The public fascination with "who is in control" speaks to our discomfort with ambiguity. It is easier to view Holmes either as a calculating mastermind who has engineered a protective bubble through Evans, or as a fallen executive who has completely surrendered her agency to him.</p>
+<p>The truth is likely far more mundane, grounded in the tactical advice of white-collar defense attorneys. In the intersection of law and psychology, a Power of Attorney is ultimately just a tool. In the hands of a traumatized family, it is a logistical lifeline. In the hands of a strategist, it is a defensive shield. While onlookers watch the relationship for signs of psychological chess, the paperwork itself reveals only two people doing exactly what any defense lawyer would advise: building a wall around their children before the prison gates close. </p>
+
+<p>That being said there are moments where Evans is seen to 'bulldoze' Holmes' right to choose. He actively manages Holmes's X (formerly Twitter) account. While he states she writes about 80% of the posts, he admits to posting without her prior knowledge or approval, sometimes using aggressive profanity that sharply undermines her carefully crafted public persona. He is also seen to dictate her daily routines (workouts, smoothie diet etc) —and takes over tasks like whisking eggs because she is doing it too slowly. In the end, we see this documentary as a modern-day Rorschach test, revealing far more about the viewer’s own projections, wounds, and loyalties than it ever could about the subjects on screen.</p>
 
 
 
   
 
 
-<p>You're not trying to persuade or shame them. You simply observe their indulgence. If you observe them accurately, their response will prove you right every time.</p>
-<ul>
-<li>"You'll say anything to pretend you're always right and righteous."</li>
-<li>"No deed too dirty for a saint like you."</li>
-<li>"You really are a genius, aren't you? And humble too! You make me feel so stupid for not having seen the light the way you have."</li>
-<li>"When did you first discover you could always just spin it to win it, so you never had to doubt yourself ever again? That must have felt so freeing!"</li>
-<li>"I bet your conscience never bothers you anymore, now that you've woken up to your heroic perfection."</li>
-<li>"Sounds like you've solved reality. Is there anything you still wonder about other than how to teach your truths to the whole world?"</li>
-</ul>
+<h2>If the Elements of Control Versus Protection Resonate With You</h2>
+<p>From personal and professional to romantic and platonic connections, your experiences in close relationships will significantly impact your self-image, self-esteem, sense of security, and emotional well-being. While some connections can be nurturing, others may trigger negative beliefs and emotional distress. Having the self-awareness to make discerning choices about who you surround yourself with can be transformative as it empowers you to take control of your well-being and vitality. </p>
 
-<p>Don't try to argue them down from on high. Just point out how high they've climbed, and let gravity help.</p>
-<h2>Step Off Their Stage</h2>
-<p>When they go low from on high, going high just puts you on their stage, playing the supporting saint in their story. Going wry steps off that stage and shows everyone watching that the halo is a costume.</p>
+<p>Relationships, like the complex character of Elizabeth Holmes, encompass both light and darkness, with each person embodying a complex blend of vices and virtues. For this reason, it can be challenging to discern if your experiences in a close relationship are healthy or toxic. How someone makes us feel during interactions reveals a lot about their inner state. If someone constantly exudes negativity, seeks conflict, or exhibits signs of anger, it may leave you feeling inadequate, unworthy, or even unsafe. If you sense a draining emotional charge in a relationship, it is essential to recognize the impact it is having on your overall well-being and take proactive steps to protect yourself. Someone’s mistreatment of you is not a reflection of your worth but often a projection of their past experiences or traumas. This is their personal work, not your responsibility. </p>
 
-<p>They go low. We go wry.</p>
-<p>What's the most "saintly" low blow you've ever seen someone pull?</p>
+<p>An immense act of self-care is the moment you decide to no longer pursue someone who is emotionally unavailable or abusive to you. Recognizing the distinction between unintentional harm from a mistake and a consistent pattern of hurtful behavior is crucial. If someone fails to see your value, trying to convince them otherwise is unnecessary. If you find yourself spending a lot of time and energy trying to control others and get emotionally affected as you attempt to decipher their behaviors, know that you do not have control over them.</p>
 
             
       <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
       <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/jerkology/202612/when-they-go-low-from-on-high-go-wry-not-high" target="_blank">Read the original article on Psychology Today →</a>
+        <a href="https://www.psychologytoday.com/us/blog/psyches-awakening/202612/inside-the-elizabeth-holmes-and-billy-evans-poa-debate" target="_blank">Read the original article on Psychology Today →</a>
       </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/jerkology/202612/when-they-go-low-from-on-high-go-wry-not-high</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/jerkology/202612/when-they-go-low-from-on-high-go-wry-not-high</guid>
-            <dc:creator><![CDATA[Jeremy E. Sherman Ph.D.]]></dc:creator>
+            <link>https://www.psychologytoday.com/us/blog/psyches-awakening/202612/inside-the-elizabeth-holmes-and-billy-evans-poa-debate</link>
+            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/psyches-awakening/202612/inside-the-elizabeth-holmes-and-billy-evans-poa-debate</guid>
+            <dc:creator><![CDATA[Gillian O'Shea Brown LCSW, DSW]]></dc:creator>
             <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-atahandemir-16168252.jpg?itok=Epk_gwrS" length="0" type="image/jpeg"/>
+            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/field_blog_entry_images/2026-12/screenshot_2026-11-04_at_7.59.19_pm.png.jpg?itok=qEZ1bHlV" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[The Hidden Dangers of Holiday Romance Movies]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/drsusanbialihaas_profile_photo-removebg-preview.jpg?itok=d15tw-8u" alt="Susan Biali Haas M.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Relationships</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">The Hidden Dangers of Holiday Romance Movies</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Romantic narratives may obscure the signs of a controlling partner.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
+            <title><![CDATA[What Does It Really Take to Thrive?]]></title>
+            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/florkocropped.jpg?itok=LZ2HSE8h" alt="Lauren Florko Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Happiness</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">What Does It Really Take to Thrive?</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Knowing the four dimensions of well-being can help you see what needs attention.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
           <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
             <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
             <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Holiday romance movies frequently convey the message that a woman should put aside her ambitions for love.</li><li style="margin-bottom:6px;">A partner can be deeply romantic and still engage in controlling or abusive behavior.</li><li style="margin-bottom:6px;">Healthy compromise is mutual; demands that one partner’s career always come first are not.</li>
+              <li style="margin-bottom:6px;">Well-being is about more than happiness; it involves satisfying four key dimensions of life.</li><li style="margin-bottom:6px;">Loving, belonging, and feeling connected to others are vital to thriving.</li><li style="margin-bottom:6px;">Feeling a sense of volition and competence helps people find meaning in life.</li>
             </ul>
           </div>
                     <div class="insertArea ck-widget">
 <div class="image-article-inline-half">
 <div class="insert-inner">
-<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/snow_couple_stocksnap-valentine-2597454.jpg?itok=s1u1ViI4" width="320" height="214" data-insert-type="image" title="Stocksnap/Pixabay" alt="Stocksnap/Pixabay"></div>
+<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/pexels-lazarevkirill-8696275.jpg?itok=7WgKKSDw" width="320" height="213" data-insert-type="image" title="Kirill Lazarev / Pexels" alt="Kirill Lazarev / Pexels"></div>
 <div class="caption"> </div>
-<div class="insertArea--origin subtext">Source: Stocksnap/Pixabay</div>
+<div class="insertArea--origin subtext">Source: Kirill Lazarev / Pexels</div>
 </div>
 </div>
 </div>
-<p>I was watching a Christmas movie the other day—a “Top 10” movie on Netflix.</p>
-<p>The romantic female lead was home for Christmas. She was, of course, exceptionally gifted in her work and had just been offered the job of her dreams in the big city. </p>
-<p>Seated across from her, over mugs of hot chocolate, was her chisel-jawed, big-hearted first love. </p>
+<p>When we think about our well-being, we often think it means, "Am I happy?" A recent paper says it's more than that.</p>
+<p>Imagine two people. The first has a good job, a roof over their head, and plenty of reasons to feel satisfied with life. But they feel lonely, have little control over their daily decisions, and struggle to find meaning in what they do. The second struggles financially but feels deeply connected to their community, has the freedom to pursue meaningful volunteer work, and feels good about their direction in life.</p>
 
-<p>It was clear to everyone in town, and to any viewer, that this was her man. Life had led her to this critical juncture. </p>
-<p>Obviously, the right choice would be to ditch her dreams and choose what counts more than anything. </p>
-<p>Love.</p>
-<p>That was my cue to delete yet another movie from My List.</p>
-<p>Partially because of the predictable storyline. Mainly, though, because I’ve lived it.</p>
+<p>Who has greater well-being?</p>
+<p>It's not an easy question to answer. And that's the point. We often focus on one or two things we think will make us happy, overlooking the other parts of life that could matter just as much. A more complete approach looks at four dimensions of human well-being: having, loving, doing, and being.</p>
 
-<h2>A Real-Life Christmas Romance</h2>
-<p>Once upon a time, I came across the rarest of creatures. He was attractive, brilliant, educated, fun, and adventurous. Unlike me, he’d never been married. I carried shame about my relationship history, and it meant a lot that he saw past it.</p>
-<p>After we’d been dating a few months, he invited me to celebrate the holidays with his family in the small town where he grew up.</p>
+<h2>Having: Do I Have What I Need?</h2>
+<p>Humans are biological beings. That is, our physical needs matter. For instance, we need food, clean water, oxygen, sleep, shelter, and safety. This also includes having access to health care, financial security, and safe living conditions. It is difficult to thrive when we are worried about where our next meal will come from or whether we can afford a place to live. When we meet these needs, it frees us up to focus on other parts of our lives.</p>
 
-<p>I’d never seen any place so magical. It <em>was </em>a Christmas movie, except the snow was real.</p>
-<p>We strolled the postcard-perfect historic town at night holding hands, gazing at the colorful lights and store windows, our boots making fresh tracks while snowflakes tickled our noses. </p>
-<p>In the evenings, we gathered with his childhood friends or feasted with his family in front of a crackling fire, in their cozy log home. </p>
+<h2>Loving: Do I Feel That I Belong?</h2>
+<p>Humans are wired to be social beings. Beyond just interacting with other people, we need to feel that we belong to a group. That is, we need to feel accepted, respected, and cared for. Belonging means feeling valued for who we are, rather than feeling we have to earn our place in the group. It also means having opportunities to contribute to the lives of others. This shows that it's not enough to have a large social circle; it's about the quality of those relationships.</p>
 
-<p>We visited another charming village and rented ice skates, gliding past twinkling snow-capped pines. A former hockey player, he was as dashing on two blades as any man’s man could be.</p>
-<p>It was the perfect romantic Christmas. </p>
-<p>He proposed on Valentine’s Day. </p>
-<p>A while later, amid planning the wedding, he sat me down. This is how I remember the conversation. </p>
+<h2>Doing: Do I Have the Freedom and Ability to Shape My Life?</h2>
+<p>We are not passive beings. Two needs are especially important in "doing": volition and competence. Volition means having a sense of choice and control over our actions. It does not mean doing whatever we want without limits. Rather, it means feeling that our actions reflect our values and preferences. Competence is about feeling capable. It involves being able to use our skills, learn new things, overcome challenges, and make progress. Think about the difference between having a job where every decision is made for you and having a job where you can use your judgment, develop skills, and shape how you work. Even though the work may be similar, feeling you have control and are demonstrating your skills can make all the difference.</p>
 
-<p>“Before we get married, I need to confirm something. I need to make sure that we’re on the same page. I don’t think it’s a good example if a woman is more successful than her husband. I don’t want my wife to be famous, and I don’t want to be married to someone who is traveling all over for speaking engagements. Also, if there’s ever a conflict, my career needs to come first.”</p>
+<h2>Being: Do I Feel Good About My Life?</h2>
+<p>Finally, there is the experience of being. This is the subjective feeling of "Am I happy?" It's what we typically think about when we judge whether we have good well-being. It includes our emotions, our satisfaction with life, and our sense of meaning and purpose. Do we experience more positive emotions than negative? Are we generally satisfied with our lives? Do we feel that our lives have meaning? Someone may be doing something that brings them joy, but may lack a sense of belonging or control over their life. And that momentary joy is not well-being.</p>
 
-<p>At the time, he was starting out in a new career. I was working part-time as a physician, and for over a decade had taken any opportunity I could to teach about mental health and stress resilience at conferences. </p>
-<p>Anyone who knew me well knew that I found the practice of medicine deeply frustrating. My true passion was preventive education, and my greatest professional dream had always been to transition to full-time speaking work.</p>
-
-
-<p>While we were dating, he had decided against having children. So, this wasn’t about me being an absent, traveling mother. </p>
-<p>I sat there, feeling vaguely ill. What was I to do? He was essentially asking me to give up my dream.</p>
-<p>Yet, here was a man I loved, who shared so many common interests and values. He wanted to marry me. When would that come along again?</p>
-
-<p>In the seconds of silence that followed, I did some quick mental gymnastics. Though I received multiple speaking invitations a year, I wasn’t traveling that much. I’d written a book and had some exciting moments, like being a guest on "The Today Show" and other national programs, but I hadn’t had any recent breakthroughs.</p>
-
-
-
-  
-
-
-<p>My biggest dreams probably weren’t going to come true. It seemed better to choose the guy. To choose love. Isn’t that always the right choice?</p>
-<p>I didn’t consider that I would never have asked him to give up his dreams. Also, my dreams weren’t of the pipe-dream variety. I already had considerable success in the work that I loved to do. Just like the women in those Christmas movies.</p>
-
-<p>I said yes. Sort of. </p>
-<p>“Well, nothing is really happening with my speaking career anyway.”<br><br>I remember secretly hoping that if my speaking opportunities increased, he might eventually change his mind. </p>
-<p>A few days later, I shared our conversation with a mentor. Though she lived a very traditional life, she disapproved of his conditions. </p>
-
-<p>“Don’t marry him,” she counselled. </p>
-<p>I tried to call off or delay the wedding. It didn’t go over well. So, I quickly abandoned that tack and resumed my “love and marriage are what matter” position.</p>
-<p>It’s hard to write about what happened next. When someone wants to control your career choices, they may also seek to control other areas of your life. </p>
-
-<p>That’s not to say that healthy couples don’t make compromises. There’s a difference between compromise and control. In the haze of romance, control can be tough to spot. When I look back, this conversation was just one of several early warning signs.</p>
-<p>I am now divorced.</p>
-<h2>Recognizing Career Control as a Relationship Warning Sign</h2>
-
-<p>My advice to women who find themselves at the same crossroads, having to choose between the work they love and a man:</p>
-<ol>
-<li>If he doesn’t like or respect the work that you love, that’s a red flag. </li>
-<li>If you’re being asked to sacrifice something that’s deeply important to you, would he be willing to do the same?</li>
-<li>A woman who maintains her own income and professional independence has more options if she finds herself in a harmful situation.</li>
-<li>Don’t confuse romance with reality. A man can be romantic, with some truly great qualities, and still engage in controlling, abusive behavior.</li>
-<li>If, like me, you get swept up by romance and tend to ignore or diminish relationship flags, <em>stop watching Christmas movies. </em>And romantic comedies, in general.</li>
-</ol>
-
-<p>I’ve now been doing the work that I love most in the world, full-time, for the last six years. </p>
-<p>It turns out that the dreams I was prepared to give up really did come true. </p>
-<p><em>© Copyright 2026 Dr. Susan Biali, MD</em></p>
+<h2>Why All Four Dimensions Matter</h2>
+<p>So if you are feeling like something is missing in your life, or you can't control certain aspects of your life, look to these other elements of well-being. Are your basic needs being met? Do you feel connected to others? Do you have enough freedom to make choices and pursue things that matter to you? Do you feel good about the life you're living? Broadening your idea of your well-being can help even when one area is struggling.</p>
 
             
       <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
       <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/prescriptions-for-life/202612/the-hidden-dangers-of-holiday-romance-movies" target="_blank">Read the original article on Psychology Today →</a>
+        <a href="https://www.psychologytoday.com/us/blog/people-planet-profits/202612/what-does-it-really-take-to-thrive" target="_blank">Read the original article on Psychology Today →</a>
       </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/prescriptions-for-life/202612/the-hidden-dangers-of-holiday-romance-movies</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/prescriptions-for-life/202612/the-hidden-dangers-of-holiday-romance-movies</guid>
-            <dc:creator><![CDATA[Susan Biali  M.D.]]></dc:creator>
+            <link>https://www.psychologytoday.com/us/blog/people-planet-profits/202612/what-does-it-really-take-to-thrive</link>
+            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/people-planet-profits/202612/what-does-it-really-take-to-thrive</guid>
+            <dc:creator><![CDATA[Lauren Florko Ph.D.]]></dc:creator>
             <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/snow_couple_stocksnap-valentine-2597454.jpg?itok=AqXef8Ot" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[The Hero’s Final Journey: What Dying Teaches Us About Living]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/scott_allison2011_2.jpg?itok=g8MrNj_U" alt="Scott T Allison Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Wisdom</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">The Hero’s Final Journey: What Dying Teaches Us About Living</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Sometimes the greatest act of courage involves letting go.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Existential courage involves facing mortality without abandoning one's commitment to living meaningfully.</li><li style="margin-bottom:6px;">Personal growth can occur through relinquishing outdated identities, attachments, and expectations.</li><li style="margin-bottom:6px;">Psychological maturity involves making peace with the imperfections and incompleteness of one's life.</li>
-            </ul>
-          </div>
-                    <p>In an episode of the medical drama "The Pitt," a physician offers a dying patient's family four simple sentences to say as they prepare to say goodbye: "I love you," "Thank you," "I forgive you," and "Please forgive me." </p>
-<p>These statements are intended to ease the pain of dying for both the patient and surviving family members. The words are simple, yet reflect the deepest needs of the human heart. While the field of psychology has proven invaluable for helping people live a better life, psychologists have only recently explored the best practices for dying a better death.</p>
-
-<p>How might the new academic field of heroism studies help people reach the completion of their lives? Heroism is usually associated with dramatic acts of bravery. We celebrate people who overcome adversity, help others, and perform noble acts of bravery. If heroism involves pursuing a cause that is larger than ourselves, then the successful navigation of the final stage of life may be the most heroic journey that we encounter.</p>
-
-<h2>The Forgotten Art of Dying</h2>
-<p>The idea that dying well requires courage isn’t new. During the late Middle Ages, Christians developed a philosophy known as the <em>Ars Moriendi</em>, or “the art of dying.” <em>Ars Moriendi </em>gives practical spiritual guidance to people who were approaching death. This guidance encourages people to seek forgiveness, practice gratitude, find peace, settle their affairs, and let go of attachments to worldly possessions.</p>
-
-<p>Most importantly, these texts redefine what heroism might look like. While popular culture portrays heroes as superhumans who conquer obstacles, the <em>Ars Moriendi</em> offers a counterintuitive understanding of heroism. It suggests that one of our greatest acts of courage involves surrender rather than conquest.</p>
-
-<p>We spend much of our lives striving, accumulating, and accomplishing. We’re taught that hard times can be resolved through persistence and hard work. Unfortunately, not every kind of adversity can be overcome through force of will. The poignant scene in "The Pitt" demonstrates that facing death may change all the rules we know about heroism.</p>
-
-<h2>Existential Courage</h2>
-<p>Psychologists have long been aware of the transformative power of confronting mortality. Existential psychologists such as Rollo May and Irvin Yalom argued that a heightened awareness of our death can inspire us to live a more meaningful life. In short, an honest confrontation with our own mortality can deepen our appreciation of our lives.</p>
-
-<p>My colleague Rod Kramer has described this capacity as <em>existential courage</em>. Existential courage does not involve the removal of fear. Instead, it is the willingness to face fear directly when confronting life’s ultimate limitations. It allows us to remain vulnerable while continuing to love, confront challenges, and handle our limitations gracefully.</p>
-
-<p>This kind of courage is not the kind of courage seen in conventional heroism. Existential courage asks us to accept, to trust, and to let go of control. Paradoxically, an act of surrender may represent a human being’s noblest victory.</p>
-<h2>Becoming Through Unbecoming</h2>
-<p>Recently, my longtime co-author George Goethals and I have emphasized that heroism is fundamentally a process of "becoming." Human growth involves honing our strengths, acquiring wisdom, and discovering new possibilities for ourselves and others. Sometimes, we argue, becoming requires <em>unbecoming</em>. How might this work?</p>
-
-<p>Franciscan writer Richard Rohr offers an example. In his book <em>Falling Upward</em>, Rohr argues that the first half of life is often devoted to building a self-identity. We achieve as much as we can while accumulating tangible goods and possessions. But Rohr argues that the second half of life involves letting go of those very things that we held dear in the first half. Our priorities shift 180 degrees. What once served us well in our youth may constrain our development in the latter half of our lives.</p>
-
-
-
-  
-
-
-<p>Charles Dickens vividly captured this process in <em>A Christmas Carol</em>. Ebenezer Scrooge’s transformation begins when he confronts his own mortality. Seeing the inevitability of his death prompts him to let go of his greed, ambition, and narrow self-interest. By releasing the self that once served him, he becomes more fully himself. </p>
-
-<p>The same principle applies beyond the final chapter of life. Growth often requires releasing old identities, resentments, ambitions, and expectations. We become wiser not only by what we gain but also by what we are willing to toss away.</p>
-<h2>Practicing the Art of Letting Go</h2>
-<p>While the <em>Ars Moriendi</em> was intended to provide guidance to those who are dying, it is especially useful for those of us still on our life journeys. Each day presents us with opportunities to practice the courage of letting go. We can release our need to control others, for example. We can abandon our attachment to status, our need to be right, and our lingering resentments. We can let go of the belief that life must unfold exactly as we had planned. </p>
-
-<p>It's important to remember that letting go does not mean caring less. It means releasing what prevents us from caring more deeply about what truly matters in life. That may be the deepest lesson behind the four sentences offered in "The Pitt." They are not just instructions for saying goodbye; they are also instructions for living a life of service and love for others. Why wait until our final days to express love, gratitude, and forgiveness?</p>
-
-<p>The heroic journey isn’t simply about demonstrating strength and conquering obstacles. It is also about discovering what we no longer need to carry. Indeed, one of our greatest acts of heroism may be learning to cherish life without needing to hold onto it forever.</p>
-
-            
-      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
-      <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/why-we-need-heroes/202612/the-heros-final-journey-what-dying-teaches-us-about-living" target="_blank">Read the original article on Psychology Today →</a>
-      </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/why-we-need-heroes/202612/the-heros-final-journey-what-dying-teaches-us-about-living</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/why-we-need-heroes/202612/the-heros-final-journey-what-dying-teaches-us-about-living</guid>
-            <dc:creator><![CDATA[Scott T Allison Ph.D.]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/letting_go_leaf_2.png.jpg?itok=6u-0Cdpi" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[10 Ways to Be the Best Long-Term Partner Possible]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2026-07/ira.png.jpg?itok=AdEBYxq-" alt="Ira Israel LMFT" style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Relationships</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">10 Ways to Be the Best Long-Term Partner Possible</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">The secret to lasting intimacy is dropping assumptions and cultivating wonder.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">The familiarity we forge in romantic relationships can paradoxically erode our fascination with our partners.</li><li style="margin-bottom:6px;">Emotional intimacy requires the humility to recognize that our understanding of another person is incomplete.</li><li style="margin-bottom:6px;">One of the most generous expressions of love is affording our partners the psychological freedom to evolve.</li>
-            </ul>
-          </div>
-                    <p>Many years ago, I took a psychology class where a fellow student asked the teacher a seemingly innocent question: “What’s the secret to your 26-year marriage?”</p>
-<p>Without missing a beat, the teacher replied with a smile, “I have no idea who my wife is.”</p>
-<p>Puzzled, the student pressed further. “But what’s the secret to having a successful marriage that lasts 26 years?”</p>
-
-<p>The teacher repeated, “I have no idea who my wife is.”</p>
-<p>Now frustrated, the student raised his voice. “Yeah, but what’s the secret to making a marriage last for 26 years???”</p>
-<p>Still grinning, the teacher replied, “I have no idea who my wife is." Then added, <em>"I have no idea who my wife is because 26 years ago, I made a commitment to live in the splendor of getting to know that woman every day for the rest of my life</em>.<em>”</em></p>
-
-<p>What the teacher was describing was a wedding vow of intellectual humility that few people dare to commit to.</p>
-<p>We spend the first few months of a romantic relationship fascinated by another human being: their childhood, aspirations, desires, dreams, idiosyncrasies, and most embarrassing moments. Then something occurs, and many of us subconsciously decide that our research is complete. The irony is that the very familiarity we worked so diligently to establish actually undermines the intimacy we truly crave.</p>
-
-<p>As Heraclitus observed, we cannot step into the same stream twice, yet we routinely expect our partners to be psychologically identical to the people we fell in love with decades ago. In <em>The Art of Loving,</em> Erich Fromm conceptualized love not as a feeling but as an activity requiring knowledge, care, responsibility, and respect. After nearly two decades of practicing psychotherapy, I believe that following 10 practices will help us become the best long-term partners possible.</p>
-
-<p><strong>1. Replace Certainty With Curiosity</strong></p>
-<p>Few expressions are more detrimental to intimacy than “I know exactly what you're going to say.” Perhaps your partner would say something different if you gave them the space to do so. When we continually anticipate people's responses, we are inadvertently reinforcing the very patterns that we find frustrating as well as thwarting our own desire for novelty. Allow your partner to surprise you.</p>
-
-<p><strong>2. Recognize Bids for Connection</strong></p>
-<p>The Gottmans emphasize the significance of seemingly inconsequential attempts to establish connection. “Wow, what a beautiful sunset” may really have very little to do with the sunset; it may be an invitation to share a moment together. Relationships are sustained by our authentic in-the-moment responses to such invitations.</p>
-
-<p><strong>3. Listen Without Trying to Fix Anything</strong></p>
-<p>Sometimes the most loving thing we can do is resist the temptation to demonstrate our intelligence and resourcefulness. When our partners are supposedly griping about, say, a situation at work, solutions may land as criticism; our partners may simply want to vent. Before dispensing advice, ask your partner how you can best support them.</p>
-
-
-<p><strong>4. Cultivate Your Sense of Wonder</strong></p>
-<p>One of the great privileges of real intimacy is having access to another person's phenomenological universe—another way of experiencing the world. People change their minds given different contexts. Drop your assumptions and be genuinely curious about your partner.</p>
-<p><strong>5. Make Your Appreciation Specific</strong></p>
-
-<p>Expressing appreciation strengthens romance, particularly when it communicates recognition of another person's qualities. Tell your partner something you admire about them that they might not know you notice. We all harbor a desire to be seen and appreciated.</p>
-<p><strong>6. Appreciate Your Partner's Uniqueness</strong></p>
-<p>In <em>Mating in Captivity, </em>Esther Perel explores the tension between security and novelty. Our partners are not merely our co-parents, traveling companions, Netflix buddies, and emergency contacts. They are multitudes.</p>
-
-
-
-  
-
-
-<p><strong>7. Learn How Your Partner Receives Love</strong></p>
-<p>We often express affection in the ways we ourselves most appreciate receiving it. However, an elaborate birthday gift may be less meaningful to our partner than an uninterrupted afternoon together.</p>
-<p><strong>8. Create Novel Experiences Together</strong></p>
-<p>Research by Arthur Aron suggests that participating in new activities together enhances relationship quality. Part of the exhilaration of falling in love is that we encounter new things about ourselves in the presence of another person. Shared adventures provide the opportunity to rediscover not only our partners but also ourselves.</p>
-
-<p><strong>9. Repair Rather Than Adjudicate</strong></p>
-<p>During arguments, couples often devote extraordinary amounts of energy to establishing whose recollection of an event is more accurate. <a href="https://www.psychologytoday.com/us/blog/authenticity-101/202612/3-ways-to-immediately-de-escalate-arguments">The map is not the territory.</a> Being vindicated and being connected are sometimes mutually exclusive.</p>
-<p><strong>10. Remain Interested in Who Your Partner Is Becoming</strong></p>
-
-<p>We often celebrate anniversaries by reminiscing about who we were when we met; maybe we should also celebrate them by asking who we are becoming? One of the most generous things we can offer someone is the freedom to evolve without making them feel that their evolution constitutes a betrayal of the person we originally fell in love with.</p>
-
-<p>So maybe the secret to being the best long-term partner possible is to give up our fantasies that our knowledge of our partners could ever be complete? There is something sexy about waking up next to someone you have known for decades as if you're meeting them for the first time.</p>
-
-            
-      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
-      <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/authenticity-101/202612/10-ways-to-be-the-best-long-term-partner-possible" target="_blank">Read the original article on Psychology Today →</a>
-      </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/authenticity-101/202612/10-ways-to-be-the-best-long-term-partner-possible</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/authenticity-101/202612/10-ways-to-be-the-best-long-term-partner-possible</guid>
-            <dc:creator><![CDATA[Ira Israel, LMFT]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-katerina-holmes-5910779.jpg?itok=v_vs10-S" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Have Yourself a Merry Little Midlife]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2026-08/lindsey_harrington_-_credit_gary_pardy-removebg-preview_1_.png.jpg?itok=aucrlemv" alt="Lindsey Harrington" style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Midlife</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Have Yourself a Merry Little Midlife</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">How to push back against seasonal expectations.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Christmas can feel like obligatory busy work and a tone-deaf distraction from global catastrophes.</li><li style="margin-bottom:6px;">Internal and external holiday pressure may compound burnout and other midlife symptoms.</li><li style="margin-bottom:6px;">You may not have a peer group with concurrent experiences and milestones to commiserate and celebrate with.</li><li style="margin-bottom:6px;">There are ways to take your power back and build an intentional, meaningful, and restorative holiday season.</li>
-            </ul>
-          </div>
-                    <p>I used to love Christmas. The break from life’s regularly scheduled programming. The opportunity to slow down and focus on family and friends. Forgetting what day it was as I floated around my elaborately decorated childhood home in my pajamas, eating cheese and making plans for which parties to attend that night.</p>
-
-<p>But Christmas has come to feel like a part-time job I pick up in November. It’s a holiday-themed to-do list alongside all my normal to-do lists, which no longer seem to take a seasonal break. It’s busy work I feel obligated to do, and a tone-deaf distraction from all the co-occurring global catastrophes.</p>
-
-<p>Is my millennial midlife burnout murdering my holiday cheer? Have I been holiday red-pilled, and merely woken up to what the season has always been about? Or am I Scrooge’s middle-aged anti-capitalist cousin who needs a good old-fashioned holiday haunting? I don’t know, but one thing’s for sure: Midlife Christmas hits different. I even found a <a href="https://www.youtube.com/watch?v=FaqhdRqt05E">song about it!</a></p>
-
-<h2>The Reason for the Season...al Depression</h2>
-<div class="insertArea ck-widget">
-<div class="image-article-inline-half">
-<div class="insert-inner">
-<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/pexels-olga-volkovitskaia-131638009-19420508.jpg?itok=BfPqDcXY" width="320" height="480" data-insert-type="image" title="Olga Volkovitskaia/Pexels" alt="Olga Volkovitskaia/Pexels"></div>
-<div class="caption"> </div>
-<div class="insertArea--origin subtext">Source: Olga Volkovitskaia/Pexels</div>
-</div>
-</div>
-</div>
-<p>The mountain of expectations can seem insurmountable and pointless. These include those placed on you by others and those you have placed on yourself. Especially if you are a woman who has internalized the responsibility of creating a Martha Stewart-style celebration that will live on in the hearts of loved ones for years to come. As described in a <a href="https://www.forbes.com/sites/christinecarter/2025/12/22/midcareer-anxiety-is-peaking-millennial-women-are-recalibrating/">2025 Forbes article</a> by Christine Carter,<em> </em>“the question for midcareer women has shifted from what they wanted in their twenties to what balance of work, income, time, and energy will keep them whole in their forties.” And that is absolutely the case for Christmas too.</p>
-
-<p>In Bente Heimtun’s 2019 research paper, "<a href="https://www.sciencedirect.com/science/article/pii/S0160738319300490">Holidays with aging parents: pleasures, duties and constraints</a>,"<em> </em>he<em><strong> </strong></em>explains that holidaymaking can be a series of intergenerational obligations, particularly for women, who grapple with heteronormative expectations and duty, alongside a desire for agency and independence, and genuine love and care. Heimtun describes holidays as intimate, relational, and social spaces, underpinned by cultural power relations. No wonder I’m tired!</p>
-
-<p>Compounding this, millennials are considered to be the most varied generation of all time. Some of us have newborns while others are empty-nesters or childfree (<a href="https://www.psychologytoday.com/us/blog/the-middle-aged-millennial/202610/childfree-midlife-millennials">like me!</a>). Many boomers are living longer while their children are having children later, meaning you may be among the many who are caregiving for children and parents simultaneously. You may not have a peer group with shared experiences and milestones happening concurrently to commiserate with. </p>
-
-<p>The timeline for life events no longer follows the traditional script, and while this is wonderful, it does complicate things. The narratives have changed and diversified. So too must the expectations.</p>
-<h2>How you might reclaim some holiday magic this year</h2>
-<ul>
-<li>Give yourself a cup of kindness: Don’t just run to the next <em>to-do</em> on your list. Slow down, enjoy the good moments, and fully experience the bad ones too. Complete the stress cycle by exercising, crying, or screaming into the void, as discussed in Emily and Amelia Nagoski's brilliant book <em>Burnout: The Secret to Unlocking the Stress Cycle.</em></li>
-<li>Take what you love and leave the rest: The world won’t end if you don’t put up lights this year or bake six kinds of cookies. Don’t just go through the motions; interrogate your feelings around norms and traditions and decide what is important to you and what isn’t. Act accordingly. </li>
-<li>Create new traditions that align with your values and beliefs: Meaning is more important than tradition (unless those traditions are meaningful to you). Last night, I went to the Halifax waterfront with my typewriter and wrote custom poems for passersby. The proceeds were donated to<a href="https://chuffed.org/project/188442-help-abeer-get-to-egypt"> a cause I care about.</a> It was the highlight of my holiday season thus far.</li>
-<li>Keep some moments intentionally offline (I struggle with this one): Our tech oligarchs don’t have our best interests at heart, and it’s not our responsibility to feed the algorithm its Christmas pudding. Serving up our private moments for public consumption can result in a performative holiday season—a decidedly draining proposition.</li>
-</ul>
-
-<p> So, whatever you celebrate and however you choose to celebrate it (or not), I hope your solstice season is restorative—whatever that looks like for you at millennial midlife.</p>
-
-            
-      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
-      <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/the-middle-aged-millennial/202612/have-yourself-a-merry-little-midlife" target="_blank">Read the original article on Psychology Today →</a>
-      </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/the-middle-aged-millennial/202612/have-yourself-a-merry-little-midlife</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/the-middle-aged-millennial/202612/have-yourself-a-merry-little-midlife</guid>
-            <dc:creator><![CDATA[Lindsey Harrington]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-olga-volkovitskaia-131638009-19420508.jpg?itok=-Lofl1DV" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[The Psychology of Sick Shaming]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2026-08/frank_spinelli__1_.png.jpg?itok=Pe1tWSvU" alt="Frank Spinelli M.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Bias</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">The Psychology of Sick Shaming</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Why do we doubt people who can’t prove they’re sick?</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Illnesses that have no definitive test are often met with doubt, from clinicians and from friends.</li><li style="margin-bottom:6px;">People tend to trust tests more than testimony and want to believe illness is earned.</li><li style="margin-bottom:6px;">Leading with concern instead of doubt can ease the shame people with hard-to-prove illnesses carry.</li>
-            </ul>
-          </div>
-                    <p>A longtime friend I’ll call Lidia has celiac disease. “Biopsy-proven,” she says, nearly every time she asks our server to confirm whether the kitchen can prepare her meal safely. “I have to say that,” Lidia tells me. “Otherwise they just think I’m exaggerating.”</p>
-<p>Cue my eye roll. It’s a reflex I’m not proud of. Why would she lie about having an autoimmune disease?</p>
-
-<p>But the longer I thought about it, the more I had to admit that I’d been skeptical of her over the years. Before her biopsy-proven diagnosis, Lidia was what my mother called a person in search of a disease: someone who blamed every symptom on an ailment no clinician had yet diagnosed—fatigue, indigestion, bloating, abdominal pain, rosacea, nausea. Back then, I thought, <em>You name it; Lidia had it.</em></p>
-
-<p>I began to wonder why I felt skepticism toward my good friend instead of concern. What about vague symptoms makes some of us raise an eyebrow in doubt? Do we suspect people of inventing a diagnosis to excuse their poor choices? Or is the science behind some diagnoses still too inconclusive for clinicians to agree, leaving the rest of us to take sides? Either she has an illness no one has found yet, or it’s all in her head. And if no one can say which, are people like Lidia meant to go through life feeling ashamed of being sick?</p>
-
-<h2>The Poster Child for Sick Shaming</h2>
-<p>To answer those questions, I had to think back to the poster child of sick shaming—chronic fatigue syndrome (CFS)—a disease that for decades was misunderstood and polarizing among the medical and lay communities. Dubbed the “Yuppie Flu” in the 1980s, CFS was framed as more of a lifestyle complaint among affluent professionals.</p>
-
-<p>Science has advanced, even though public opinion lags.</p>
-<p>In 2015, the Institute of Medicine reviewed the evidence and concluded that myalgic encephalomyelitis/chronic fatigue syndrome (ME/CFS) is a complex systemic disease. Yet getting a diagnosis remains difficult, partly because clinicians are skeptical.</p>
-
-<p>The CDC estimates that up to 3.3 million Americans have ME/CFS, and the overwhelming majority have never been diagnosed by a clinician. To this day, no single lab test can confirm ME/CFS.</p>
-<p>Vague symptoms, no definitive diagnostic test, and a name that sounds like you’re tired, not ill, create a trifecta of distrust. The Institute of Medicine warned that the name alone invites people to trivialize and stigmatize the illness.</p>
-
-<p>Since 2023, I have been working in the COVID-19 space. Post-COVID conditions, also known as long COVID, have been met with the same skepticism as chronic fatigue syndrome. They share similar vague symptomatology, and to date, no definitive test or biomarker exists to diagnose long COVID.</p>
-<p>Given my advocacy work supporting people with long COVID, you’d think I’d be less skeptical of Lidia.</p>
-
-<h2>Several Forces Appear to Be at Play Here</h2>
-<p>We trust tests: A biopsy, a scan, or blood biomarkers feel like proof we can wrap our brains around more than someone’s intermittent and relapsing symptoms. That’s why Lidia leads with “biopsy-proven” each time she orders at a restaurant.</p>
-<p>Philosopher Miranda Fricker calls this testimonial injustice: A speaker is given less credibility than she deserves, not because her account is inconsistent, but because of who she is or what she is describing. Researchers have since applied this concept to ME/CFS and other contested illnesses.</p>
-
-<p>Then there’s what social psychologist Melvin Lerner called the just-world hypothesis: our need to believe that people get what they deserve. If illness is earned through bad habits, then it can’t happen to me.</p>
-<p>Gender plays a role, too. In a 2023 study in the <em>Journal of Experimental Social Psychology</em>, researchers described a “gender-pain exaggeration bias,” a tendency to assume that women dramatize their pain.</p>
-
-
-
-  
-
-
-<p>And finally, when clinicians can’t agree, that can give many a reason to doubt the patient.</p>
-<h2>More Curiosity, Less Skepticism</h2>
-<p>The bottom line is we shouldn’t believe everyone who self-diagnoses by typing their symptoms into ChatGPT. But there’s plenty of space between unquestioning belief and reflexive doubt.</p>
-
-<p>A few things to consider:</p>
-<ol>
-<li><strong>Notice the reflex to doubt. </strong>Don’t judge yourself, but consider what the person’s complaints bring up in you.</li>
-<li><strong>Distinguish between what’s unexplained and what’s unreal. </strong>Science hasn’t found a test for everything. Remember, celiac disease was once a mysterious set of complaints dismissed as indigestion.</li>
-<li><strong>Lead with concern, not dismissiveness. </strong>Oftentimes, the person complaining wants you to listen, not judge.</li>
-</ol>
-
-<p>Lidia shouldn’t have to say “biopsy-proven” to be taken seriously. At the same time, I should stop rolling my eyes when she does. Next time Lidia says it, I’d like to be the friend who tells her she doesn’t need to.</p>
-
-            
-      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
-      <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/decoding-shame/202612/the-psychology-of-sick-shaming" target="_blank">Read the original article on Psychology Today →</a>
-      </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/decoding-shame/202612/the-psychology-of-sick-shaming</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/decoding-shame/202612/the-psychology-of-sick-shaming</guid>
-            <dc:creator><![CDATA[Frank Spinelli M.D.]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-karola-g-5207357.jpg?itok=5QgWoTIR" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[The Alarm That Never Switches Off]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/mitzibiopic.png.jpg?itok=ZckQpnKr" alt="Mitzi Perdue MPA" style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Post-Traumatic Stress Disorder</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">The Alarm That Never Switches Off</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">One journalist’s story shows how trauma can keep the mind hyper-alert.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Journalists are vulnerable to PTSD as much as combat veterans.</li><li style="margin-bottom:6px;">For Fatima Tlis, living under a repressive dictatorship as a journalist meant dealing with constant threat.</li><li style="margin-bottom:6px;">Support helped Tlis regain sleep and connection, even as PTSD symptoms persisted for 19 years.</li>
-            </ul>
-          </div>
-                    <p>Fatima Tlis began her career in 1995 as a reporter in what was once the country of Circassia, in Russia's North Caucasus. Her episodes of anxiety began in 1998 when an attack on her and her television crew left her in intensive care. "Since then,” as she puts it today, “it all just kept going on and getting worse."</p>
-
-<p>Another time, 15 masked agents from the FSB, Russia's security service, stormed her parents' house. When her father asked why, they snidely told him, "Ask your daughter. She knows." </p>
-<p>Her parents were terrified, and she endured not only her fear for her parents, but also the guilt of knowing that her activities were responsible for it.</p>
-
-<p>One day, men in a car blocked her outside a bank in Nalchik. "If you want to see your kids again, just get in the car," one demanded. She got in. The men took her phone and drove her to a forest, where she says they kicked her and burned her fingertips with cigarettes, telling her, with casual cruelty, that what they were doing would help her "write better."</p>
-
-<p>Looking back on that experience, she remembers that her fear for her children was greater than the physical pain.</p>
-<p>The authorities also worked to isolate her from friends. State media labeled her a CIA agent and a Mossad agent, with the result that even friends crossed the street to avoid her. One explained to her over a public pay phone why this was happening. "Every time I talk to you, the FSB comes and questions me."</p>
-
-<h2>The Guilt That Outlasts the Fear</h2>
-<p>Worry for her children’s safety became too much for her, and in March 2007, she left for the U.S., where she and her family were granted political asylum. But although leaving brought relief from the ongoing danger, it didn’t bring her peace. </p>
-<p>She knew that there were people still there who had counted on her to be a witness for truth, people who knew that without the truth being told, there would be zero accountability or redress for the repression the regime was inflicting on its people.</p>
-
-<p>"I felt helplessly guilty for leaving the Caucasus," she said.</p>
-<p> In addition, even though safely in the United States, anxiety was still a constant companion. "I was always expecting something horrible to happen to my kids," she said. "I couldn't help it."</p>
-<p>When a child did not answer the phone, she had "a complete, like, shaking-from-toe-to-head panic attack." She was also experiencing insomnia and severe anxiety, and “an unending feeling that more horrible things would happen.”</p>
-
-<p>She was experiencing PTSD symptoms. And she discovered that the mind’s danger alarm can keep running long after the danger passes. Years of living under threat had taught her to stay hyper-alert for warning signs, so even a missed call felt like the worst news. Anxiety had become a habit. "That feeling is still in me," she said.</p>
-
-
-<h2>An Occupational Hazard for Journalists</h2>
-<p>Tlis is not alone as a journalist experiencing PTSD. It’s an occupational hazard. Frank M. Ochberg, a pioneering psychiatrist in the study of psychological trauma and a founder of the Dart Center for Journalism and Trauma, said in a recent phone call, “A journalist can have PTSD absolutely as much as a combat soldier.” </p>
-
-<p>For years, Tlis would not admit, even to herself, that she had PTSD. Part of the reason, she said, is that “in areas once part of the former Soviet Union, people are socialized to feel that it's a weakness to admit to mental health issues.”</p>
-<p>However, whether she intended to admit her PTSD or not, the health professionals she encountered as part of her Nieman fellowship at Harvard had no trouble figuring out what was going on. She remembers that a brain scan showed "severe signs of PTSD, with all these bright red zones lit up."</p>
-
-
-
-  
-
-
-<p>For the first time, she got at least some relief. Ochberg helped her name what was happening. “He would answer my phone calls regardless of the timing and would spend hours talking to me. He guided me through the darkest places,” Tlis says. </p>
-<p>Her insomnia and panic are, as she says, "much, much better than they used to be." And for the first time in her adult life, she said, she feels "a little bit safer. I can laugh and smile, and socialize again, and that’s a huge improvement."</p>
-
-<p>For Tlis, the danger ended. Yet the alarm, even 19 years later, hasn’t entirely switched off.</p>
-
-            
-      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
-      <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/to-end-human-trafficking/202612/ptsd-the-alarm-that-never-switches-off" target="_blank">Read the original article on Psychology Today →</a>
-      </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/to-end-human-trafficking/202612/ptsd-the-alarm-that-never-switches-off</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/to-end-human-trafficking/202612/ptsd-the-alarm-that-never-switches-off</guid>
-            <dc:creator><![CDATA[Mitzi Perdue MPA]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/img_6880.jpg?itok=IGiyEpIp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[When Injustice Can Motivate, Not Depress]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/me_in_a_hat-removebg-preview.jpg?itok=2KUoYuap" alt="Louise Smyth, Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Post-Traumatic Growth</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">When Injustice Can Motivate, Not Depress</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Suffering an injustice can be the start of a more meaningful life.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Injustices are strongly linked to moral injuries.</li><li style="margin-bottom:6px;">How a person moves on from an injustice will impact their psychological development.</li><li style="margin-bottom:6px;">Accepting that an injustice happened and moving on from it can be transformative, personally and socially.</li>
-            </ul>
-          </div>
-                    <p>Many of the most influential people who have ever lived are well acquainted with injustice. They have lived lives and survived circumstances where they have been abused, mistreated or dehumanised to some degree. Malala Yousafzai, Nelson Mandela and Emmeline Pankhurst all found a way to thrive as a result of the injustices they endured. They also have one thing in common: they used the injustices they survived to try to help others not suffer the same pain and cruelty. This is the key to self-actualisation and living a good, meaningful and fulfilled life.</p>
-
-<p>An injustice has a psychological impact on a person, as it can be destabilising, degrading, confusing and debilitating because it is unfair and unnecessary. It can be perpetrated by lovers, friends, groups of people, institutions and systemic failings. It can involve betrayal and loss of autonomy, freedom and resources. Corruption is unjust, as are abuse, neglect and dishonesty. All are harmful actions and behaviours.</p>
-
-<h2>Alchemising Moral Injury</h2>
-<p>Moral injury is when someone has been impacted by an injustice that has adversely harmed them psychologically, socially and often spiritually. It is an event that has deeply violated their often deeply held moral beliefs. It can leave a person feeling angry, ashamed, disillusioned, helpless and scared. While these are deeply unpleasant emotions to process and work through, if harnessed and used constructively, rather than destructively, they can be a catalyst for change and action (Litz and Walker, 2025).</p>
-
-<p>Rather than internalising the injustice, you can use it externally to recognise wider societal and cultural problems, and channel your emotional responses into advocacy, education and accountability. You can turn your pain into power; that is how you can alchemise painful experiences.</p>
-<h2>Post-traumatic Growth as an Actualising Process</h2>
-
-<p>Trauma impacts our ability to trust ourselves and others. A traumatic experience is psychologically damaging and requires attention and time to heal and move on from, in most cases. In more severe cases, full recovery may not be an option; however, progress and living with the experiences are definitely possible. </p>
-
-<p>Post-traumatic growth is the process where a person begins to move on from the experience, with the knowledge that it cannot be changed, that it is a part of their story, and that they have survived and the threat no longer exists to the same extent (Boals et al., 2024). That does not mean that survivors are finding something positive in what happened to them, nor should they feel compelled to find meaning in what happened. Nobody should feel ashamed or guilty about how they decide to live after their experiences, for many people there is no meaning in what happened; it was simply wrong. </p>
-
-<p>Injustices are not inherently traumatic, but many of them are traumatising, particularly acts of abuse and terrorism. These events can prompt people to reconsider their identity, priorities, relationships, capabilities and aspirations.</p>
-<p>Many people discover that they are stronger than they had previously recognised. Others develop more confidence, independence, compassion, determination, empathy and understanding. This is a powerful, although painful, way of acquiring new wisdom and skills.</p>
-
-
-<p>The experience can become a catalyst for personal development, not because suffering is beneficial, but because people can personally develop and thrive as a response to what they have been forced to endure. The human spirit can survive incredible injustices, as Friedrich Nietzsche stated: <em>“Those who have a ‘why’ to live can bear almost any ‘how’.”</em></p>
-
-<h2>Finding Purpose in Pain</h2>
-<p>In many injustices there can be an opportunity, and that is what I believe we should seek when navigating the aftermath of the experience. In many circumstances, the experience may be exposing a greater issue that extends beyond the individual experience. The event or situation may expose problems that extend far beyond the individual (Tedeschi, Moore and Greene, 2025).</p>
-
-
-
-  
-
-
-<p>People may come to learn that their experiences have given them unique insight, knowledge and motivation to help others navigate similar circumstances. Their perspective is coming from lived experience rather than detached conceptual and theoretical learning, which could be invaluable to people navigating similar experiences.</p>
-
-<p>As a result, they may become advocates, researchers, campaigners or professionals and be engaged in finding ways to stop further injustices from happening. They will find meaning in the experience and become motivated to be involved in the change they wish to see happen. That does not mean that the injustice is excused or considered acceptable; it means that it has been used as a motivator for personal and cultural development. It is an empowering process, and I believe it is how survivors and victims of injustice can reclaim their power, autonomy, and sense of self.</p>
-
-<h2>Turning Moral Pain Into Personal Power</h2>
-<p>Injustice can lead to a more confident, fulfilling and meaningful life, particularly when the survivor finds ways to use their pain constructively for the benefit of others. Sometimes, the experiences that challenge us most deeply also reveal what matters most. If you have a calling to make other people’s lives better because of the hardships you have endured, consider answering it. You cannot change what happened to you, but you can decide what you want to do with the experience. And that might change your life and the lives of others for the better. </p>
-
-            
-      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
-      <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/the-neurodivergent-therapist/202612/when-injustice-can-motivate-not-depress" target="_blank">Read the original article on Psychology Today →</a>
-      </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/the-neurodivergent-therapist/202612/when-injustice-can-motivate-not-depress</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/the-neurodivergent-therapist/202612/when-injustice-can-motivate-not-depress</guid>
-            <dc:creator><![CDATA[Louise Smyth Ph.D.]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-olcayertem06-10989909.jpg?itok=zJRHEU7B" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Morality as a Mental Shortcut]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2023-10/20220519_083824-removebg-preview.jpg?itok=wGcI7Sfp" alt="Walter Veit Ph.D. " style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Philosophy</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Morality as a Mental Shortcut</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Moral rules may be heuristics that spare bounded minds a lot of costly thinking.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Moral rules act as mental shortcuts, guiding actions without costly debate or calculation.</li><li style="margin-bottom:6px;">"Thin" morality is outward compliance; "thick" morality stems from genuine moral motives.</li><li style="margin-bottom:6px;">Moral heuristics limit options, guide the search for information, and tell us when to stop searching.</li>
-            </ul>
-          </div>
-                    <p dir="ltr">When evolutionary game theory models are used to simulate the emergence and persistence of moral behaviour, we only observe the frequencies and distribution of strategies in a population. What is lacking is the role of psychology in the production of such behaviour. Critics argue that a complete explanation for the evolution of morality requires an understanding of the internal psychological mechanisms that produce moral behaviour.</p>
-
-<p dir="ltr">This is why I've published a book chapter<a href="https://walterveit.com/wp-content/uploads/2021/02/veit2019_chapter_modelingmorality.pdf"> (see here)</a> on the topic.</p>
-<h2 dir="ltr">Thin and thick morality</h2>
-<p dir="ltr">The philosopher J. McKenzie Alexander introduces a distinction between "thinly" and "thickly" conforming to morality. An individual's action may conform thinly with morality, for example by sharing fairly, while the individual fails to hold enough of the beliefs, intentions, preferences, and desires to warrant calling the action moral. If someone acts "morally" out of purely selfish reasons, we may not want to call such behaviour moral—for example, someone giving to the poor in order to improve their reputation. Akin to Kant, it is the distinction between behaviour in compliance with morality and acting out of the right, that is, moral reasons.</p>
-
-<h2 dir="ltr">Why bounded minds need moral rules</h2>
-<p dir="ltr">Evolutionary game theory enables the identification of behaviour that maximises long-run expected utility or fitness. A second step is then required to explain the motivational structures which actually produce this behaviour in boundedly rational individuals. Here Alexander identifies two mechanisms: first, the moral sentiments bringing about motivation to act, and second, moral theories instructing us how to act once we have been motivated to do so.</p>
-
-<p dir="ltr">It is precisely because we are boundedly rational, Alexander argues, that acting in accordance with moral theory tends to maximise our expected utility over a lifetime. Rationality requires us to rely on heuristics, and these, luckily, are often moral heuristics such as a fair split and cooperation.</p>
-<div class="video-embed-field-provider-youtube video-embed-field-responsive-video"><iframe width="42" height="42" frameborder="0" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" title="YouTube | The End of Moral <a href=" https:="" www.psychologytoday.com="" us="" basics="" philosophy"="" class="basics-link" hreflang="en">Philosophy</a>" src="https://www.youtube.com/embed/wkjydulfRzo?autoplay=0&amp;start=0&amp;rel=0&amp;mute=0"></iframe>
-</div>
-<h2 dir="ltr">Three jobs of a moral heuristic</h2>
-<p dir="ltr">Alexander discusses three separate roles that moral heuristics play in our thinking.</p>
-<p dir="ltr">First, moral heuristics limit our set of options. We do not even consider poisoning the dog of our neighbour, even though its barking may disturb our sleep.</p>
-<p dir="ltr">Second, moral heuristics guide our information search, that is, what we need to consider before making a judgement.</p>
-<div class="pt-ad pt-ad--300x250 d-block d-none d-md-block d-lg-block d-xl-block block" id="block-adblock-18">
-  
-    
-      <div class="pt-ad--container pt-ad-show-text">
-      <div class="pt-ad--text">
-      <span>article continues after advertisement</span>
-    </div>
-    <div id="div-gpt-ad-1404853927369-9" class="pt-ad--content">
-    <script type="text/javascript">
-      if (!window.ptAdSlots || window.ptAdSlots.length === 0) {
-        window.ptAdSlots = [];
-      }
-      window.ptAdSlots.push('div-gpt-ad-1404853927369-9')
-    </script>
-  <div id="google_ads_iframe_/1032688/300x250_Mobile_Content1_0__container__"></div></div>
-</div>
-
-  </div>
-
-<p dir="ltr">Third, and closely related, moral heuristics tell us when to stop searching for information. When we find out that someone killed a human infant for fun, it is sufficient for a moral judgement regardless of any additional information. Daniel Dennett has defended a similar position on moral judgements, calling them conversation-stoppers for otherwise costly debates.</p>
-
-<h2 dir="ltr">Emotions as raw material</h2>
-<p dir="ltr">As with other primates, evolution equipped us with emotions and other cognitive machinery in order to solve interdependent decision problems, such as those arising in the prisoner's dilemma, the stag hunt, and the divide-the-cake game. Emotions and our cognitive machinery are the raw material evolution had to use in order to solve the more complex problems humans were increasingly facing, for example, trust and the introduction of property rights. With the evolution of language, this arms race in human evolution could only gain speed.</p>
-
-<p dir="ltr">The philosopher Alex Rosenberg makes a similar argument and extends it to love as the solution to a strategic interaction problem. The mere fact that love is an evolved response does not have to undermine our conviction that the feelings and intentions associated with it are genuine or worthy of pursuit. The same may hold for morality.</p>
-
-<div class="video-embed-field-provider-youtube video-embed-field-responsive-video"><iframe width="42" height="42" frameborder="0" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" title="YouTube | Modeling Morality | Walter Veit Podcast #16" src="https://www.youtube.com/embed/P2VRvm2SUYQ?autoplay=0&amp;start=0&amp;rel=0&amp;mute=0"></iframe>
-</div>
-<h2 dir="ltr">How far does this go?</h2>
-<p dir="ltr">Alexander makes the rather contentious claim that moral theories have their form precisely because they track long-run expected utility. I am more cautious. Moral heuristics will not only be relative to the structure of the society we live in, but also relative to the aims and desires we have. They are heuristics that apply to the majority of the population in the majority of circumstances.</p>
-<div class="pt-ad pt-ad--300x250 d-block d-none d-md-block d-lg-block d-xl-block block" id="block-adblock-19">
-  
-    
-      <div class="pt-ad--container pt-ad-show-text">
-      <div class="pt-ad--text">
-      <span>article continues after advertisement</span>
-    </div>
-    <div id="div-gpt-ad-1456244145486-0" class="pt-ad--content">
-    <script type="text/javascript">
-      if (!window.ptAdSlots || window.ptAdSlots.length === 0) {
-        window.ptAdSlots = [];
-      }
-      window.ptAdSlots.push('div-gpt-ad-1456244145486-0')
-    </script>
-  <div id="google_ads_iframe_/1032688/300x250_in-content_0__container__"></div></div>
-</div>
-
-  </div>
-
-<p dir="ltr">Something important is captured nonetheless. The advice we give our children, the moral norms we teach, are likely to be in their long-term best interest. They are useful heuristics that evolved to reap the benefits of cooperation in strategic interaction problems.</p>
-
-            
-      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
-      <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/science-and-philosophy/202612/morality-as-a-mental-shortcut" target="_blank">Read the original article on Psychology Today →</a>
-      </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/science-and-philosophy/202612/morality-as-a-mental-shortcut</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/science-and-philosophy/202612/morality-as-a-mental-shortcut</guid>
-            <dc:creator><![CDATA[Walter Veit Ph.D.]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/dsc09058__2_.JPG.jpg?itok=NSVM7TMJ" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Looksmaxxing Is Harming Young Men’s Mental Wellbeing]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/Untitled_1.jpg?itok=1VFh3fPt" alt="Robert T Muller Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Body Image</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Looksmaxxing Is Harming Young Men’s Mental Wellbeing</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Even routine grooming and fitness habits carry risks when they turn obsessive.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Looksmaxxing encourages young men to pursue increasingly extreme appearance-enhancement practices.</li><li style="margin-bottom:6px;">Social media influencers amplify narrow beauty standards and pressures surrounding masculinity.</li><li style="margin-bottom:6px;">Growing concerns highlight the need for more support around men's body image and eating disorders.</li>
-            </ul>
-          </div>
-                    <div class="insertArea ck-widget">
-<div class="image-article-inline-half">
-<div class="insert-inner">
-<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/bjorn-pierre-y5bbxfo59d4-unsplash.jpg?itok=0Nygu1ea" width="320" height="400" data-insert-type="image" title="Bjorn Pierre / Unsplash" alt="Bjorn Pierre / Unsplash"></div>
-<div class="caption"> </div>
-<div class="insertArea--origin subtext">Source: Bjorn Pierre / Unsplash</div>
-</div>
-</div>
-</div>
-<p><em>By Ahalya Ravichandran and Robert T. Muller, Ph.D.</em></p>
-<p dir="ltr"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11896937/">Looksmaxxing</a>, an appearance-focused trend primarily among young men, encourages efforts to maximize physical attractiveness. TikTok data shows "looksmaxxing" searches have reached more than 300,000 per day from February 2026 and had risen to 1.9 million searches by late March 2026 from young male users aged 18-24.<sup>1 </sup></p>
-
-<p dir="ltr">Although some looksmaxxing practices are relatively harmless, others can pose severe risks to an individual's health, appearance, and safety. Working out, getting regular haircuts, dieting, and maintaining a skincare routine are examples of "softmaxxing" practices. Practices such as bonesmashing, peptide injections, and taking anabolic steroids fall under the term "hardmaxxing," which refers to more extreme and dangerous practices. </p>
-
-<p dir="ltr">Kyle Ganson, an associate professor and social work researcher at the University of Toronto, highlights the risks of hardmaxxing, noting that invasive practices such as bonesmashing lack scientific evidence and are often performed without medical supervision. Instead, their effectiveness is promoted through anecdotal evidence online. Ganson also cautions that softmaxxing practices can pose psychological risks when efforts to improve one’s appearance become obsessive. </p>
-
-<p dir="ltr">Social media has contributed to the rise and spread of looksmaxxing ideology through platforming masculinity influencers such as Clavicular. Clavicular rose to fame based on the claim that his appearance was a result of bonesmashing and injecting himself with non-medical-grade drugs like peptides and anabolic steroids since the age of 14. </p>
-
-<p dir="ltr">A <a href="https://childmind.org/article/looksmaxxing-and-its-impact-on-boys/">2025 study</a> by Movember, a men’s mental health charity organization. surveyed 3,000 young men aged 16-25 living in the United States, United Kingdom, and Australia. Two-thirds of this group claimed they were regularly engaging with masculinity influencers. </p>
-<p dir="ltr">According to Ganson, the growing popularity of looksmaxxing among Gen Z men reflects a broader social discontent and the influence of social media. In a culture where physical appearance is increasingly tied to status and social success, some men are seeing the need to change their appearance to stay ahead, or to attract romantic partners.</p>
-
-<div class="insertArea ck-widget">
-<div class="image-article-inline-half">
-<div class="insert-inner">
-<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/dipqi-ghozali-fqynexmff88-unsplash.jpg?itok=mRLasojs" width="320" height="213" data-insert-type="image" title="Dipqi Ghozali / Unsplash" alt="Dipqi Ghozali / Unsplash"></div>
-<div class="caption"> </div>
-<div class="insertArea--origin subtext">Source: Dipqi Ghozali / Unsplash</div>
-</div>
-</div>
-</div>
-<p dir="ltr">Ganson says additional research is needed to make claims regarding any association between young men who participate in looksmaxxing and experiencing body dysmorphic disorder (BDD). BDD is a mental health condition characterized by an obsessive preoccupation with perceived flaws in one’s appearance, even when these features are minor or unnoticeable to others. Ganson also highlights the need for more men’s groups that provide a safe space to discuss experiences with body image issues and eating disorders (ED). </p>
-
-<p dir="ltr">When discussing and treating young men’s experiences around looksmaxxing, it is important to not treat them as a monolith. Masculinity influencers recommending non-evidence-based practices and public forums that rate people’s looks according to Eurocentric beauty ideals are a reflection of the broader pressure to conform to narrow standards of beauty. </p>
-
-
-<p dir="ltr"><em>Ahalya Ravichandran is a research student at York University.</em></p>
-
-            
-      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
-      <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/talking-about-trauma/202612/looksmaxxing-is-harming-young-mens-mental-wellbeing" target="_blank">Read the original article on Psychology Today →</a>
-      </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/talking-about-trauma/202612/looksmaxxing-is-harming-young-mens-mental-wellbeing</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/talking-about-trauma/202612/looksmaxxing-is-harming-young-mens-mental-wellbeing</guid>
-            <dc:creator><![CDATA[Robert T Muller Ph.D.]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/simedblack-mirror-3864155.jpg?itok=BUg0V1yO" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[When Christmas Brings Back Painful Memories]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2024-10/new_profile_picture-removebg-preview.jpg?itok=QngxBwWr" alt="Ezenwa Olumba Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Survivor Guilt</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">When Christmas Brings Back Painful Memories</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Recurring memories and guilt can make it difficult to enjoy the present.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Survivor guilt can leave people cognitively trapped in painful experiences from the past.</li><li style="margin-bottom:6px;">Professional support and helping others may foster healing and restore a sense of purpose.</li><li style="margin-bottom:6px;">Healing can mean living with painful memories while creating new ones.</li>
-            </ul>
-          </div>
-                    <p>When the English band Mud released “Lonely This Christmas” in 1974, the song topped the UK charts and became a Christmas favourite. On the other side of the world, in Australia, thousands of people were experiencing the devastating effects of Cyclone Tracy.</p>
-<p>For millions of people in the UK and elsewhere, Christmas 1974 was a chance to reconnect with familiar rituals, enjoy music, put up decorations, share meals, welcome newborns, exchange gifts, and gather with family. For residents of Darwin, a coastal city in northern Australia, it was a time of mourning, loss and chaos. For some, that Christmas never ended.</p>
-
-<h2>The Woman Who Could Not Escape Christmas 1974</h2>
-<p>In the early hours of Christmas Day 1974, <a href="https://cyclonetracy.darwin.nt.gov.au/history-of-cyclone-tracy-in-darwin">Cyclone Tracy</a> blew through Darwin. It claimed at least 66 lives and left about 41,000 people homeless. Over 70 percent of the city’s homes were damaged, and more than 35,000 residents were evacuated, leaving behind their possessions and familiar surroundings.</p>
-
-<p>One of those affected was Stephanie Brown. According to a <a href="https://www.abc.net.au/news/2014-12-02/cyclone-tracy-stephanie-brown-sister-lost-40-years-of-grief/5928878">report</a>, after the roof of their house blew away, Stephanie’s 8-year-old sister, Geraldine, who had been clinging to her mother’s back for hours, was crushed under a wet mattress. Stephanie was 18 when Geraldine died, having had “a close and protective relationship with her younger sister." Traumatised and in shock, Stephanie stayed in Darwin, working alongside rescuers who had come from the Australian Capital Territory to help with the recovery efforts.</p>
-
-<p>While others were being evacuated from Darwin, Stephanie did her best to avoid leaving the city. As she <a href="https://www.abc.net.au/news/2014-12-02/cyclone-tracy-stephanie-brown-sister-lost-40-years-of-grief/5928878">recalled</a>, “Every time they tried to put me on a plane, I’d just go somewhere else.”</p>
-<p>Her attachment to Darwin endured, despite the havoc around her. Eventually, in February 1975, she left to join her family in Perth. But her thoughts remained anchored in Darwin, and she asked her family to return there. Shortly afterwards, they moved back to Darwin.</p>
-
-<h2>Survivor Guilt and Painful Memories </h2>
-<p>What really haunted Stephanie for years were Geraldine’s words when they realised a cyclone was on the way: “I’m not scared; my big sister will look after me."</p>
-<p>Stephanie’s experience suggests two forms of survivor guilt. The first is existential survivor guilt: feeling guilty for surviving when Geraldine didn’t. The second is content survivor guilt: feeling responsible for her sister’s death and believing she could have done something to save her.</p>
-
-<p>As I have <a href="https://www.psychologytoday.com/us/blog/homeless-mind/202610/the-lucky-bastard-club">noted</a> elsewhere, people who experience survivor guilt may become <a href="https://brill.com/view/journals/bdia/18/1/article-p57_4.xml">mentally immobilised in the past</a>, which leads to constant harrowing reminders and could cause a <em>disrupted sense of identity and home</em>. These are two key features of cognitive immobility.</p>
-<p>Stephanie may have re-experienced the events of Christmas 1974 repeatedly and wondered what she could have done differently to save Geraldine. Reliving those events, especially recalling her sister’s belief that Stephanie would protect her, may have contributed to cognitive immobility. These recurring memories can be distressing, disrupt sleep, and make it difficult to enjoy the present.<sup>1</sup></p>
-
-<p>Christmas had never been the same for her or her parents since 1974. For Stephanie, Christmas brought back distressing remembrances of that day. Her coping efforts included avoiding Christmas rituals, suppressing memories, distancing herself from her experience as a cyclone survivor, and substance abuse. “For many years, I used drugs and alcohol to help me cope with things,” Stephanie said. But she eventually stopped—these approaches offered little lasting relief. </p>
-
-<p>Just like Stephanie and <a href="https://www.psychologytoday.com/us/blog/homeless-mind/202612/the-christmas-that-tragically-never-ended">Kristin</a> (someone else who shares a similar experience), many people in such situations resort to drugs, alcohol, and other substances to cope, which do not help in the long run. However, by 2014, Stephanie began speaking openly about her experiences and encouraging other survivors to seek professional help.</p>
-
-<h2>Final Thought</h2>
-<p>Physical distance and time do not necessarily resolve traumatic bereavement. Professional support may help people process painful memories, reduce emotional distress, and address avoidance. Helping others who have experienced similar tragedies also may support healing. Just as Stephanie helped rescuers after Cyclone Tracy, volunteering and engaging in meaningful activities may help survivors reconnect with the present and rediscover a sense of purpose.</p>
-
-
-
-  
-
-
-<p>For people whose Christmas is overshadowed by harrowing flashbacks, healing does not mean forgetting. It means learning to live with those memories while creating new ones. For those who feel lonely at this time, cheer up, and <em>Merry Christmas to you.</em></p>
-<p><em>To find a therapist, visit the </em><a href="https://www.psychologytoday.com/us/therapists"><em>Psychology Today Therapy Directory</em></a><em>.</em></p>
-
-            
-      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
-      <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/homeless-mind/202612/when-christmas-brings-back-painful-memories" target="_blank">Read the original article on Psychology Today →</a>
-      </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/homeless-mind/202612/when-christmas-brings-back-painful-memories</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/homeless-mind/202612/when-christmas-brings-back-painful-memories</guid>
-            <dc:creator><![CDATA[Ezenwa   E. Olumba Ph.D.]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-cottonbro-6183909_0.jpg?itok=guLJMQiQ" length="0" type="image/jpeg"/>
+            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-lazarevkirill-8696275.jpg?itok=JhM7-Fkl" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
