@@ -4,242 +4,159 @@
         <description><![CDATA[Latest articles from Psychology Today (full content)]]></description>
         <link>https://www.psychologytoday.com</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 22:49:38 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 14:07:28 GMT</lastBuildDate>
         <atom:link href="https://www.psychologytoday.com/us/feed" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 19 Dec 2026 22:49:38 GMT</pubDate>
+        <pubDate>Sun, 20 Dec 2026 14:07:28 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <item>
-            <title><![CDATA[Can an AI Model Learn to Read Your Thoughts?]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/dr_jeff_pickens.jpg?itok=CEjOtf_7" alt="Jeffrey N Pickens Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Artificial Intelligence</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Can an AI Model Learn to Read Your Thoughts?</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Training AI models to read brain signals creates both benefits and risks.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Meta's Universal Brain Model was trained on over 113,000 hours of brain recordings from over 35,000 people.</li><li style="margin-bottom:6px;">The AI model accurately identifies sleep stages and outperformed other models at detecting epileptic seizures.</li><li style="margin-bottom:6px;">While a "mind-reading" AI will be valuable aid in medical diagnosis, it could be misused to invade privacy.</li>
-            </ul>
-          </div>
+            <title><![CDATA[Is Failing to Help Your Child a Form of Harm?]]></title>
+            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2023-10/20220519_083824-removebg-preview.jpg?itok=wGcI7Sfp" alt="Walter Veit Ph.D. " style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Ethics and Morality</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Is Failing to Help Your Child a Form of Harm?</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">If you could spare your child a disability and chose not to, did you harm them?</h2><p style="font-size:0.9em;color:#666;">Posted December 20, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
                     <div class="insertArea ck-widget">
 <div class="image-article-inline-half">
 <div class="insert-inner">
-<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/neon_brain-computer_interface_edited.png.jpg?itok=JjRjysJ-" width="320" height="201" data-insert-type="image" alt="Will AI models eventually use brain activity to read a person's thoughts?" title="AI generated/ChatGPT "></div>
-<div class="caption">Will AI models eventually use brain activity to read a person's thoughts?</div>
-<div class="insertArea--origin subtext">Source: AI generated/ChatGPT </div>
+<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/pexels-framesbygaurav-36746428.jpg?itok=z4c8vgv8" width="320" height="480" data-insert-type="image" alt="If you could spare your child a disability and chose not to, did you harm them?" title="Pexels: free use / Gaurav Vishwakarma"></div>
+<div class="caption">If you could spare your child a disability and chose not to, did you harm them?</div>
+<div class="insertArea--origin subtext">Source: Pexels: free use / Gaurav Vishwakarma</div>
 </div>
 </div>
 </div>
-<p>Much has been written about AI lately, from the exciting promise of AI-driven advances in engineering and medicine to the dire warnings of an AI-mediated apocalypse. One new focus is on AI models being trained to read body scans and blood tests to help medical professionals make more accurate diagnoses or treatment plans. In fact, AI researchers are training models on human electroencephalograms (EEGs) and other brain scans to analyze our brain-wave patterns. The question is, might these new brain-based AI models eventually recognize our brain patterns to identify our inner words and thoughts? </p>
+<p dir="ltr">Most of us think there is a moral difference between harming someone and merely failing to benefit them. In debates about the genetic enhancement of children, this distinction carries a lot of weight: choosing among embryos seems innocent, while editing one seems to risk harming a child. I argue that the distinction cannot bear this weight. This is why I've published an academic<a href="https://walterveit.com/wp-content/uploads/2021/02/procreative_beneficence_and_genetic_enhancement.pdf"> article</a> on the topic.</p>
 
-<p>Many interesting patterns can be recognized in our EEGs or brain-wave recordings. No, we are not electric eels, but our brains do produce electric signals. Each nerve cell generates very low power, measured in millivolts. But when combined across about 100 billion neurons in the brain, this adds up to a human brain running on roughly 20 watts, the same as a small light bulb. Compare that with a supercomputer that supports AI, which requires about 1 million times more power, or 20 megawatts, to perform. Human brains are certainly more efficient, but AI is built to draw massive computing power to process vast datasets and can exceed human capacity.</p>
+<h2 dir="ltr">Selecting Versus Editing</h2>
+<p dir="ltr">Julian Savulescu’s principle of procreative beneficence (<a href="https://www.psychologytoday.com/us/blog/science-and-philosophy/201904/should-parents-genetically-engineer-their-children">introduced</a> in an earlier post) states that parents should select—among the possible children they could have—the child expected to have the best life.</p>
+<p dir="ltr">Savulescu argues that genetic enhancements can harm an embryo in a way mere selection cannot. He asks us to imagine an embryo A, who was selected for existence but later develops cancer. As long as his life is worth living, we cannot say that we have harmed him; he would not have existed otherwise. If we genetically alter an embryo B and he develops cancer, assuming his life is worse than it would have been without the alteration, then we would have harmed him. Genetic enhancements are expected to lead to the best possible life. However, harm is concerned with the actual life, not the expected welfare.</p>
 
-<h2>Meta’s Universal Brain Model (UBM)</h2>
-<p>Tech giant Meta is training AI models on huge datasets of brain recordings, including EEG, intracranial EEG, MEG (magnetic scans), fMRI, fNIRS (blood oxygen measurements), and other brain imaging. Meta’s Universal Brain Model was trained on over 113,000 hours of brain recordings from 526 studies and more than 35,000 people. This large universal brain model ultimately aims to recognize specific brain patterns, from sleep analysis to predicting epileptic seizures and more. </p>
+<h2 dir="ltr">The Other Side of the Coin</h2>
+<p dir="ltr">Savulescu’s argument also implies, however, that parents who selected an embryo that turns out to have a higher well-being than the others cannot claim they benefited him. On the contrary, parents who arranged for their embryo to be genetically enhanced, and whose child turns out to benefit from it, can take credit for this.</p>
 
-<p>The Meta universal brain model was found to be more accurate than other existing AI models and identified sleep stages with about 80 percent accuracy. This AI also outperformed other models on epileptic seizure detection. Of course, this AI also recognizes images and words, and even detects diseases.<sup>1</sup></p>
+<p dir="ltr">Imagine a couple both bearing a defective gene that would certainly cause blindness in their child. Embryo selection cannot help them, or the child. A genetic enhancement would. If such technology were available, children could justifiably condemn their parents for having harmed them, in the sense that they did not give them this benefit.</p>
 
-<h2>From Brain Patterns to Thoughts and Words</h2>
-<p>Most recently, and perhaps the most revolutionary finding, this AI can recognize brain patterns associated with many other human cognitive activities. It can recognize, from analysis of brain scan data, when a person is performing various tasks or behaviors,<sup>2</sup> and was even able to decode some sounds, speech, words, and sentences a person hears, reads, or produces. Using EEG and other brain data, the Meta UBM AI model identified: </p>
-
-<ul>
-<li>Sounds and images, and their combinations</li>
-<li>Music being heard</li>
-<li>Speech being heard, read, produced, and even typed on a keyboard</li>
-<li>Vocal intonation of speech</li>
-</ul>
-<p>Whenever you speak or think in words, this generates specific brain-wave patterns as you formulate and articulate speech. One implication is that the new AI brain models will be able to identify and process our words as we think them… eventually recognizing our thought patterns. We think with language, each of us using our own “inner voice.” Imagine the future impact if AI models recognize brain patterns well enough to deduce the very words we are thinking. With the right technology—such as smart accessories, brain-computer interfaces, and remote monitoring—it may not be very long before the AI UBMs can read our thoughts.</p>
-
-<h2>Convenience or Intrusion?</h2>
-<p>Developers might say, “What’s wrong with that?” After all, the AI would just be “reading” your next prompt—anticipating your needs to fulfill a task, similar to how a "smart" refrigerator will check if groceries are running low and proactively order things before you run out. The next generation of AI might read your brain waves and thoughts to anticipate your needs. This could be viewed as the evolution of another modern convenience, much like how we speak commands to our AI assistants. Or would the concept of a mind-reading AI just be yet another intrusion of technology into our lives and privacy? It’s hard to keep secrets if the machines can read our minds.</p>
-
-<p>This is not science fiction. It is the reality of today’s rapidly developing AI technology. Like all new tools, universal brain models can be used to benefit us all, helping us to better understand the human brain or, in clinical settings, to detect seizures or markers for diseases or dementia. However, like any new technology, these neural AIs could one day be used for unethical purposes, such as reading brain waves and keystrokes to pirate our passwords, invade our privacy, or worse. It will be up to all of us to collectively decide how to best utilize and safeguard this new technology.</p>
-
-            
-      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
-      <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/psychology-through-technology/202612/can-an-ai-model-learn-to-read-your-thoughts" target="_blank">Read the original article on Psychology Today →</a>
-      </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/psychology-through-technology/202612/can-an-ai-model-learn-to-read-your-thoughts</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/psychology-through-technology/202612/can-an-ai-model-learn-to-read-your-thoughts</guid>
-            <dc:creator><![CDATA[Jeffrey N Pickens Ph.D.]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/neon_brain-computer_interface_edited.png.jpg?itok=NAUJDMDZ" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Why Might We Eschew in Others What We Ourselves Often Do?]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/grant-brenner.jpg?itok=4DuQiKcn" alt="Grant Hilary Brenner MD, DFAPA" style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Bias</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Why Might We Eschew in Others What We Ourselves Often Do?</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Something kind of primal happens when core social emotions activate.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">A person will often interrupt the very person they've just asked to listen without interrupting.</li><li style="margin-bottom:6px;">Someone can genuinely want to be more self-aware and still miss something obvious to someone else.</li><li style="margin-bottom:6px;">Even a small amount of sincere reciprocal attention can feel like a lifeline.</li><li style="margin-bottom:6px;">Feeling heard during a disagreement can make it easier to reflect without getting defensive.</li>
-            </ul>
-          </div>
-                    <p>Imagine this abstracted interpersonal situationship: Person A gets upset when Person B interrupts and demands that Person B listen without interrupting. Person B listens without interrupting—but when it is B’s turn to speak, Person A interrupts almost immediately, saying B is sharing too many ideas to follow. When B asks A for the same consideration, A becomes angry and stops listening.</p>
-
-<p>Here is one of the most common distortions I see in the human psyche, not surprisingly organized around self-awareness and the dynamisms of social information processing: Person A does not realize that Person B is offended by something Person A did to Person B that Person A would be offended by if Person B did that to Person A. One of the issues is that Person A is not listening to Person B in the first place, so when Person B shares that meta-observation, it is not going to land—because of the original problem. A logical-emotional labyrinth.</p>
-
-<p>It’s easier to see bias in others than in ourselves (Pronin et al., 2002). For that matter, B may very well be sharing too many ideas to follow, or communicating disappointment non-verbally. The feeling of being overwhelmed can be used, or not used, for defensive purposes. Awareness makes choice possible, but not guaranteed.</p>
-
-<h2>Primal Colors</h2>
-<p>Perhaps on some deeper level, even though Person B appears more open than Person A, they are both adamantly trying to protect their own sense of self-integrity.</p>
-<p>Something from early in neuroevolutionary time. Rocks clash and break apart. Sparks fly. Galaxies collide. Atoms jiggle and smash, and/or work together. Things repel, don’t interact much if at all, and to varying degrees do attract—and things that are attracted too strongly can also collide with each other. Do things fall together or do they fly apart? The answer is stranger than the brain can comprehend, and no doubt more simple.</p>
-
-<p>Nor are people rocks. I may be projecting something from the history between us, or from other relationships earlier in life, onto the current situation. The current situation may itself fit the pattern, making it a fitting object for projection. Or both. Experiences echo in memory to reproduce familiar behaviors, via structures such as the brain's habit-driving striatum, and the areas keyed in by GLP-1 RA medications like semaglutide and tirzepatide, and new and better hacks on the same systems.</p>
-
-<h2>Layers of Not Seeing</h2>
-<p>I can see some things about myself but not others. I can see some things about myself if shown them in some ways. Some things I can’t see, at least at the time, regardless of what I’m shown. Sometimes there’s splitting. Sometimes the boundaries are fuzzy.</p>
-<p>In the moment itself, Person A gets more dug in the more that Person B tries. If B responds in kind, it can really jam. Responding differently may or may not make a permanent divide less likely.</p>
-
-<p>What does Person B need?</p>
-<p>Person B would need compassion, recognition, respect—even a small amount of sincere reciprocal attention can feel like a lifeline. Otherwise, the feeling of abandonment and aloneness can be overwhelming, making me feel like I don’t matter to the other person, beyond hatred or indifference—I just don’t exist. Though it is not always so acute or dramatic, and joy also often abounds, flourishing and a positive prospective outlook.</p>
-
-<p>B may be willing to relinquish being right. After a certain point, what B stands to lose is their well-being, and along the way, it can become an exercise in self-negation or even self-neglect.</p>
-<p>So much depends on whether A and B share that certain tendency to need to prove something about themselves, to support areas of the self which can't support too much weight, in the course of these all-too-common interpersonal interactions we love to hate... and hate to love.</p>
-
-<h2>Blind About Myself</h2>
-<p>The interpersonal psychiatrist Harry Stack Sullivan (1953) described three early personifications of me—the good-me, the bad-me, and the not-me. Tenderness and satisfaction figure in the good-me, increasing anxiety in the bad-me. With the not-me, the anxiety is so intense I may be doing something quite meaningful to you of which I myself am completely unaware.</p>
-
-
-
+<h2 dir="ltr">Harming and Failing to Benefit</h2>
+<p dir="ltr">This might seem odd at first. But we can use an ordinary example: We condemn parents who do not send their children to school to ensure their education. In this case we also use the term harm.</p>
+<p dir="ltr">The claim that there is a moral distinction between harming and failing to benefit requires a special kind of argument. Consequentialists are only concerned with outcomes; how these outcomes are achieved is morally irrelevant. Killing and letting die are, other things being equal, morally equivalent. Failing to select for sight and blinding a child would be morally equal, as they share the same consequence. If refusing to provide benefits is the same as harming, then these categories are not morally exclusive.</p>
+<div class="pt-ad pt-ad--300x250 d-block d-none d-md-block d-lg-block d-xl-block block" id="block-adblock-18">
   
+    
+      <div class="pt-ad--container pt-ad-show-text">
+      <div class="pt-ad--text">
+      <span>article continues after advertisement</span>
+    </div>
+    <div id="div-gpt-ad-1404853927369-9" class="pt-ad--content">
+    <script type="text/javascript">
+      if (!window.ptAdSlots || window.ptAdSlots.length === 0) {
+        window.ptAdSlots = [];
+      }
+      window.ptAdSlots.push('div-gpt-ad-1404853927369-9')
+    </script>
+  </div>
+</div>
 
+  </div>
 
-<p>Call it being blind about myself. No acronyms today.</p>
-<p>I wonder if the not-me can turn into the bad-me, and maybe even the good-me, over time. Having someone listen when we disagree can make it easier to reflect without getting so defensive (Itzchakov et al., 2024). I may feel safer with myself around the not-me experiences. In many cases, it is something akin to self-compassion.</p>
+<div class="video-embed-field-provider-youtube video-embed-field-responsive-video"><iframe width="42" height="42" frameborder="0" allowfullscreen="allowfullscreen" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" title="YouTube | Procreative Beneficence and Genetic Enhancement | Walter Veit Podcast #12" src="https://www.youtube.com/embed/dUP8_H-2AEM?autoplay=0&amp;start=0&amp;rel=0&amp;mute=0"></iframe>
+</div>
+<h2 dir="ltr">The Non-Identity Problem</h2>
+<p dir="ltr">Those who disagree would have to solve the non-identity problem of philosopher Derek Parfit. Parfit suggested that harming future individuals is often not possible, because had we acted differently, the people existing in the future would be completely different from those who would otherwise have existed. The same can be said about long-term investments that would only benefit generations far in the future.</p>
 
-<p>But what happens when the person I need to listen to me needs me to listen to them?</p>
-<h2>Not Only Psychoanalysis</h2>
-<p>Michael Balint (1968) distinguished the “basic fault” from a conflict. He explicitly referred to the way the word <em>fault</em> is used in geology and crystallography. An irregularity in the underlying structure may go unnoticed until, under sufficient stress, something gives. Think of a fault in the Earth’s crust. The movement may be imperceptible. Or there’s an earthquake.</p>
+<p dir="ltr">However, even when we do not harm future generations, we still judge actions as wrong that lead to worse lives than otherwise could have existed. The analogy to embryo selection and genetic enhancement is obvious, as no one is harmed who would otherwise have existed.</p>
+<h2 dir="ltr">What Matters</h2>
+<p dir="ltr">I conclude that what matters for parents is not whether an intervention counts as benefitting or harming their child, but the creation of the best expected life. It is not the selection of the best expected life that is morally relevant, but its creation.</p>
 
-<p>Fault can mean many things—blame, a fracture like a tectonic fault, a mistake in tennis—and it can relate to causality. Whose fault is it anyway? Determining who is at fault matters in justice proceedings. How aware was I of what I was doing? Was it premeditated? Spontaneous?</p>
-<p>What if I leave you alone, thinking I’m giving you some room, and you feel I’ve abandoned you? Is there a form of non-interaction, or interaction, which is neither withdrawal nor approach? Hovering, perhaps, echoing Freud’s (1912) evenly suspended attention? Being there? Presence? But there can be absence as well.</p>
-
-<p>In “The Unobtrusive Analyst,” a chapter in <em>The Basic Fault</em>, Balint wonders how close to or far away from someone one needs to be so they feel neither abandoned nor encumbered. Winnicott (1958) wrote about developing the capacity to be alone in the presence of another person. He wrote: "It is a joy to be hidden, and a disaster not to be found." We used to talk about "finding yourself"... a sabbatical for oneself.</p>
-
-<p>There’s being alone in the presence of another person, akin to solitude. And there’s being all alone in the presence of another person, which may be worse than loneliness in some respects.</p>
-<h2>What, If Anything, Helps</h2>
-<p>Hindsight sometimes helps, but the blinders can be in place before and after such events. Don't point out this common human tendency to easily shut things out, to dissociate or deny.</p>
-
-<p>Hindsight helps when there is a realization. Something breaches our defenses—a bad consequence, reconnecting with difficult memories or feelings, a looming need, reflection over time, therapeutic experience, hearing others’ stories, a personal crisis that demands a readjudication of meaning, and sometimes peak experiences, joyful and positive ones like travel. Compassion can also be a factor. Change requires building the capacity to behold missing aspects or facets of oneself, and that capacity is multilayered.</p>
-
-<p>Structured approaches to change can help. It gets complicated, because someone can generally want to be aware and still not see specific things. If someone is cultivating being more open-minded, though, then when presented with jarring information, they may pay attention to what is happening.</p>
-<p>Suppose, in the middle of telling you how difficult it is for me to follow what you’re saying, I catch myself interrupting you. How long have I been doing that? How many times have you tried to tell me? Person A is feeling victimized, and Person B is trying not to feel victimized. A and B are the same, and not the same.</p>
-
-<p>We run into the limitations of our own minds, brains, and social structures. There are whole parallel worlds where people don't act this way, social circles which have different local norms and ways of resolving conflict. The level of neurosis is a key factor, as are safe-enough attachment patterns over time, which ebb and flow. A final concept here is "self-esteem regulation," essentially governing the experience of narcissism, in all its splendor. Sense of self is a big part of resilience, a shock absorber for tricky social emotions which often evoke "social pain" related to rejection and exclusion. This is a matter of survival: to be part of the group.</p>
-
-            
-      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
-      <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/experimentations/202612/why-might-we-eschew-in-others-what-we-ourselves-often-do" target="_blank">Read the original article on Psychology Today →</a>
-      </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/experimentations/202612/why-might-we-eschew-in-others-what-we-ourselves-often-do</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/experimentations/202612/why-might-we-eschew-in-others-what-we-ourselves-often-do</guid>
-            <dc:creator><![CDATA[Grant Hilary Brenner MD, DFAPA]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-timur-weber-8560300_0.jpg?itok=HSFqhk32" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Inside the Elizabeth Holmes and Billy Evans POA Debate]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2026-09/gillian__2_.png.jpg?itok=mwIOgeEd" alt="Gillian O'Shea Brown LCSW, DSW" style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Family Dynamics</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Inside the Elizabeth Holmes and Billy Evans POA Debate</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">The power dynamics of prison prep: Who really pulls the strings?</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Why a routine legal maneuver before federal incarceration has ignited a fierce debate over psychological.</li><li style="margin-bottom:6px;">The public fascination with "who is in control" speaks to our discomfort with ambiguity.</li><li style="margin-bottom:6px;">It is easier to view Holmes as a calculating mastermind who has engineered a protective bubble through Evans.</li><li style="margin-bottom:6px;">Rather than a fallen executive who has completely surrendered her agency to him.</li>
-            </ul>
-          </div>
-                    <p>When a high-profile figure enters federal prison, the public rarely looks at the paperwork left behind. But in the wake of the recent documentary <em>You Can See Everything</em>, a standard legal filing has transformed into a psychological Rorschach test for onlookers tracking the saga of Theranos founder Elizabeth Holmes and her partner, Billy Evans.</p>
-
-<p>The revelation that Holmes granted Evans Power of Attorney (POA) shortly before reporting to her 11-year sentence in Bryan, Texas, sent the true-crime and psychological communities into overdrive. To some, it is the ultimate proof of an unequal dynamic—a continuation of the narrative that Holmes is either a master manipulator or entirely controlled by those around her. To legal pragmatists, however, the paperwork tells a vastly different story.</p>
-
-<p>To understand who is really "in control," we have to untangle the cold realities of family court and criminal defense from the complex psychology of a couple facing a decade of forced separation.</p>
-<h2>The Pragmatic Shield: Why the Legalese Makes Sense</h2>
-<p>From a purely legal perspective, signing a POA before entering the federal prison system is not just normal; it is highly strategic.</p>
-
-<p>Because Holmes and Evans are not legally married, Evans has zero automatic legal authority by default. In the eyes of the law, he is a legal stranger to her individual assets and certain administrative rights, despite the fact that they share two young children. Once an individual is inside a federal facility, executing routine paperwork—whether it involves managing bank accounts, filing taxes, or signing off on medical or school forms for their children—becomes an bureaucratic nightmare requiring specific witnesses and approval processes. A POA bypasses this friction, ensuring that the daily life of their family doesn't grind to a halt.</p>
-
-<p>Furthermore, remaining unmarried keeps a distinct boundary between their finances. Holmes faces a massive $452 million restitution order shared with her former partner, Sunny Balwani. By not legally marrying Evans—a hospitality heir with substantial family resources—Holmes effectively insulates his family assets from her staggering government debt, while the POA allows him to seamlessly pilot their shared domestic life.</p>
-
-<h2>The Psychological Mirror: Protection or Control?</h2>
-<p>If the legal motivations are so straightforward, why has the POA triggered such intense speculation about psychological dominance?</p>
-<p>In psychology, we often look at control not as a static trait, but as a fluid dynamic that shifts during times of crisis. When an individual who once commanded a multi-billion-dollar empire is stripped of her autonomy, the psychological impulse to secure what remains of her influence is incredibly high. Granting a POA can be an act of profound trust, but it can also be a calculated transfer of agency to a trusted surrogate.</p>
-
-<p>Whether this arrangement represents a healthy partnership or an unbalancing of power depends entirely on variables hidden from public view. Is it a broad, sweeping POA that grants Evans total dominion over her entire identity, or is it a limited, clinical document strictly tailored to practical childcare and tax obligations? Who initiated the arrangement? In controlling relationships, the dominant partner often orchestrates the surrender of legal rights under the guise of "protection." Conversely, a highly analytical mind like Holmes’s may have initiated the transfer as a way to maintain an organized, executive grip on her family's future from behind bars.</p>
-
-
-<p>The public fascination with "who is in control" speaks to our discomfort with ambiguity. It is easier to view Holmes either as a calculating mastermind who has engineered a protective bubble through Evans, or as a fallen executive who has completely surrendered her agency to him.</p>
-<p>The truth is likely far more mundane, grounded in the tactical advice of white-collar defense attorneys. In the intersection of law and psychology, a Power of Attorney is ultimately just a tool. In the hands of a traumatized family, it is a logistical lifeline. In the hands of a strategist, it is a defensive shield. While onlookers watch the relationship for signs of psychological chess, the paperwork itself reveals only two people doing exactly what any defense lawyer would advise: building a wall around their children before the prison gates close. </p>
-
-<p>That being said there are moments where Evans is seen to 'bulldoze' Holmes' right to choose. He actively manages Holmes's X (formerly Twitter) account. While he states she writes about 80% of the posts, he admits to posting without her prior knowledge or approval, sometimes using aggressive profanity that sharply undermines her carefully crafted public persona. He is also seen to dictate her daily routines (workouts, smoothie diet etc) —and takes over tasks like whisking eggs because she is doing it too slowly. In the end, we see this documentary as a modern-day Rorschach test, revealing far more about the viewer’s own projections, wounds, and loyalties than it ever could about the subjects on screen.</p>
-
-
-
-  
-
-
-<h2>If the Elements of Control Versus Protection Resonate With You</h2>
-<p>From personal and professional to romantic and platonic connections, your experiences in close relationships will significantly impact your self-image, self-esteem, sense of security, and emotional well-being. While some connections can be nurturing, others may trigger negative beliefs and emotional distress. Having the self-awareness to make discerning choices about who you surround yourself with can be transformative as it empowers you to take control of your well-being and vitality. </p>
-
-<p>Relationships, like the complex character of Elizabeth Holmes, encompass both light and darkness, with each person embodying a complex blend of vices and virtues. For this reason, it can be challenging to discern if your experiences in a close relationship are healthy or toxic. How someone makes us feel during interactions reveals a lot about their inner state. If someone constantly exudes negativity, seeks conflict, or exhibits signs of anger, it may leave you feeling inadequate, unworthy, or even unsafe. If you sense a draining emotional charge in a relationship, it is essential to recognize the impact it is having on your overall well-being and take proactive steps to protect yourself. Someone’s mistreatment of you is not a reflection of your worth but often a projection of their past experiences or traumas. This is their personal work, not your responsibility. </p>
-
-<p>An immense act of self-care is the moment you decide to no longer pursue someone who is emotionally unavailable or abusive to you. Recognizing the distinction between unintentional harm from a mistake and a consistent pattern of hurtful behavior is crucial. If someone fails to see your value, trying to convince them otherwise is unnecessary. If you find yourself spending a lot of time and energy trying to control others and get emotionally affected as you attempt to decipher their behaviors, know that you do not have control over them.</p>
+<p dir="ltr">None of this settles whether editing embryos is safe. An alteration that is expected to do more harm than good is not an enhancement at all. But once an alteration is expected to improve a life, the worry about harm gives us no reason to treat editing an embryo differently from selecting one.</p>
 
             
       <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
       <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/psyches-awakening/202612/inside-the-elizabeth-holmes-and-billy-evans-poa-debate" target="_blank">Read the original article on Psychology Today →</a>
+        <a href="https://www.psychologytoday.com/us/blog/science-and-philosophy/202612/is-failing-to-help-your-child-a-form-of-harm" target="_blank">Read the original article on Psychology Today →</a>
       </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/psyches-awakening/202612/inside-the-elizabeth-holmes-and-billy-evans-poa-debate</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/psyches-awakening/202612/inside-the-elizabeth-holmes-and-billy-evans-poa-debate</guid>
-            <dc:creator><![CDATA[Gillian O'Shea Brown LCSW, DSW]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/field_blog_entry_images/2026-12/screenshot_2026-11-04_at_7.59.19_pm.png.jpg?itok=qEZ1bHlV" length="0" type="image/jpeg"/>
+            <link>https://www.psychologytoday.com/us/blog/science-and-philosophy/202612/is-failing-to-help-your-child-a-form-of-harm</link>
+            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/science-and-philosophy/202612/is-failing-to-help-your-child-a-form-of-harm</guid>
+            <dc:creator><![CDATA[Walter Veit Ph.D.]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-framesbygaurav-36746428.jpg?itok=zCTv9U5Q" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[What Does It Really Take to Thrive?]]></title>
-            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/field_user_blogger_photo/florkocropped.jpg?itok=LZ2HSE8h" alt="Lauren Florko Ph.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Happiness</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">What Does It Really Take to Thrive?</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Knowing the four dimensions of well-being can help you see what needs attention.</h2><p style="font-size:0.9em;color:#666;">Posted December 19, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
-          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
-            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
-            <ul style="margin:0;padding-left:20px;">
-              <li style="margin-bottom:6px;">Well-being is about more than happiness; it involves satisfying four key dimensions of life.</li><li style="margin-bottom:6px;">Loving, belonging, and feeling connected to others are vital to thriving.</li><li style="margin-bottom:6px;">Feeling a sense of volition and competence helps people find meaning in life.</li>
-            </ul>
-          </div>
-                    <div class="insertArea ck-widget">
+            <title><![CDATA[A Conversation Between Two Sides of My Brain]]></title>
+            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2025-10/michiko_kimura_bruno.png.jpg?itok=-9LBt07B" alt="Michiko Kimura Bruno M.D." style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Personal Perspectives</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">A Conversation Between Two Sides of My Brain</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Personal Perspective: How to waste 10 minutes before the New Year.</h2><p style="font-size:0.9em;color:#666;">Posted December 20, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
+                    <p><strong>MKB1:</strong> I cannot believe the holiday season is already here and the New Year is right around the corner. Is it just me? It feels like we were celebrating the start of 2026 just yesterday.</p>
+<p><strong>MKB2:</strong> Well, time is relative. Proportionally, each year represents a smaller fraction of your lived life. Perhaps that's why each year seems shorter.</p>
+
+<p><strong>MKB1:</strong> Enough with the logic. Can you help me with the chores? I am overwhelmed. There is so much to do—cards, gifts, decorations, shopping, cooking. I also want to do some year-end decluttering, reflect on the past year, and formulate my New Year's resolutions.</p>
+<p><strong>MKB2:</strong> That does sound stressful. Why are you trying to cram so much in? Is it realistic to get all of that done?</p>
+
+<p><strong>MKB1:</strong> Well, maybe I shouldn't have waited so long. My resolution for 2026 was to stop procrastinating, and yet, here I am.</p>
+<p><strong>MKB2:</strong> Procrastination often has more to do with emotions than time management. If you get a text from your crush, you'll probably respond right away. But cleaning the toilet? It only takes a minute to scrub, yet somehow it's so hard to get around to it. Maybe you need to be more realistic about yourself and not make such grand plans just because it's the end of the year. The New Year is an artificial boundary; there's nothing inherently special about it.</p>
+
+<p><strong>MKB1:</strong> True, but I like having time boundaries. Can you imagine not having days of the week or months? We just keep going. In movies, prisoners scratch marks on the wall to keep track of the days.</p>
+<p><strong>MKB2:</strong> Structure and routine can certainly be helpful. And I support decluttering—especially decluttering your mind. Perhaps if you prioritize, you'll feel less stressed.</p>
+
+<p><strong>MKB1:</strong> Well, which is it, then? Should I take care of the little things as they come up, since each doesn't take that long? Or should I prioritize the important things? If I keep doing the little things, I may never get to the big things. But if I do the big things first, twenty million little things pile up, and I have to play catch-up.</p>
+
+<p><strong>MKB2:</strong> Books like <em>Deep Work</em> recommend planning your day, setting aside uninterrupted time to engage deeply in important work, as well as time to tackle smaller tasks. You need to do both.</p>
+<p><strong>MKB1:</strong> I tried that the other day. I had structured my Saturday so that I could work on my project from 9 to 11 a.m. Then, all of a sudden, the rain stopped. I decided to take my dog for a walk instead. We can't control the weather, and nature has its own plans. We need some spontaneity in life.</p>
+
+<p><strong>MKB2:</strong> And how did you feel?</p>
+<p><strong>MKB1:</strong> I actually felt pretty good about it.</p>
+<p><strong>MKB2:</strong> Perhaps it's all about balance, then. Plan, but allow yourself some flexibility. Leave a little room for freedom.</p>
+<p><strong>MKB1:</strong> Well, we just wasted 10 minutes having this conversation. I could have cleaned 10 bathrooms.</p>
+<p><strong>MKB2:</strong> Happy Holidays.</p>
+
+<div class="insertArea ck-widget">
 <div class="image-article-inline-half">
 <div class="insert-inner">
-<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/pexels-lazarevkirill-8696275.jpg?itok=7WgKKSDw" width="320" height="213" data-insert-type="image" title="Kirill Lazarev / Pexels" alt="Kirill Lazarev / Pexels"></div>
-<div class="caption"> </div>
-<div class="insertArea--origin subtext">Source: Kirill Lazarev / Pexels</div>
+<div class="insert-image"><img class="image-article_inline_half_caption" src="https://cdn2.psychologytoday.com/assets/styles/article_inline_half_caption/public/field_blog_entry_images/2026-12/mikey_alamoana.jpg?itok=AcurT3x3" width="320" height="427" data-insert-type="image" alt="Enjoy the precious moments of life" title="Michiko Bruno"></div>
+<div class="caption">Enjoy the precious moments of life</div>
+<div class="insertArea--origin subtext">Source: Michiko Bruno</div>
 </div>
 </div>
 </div>
-<p>When we think about our well-being, we often think it means, "Am I happy?" A recent paper says it's more than that.</p>
-<p>Imagine two people. The first has a good job, a roof over their head, and plenty of reasons to feel satisfied with life. But they feel lonely, have little control over their daily decisions, and struggle to find meaning in what they do. The second struggles financially but feels deeply connected to their community, has the freedom to pursue meaningful volunteer work, and feels good about their direction in life.</p>
-
-<p>Who has greater well-being?</p>
-<p>It's not an easy question to answer. And that's the point. We often focus on one or two things we think will make us happy, overlooking the other parts of life that could matter just as much. A more complete approach looks at four dimensions of human well-being: having, loving, doing, and being.</p>
-
-<h2>Having: Do I Have What I Need?</h2>
-<p>Humans are biological beings. That is, our physical needs matter. For instance, we need food, clean water, oxygen, sleep, shelter, and safety. This also includes having access to health care, financial security, and safe living conditions. It is difficult to thrive when we are worried about where our next meal will come from or whether we can afford a place to live. When we meet these needs, it frees us up to focus on other parts of our lives.</p>
-
-<h2>Loving: Do I Feel That I Belong?</h2>
-<p>Humans are wired to be social beings. Beyond just interacting with other people, we need to feel that we belong to a group. That is, we need to feel accepted, respected, and cared for. Belonging means feeling valued for who we are, rather than feeling we have to earn our place in the group. It also means having opportunities to contribute to the lives of others. This shows that it's not enough to have a large social circle; it's about the quality of those relationships.</p>
-
-<h2>Doing: Do I Have the Freedom and Ability to Shape My Life?</h2>
-<p>We are not passive beings. Two needs are especially important in "doing": volition and competence. Volition means having a sense of choice and control over our actions. It does not mean doing whatever we want without limits. Rather, it means feeling that our actions reflect our values and preferences. Competence is about feeling capable. It involves being able to use our skills, learn new things, overcome challenges, and make progress. Think about the difference between having a job where every decision is made for you and having a job where you can use your judgment, develop skills, and shape how you work. Even though the work may be similar, feeling you have control and are demonstrating your skills can make all the difference.</p>
-
-<h2>Being: Do I Feel Good About My Life?</h2>
-<p>Finally, there is the experience of being. This is the subjective feeling of "Am I happy?" It's what we typically think about when we judge whether we have good well-being. It includes our emotions, our satisfaction with life, and our sense of meaning and purpose. Do we experience more positive emotions than negative? Are we generally satisfied with our lives? Do we feel that our lives have meaning? Someone may be doing something that brings them joy, but may lack a sense of belonging or control over their life. And that momentary joy is not well-being.</p>
-
-<h2>Why All Four Dimensions Matter</h2>
-<p>So if you are feeling like something is missing in your life, or you can't control certain aspects of your life, look to these other elements of well-being. Are your basic needs being met? Do you feel connected to others? Do you have enough freedom to make choices and pursue things that matter to you? Do you feel good about the life you're living? Broadening your idea of your well-being can help even when one area is struggling.</p>
 
             
       <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
       <p style="font-size:0.85em;color:#888;">
-        <a href="https://www.psychologytoday.com/us/blog/people-planet-profits/202612/what-does-it-really-take-to-thrive" target="_blank">Read the original article on Psychology Today →</a>
+        <a href="https://www.psychologytoday.com/us/blog/breaking-good/202612/a-conversation-between-two-sides-of-my-brain" target="_blank">Read the original article on Psychology Today →</a>
       </p>]]></description>
-            <link>https://www.psychologytoday.com/us/blog/people-planet-profits/202612/what-does-it-really-take-to-thrive</link>
-            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/people-planet-profits/202612/what-does-it-really-take-to-thrive</guid>
-            <dc:creator><![CDATA[Lauren Florko Ph.D.]]></dc:creator>
-            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/pexels-lazarevkirill-8696275.jpg?itok=JhM7-Fkl" length="0" type="image/jpeg"/>
+            <link>https://www.psychologytoday.com/us/blog/breaking-good/202612/a-conversation-between-two-sides-of-my-brain</link>
+            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/breaking-good/202612/a-conversation-between-two-sides-of-my-brain</guid>
+            <dc:creator><![CDATA[Michiko Kimura Bruno M.D.]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/field_blog_entry_images/2026-12/mikey_alamoana.jpg?itok=SwTu_nVx" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Grief Has a Long Arm, but So Does Love]]></title>
+            <description><![CDATA[<p><img src="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/Patricia-Prijatel.jpg?itok=3XBmR_dq" alt="Patricia Prijatel" style="max-width:100%;border-radius:6px;"/></p><p><strong style="text-transform:uppercase;font-size:0.85em;color:#666;">Grief</strong></p><h1 style="font-size:1.6em;margin-bottom:4px;">Grief Has a Long Arm, but So Does Love</h1><h2 style="font-size:1.1em;color:#444;font-weight:normal;margin-top:0;">Generational  trauma and redemption in 'A Far-Flung Life,' a book review.</h2><p style="font-size:0.9em;color:#666;">Posted December 20, 2026</p><hr style="border:none;border-top:1px solid #ddd;margin:16px 0;"/>
+          <div style="background:#f0f4ff;border-left:4px solid #3a5bd9;padding:12px 16px;margin-bottom:20px;border-radius:0 6px 6px 0;">
+            <strong style="display:block;margin-bottom:8px;font-size:1em;">Key points</strong>
+            <ul style="margin:0;padding-left:20px;">
+              <li style="margin-bottom:6px;">In M.L. Stedman’s second novel in 14 years, strongly defined characters face tragedy with solid grace.</li><li style="margin-bottom:6px;">At the book’s center is Matt McBride, whose actions as an injured teenager haunt his life.</li><li style="margin-bottom:6px;">The land, a million-acre sheep station in Western Australia,  has a wild power and uncompromising  beauty.</li>
+            </ul>
+          </div>
+                    <p>This novel has such a big heart you can almost feel it beating as you read. The long arm of grief stretches through its 430 pages, culminating in a redemptive ending that could make a curmudgeon cry. And did.</p>
+<p>It begins with a tragedy in which a father and his older son are killed, leaving the younger son in a coma. The only daughter is miles away, but the event nonetheless destroys her life.</p>
+
+<p>At the center of the story are Matt MacBride, his mother Lorna, and his nephew Andy. Rose, Lorna’s daughter and Matt’s sister, dies early in the book, but her presence remains throughout. The MacBrides manage a million-acre sheep station in Western Australia, miles and hours from any form of civilization. After the death of her husband and son, Lorna takes over the station, with the help of 18-year-old Matt, who has barely recovered from his coma. Matt had planned a life of travel and adventure away from the station; instead, he’s in charge of a massive operation supported by a devoted web of brokenhearted family and friends. </p>
+
+<p><strong>Harsh Land and Hidden Grief</strong></p>
+<p>The land is vast, wild, unforgiving, with a beauty that can turn on them at any moment. In one remarkable scene, a cyclone hits, leaving fine dust everywhere—in the kitchen drawers, in coat pockets, and under floorboards. It sands the finish off the station’s trucks. Yet the MacBrides keep the operation afloat, as the family limps along, supporting one another with an abiding love overshadowed by a secret so big it rules Matt’s life, but which he cannot share with anyone. </p>
+
+<p>Side characters give the book much of its depth. Pete Peachy, a kangaroo hunter, former POW, exiled husband, and lover of finery, is a person of Dickensian proportions, who offers the family the kindness they need and deserve. Miles Beaumont finds comfort in the MacBrides when his own judgmental family sends him away in embarrassment. The MacBrides accept him in the most movingly clueless manner. We also meet a nosy postmaster’s wife and an overly zealous sheriff, who advance the plot, serving as foils and general pests.</p>
+
+<p><strong>Releasing the Past</strong></p>
+<p>Bonnie Edquist is an agent of change; the mining interests she represents invade the station's pastoral nature. She is also Matt’s great love, yet he rejects her for reasons she cannot understand, leaving her devastated, yet solidly on her own path. She and young Andy bond over rocks, which becomes pivotal at the book’s end, when an adult Andy, now in charge of the station, needs help managing the future of the land he loves. </p>
+
+<p>The ending is exquisitely drawn, a triumph of love, hope, patience, and imagination. A man who has endured such pain and loss finally gets his due, as a helicopter pulls a pearling ship over the Western Australian hills, heading once again to the ocean. And two lovers, no longer young, begin to finally make a life together, unencumbered by the past.</p>
+
+
+            
+      <hr style="border:none;border-top:1px solid #ddd;margin:24px 0 12px;"/>
+      <p style="font-size:0.85em;color:#888;">
+        <a href="https://www.psychologytoday.com/us/blog/all-is-well/202612/grief-has-a-long-arm-but-so-does-love" target="_blank">Read the original article on Psychology Today →</a>
+      </p>]]></description>
+            <link>https://www.psychologytoday.com/us/blog/all-is-well/202612/grief-has-a-long-arm-but-so-does-love</link>
+            <guid isPermaLink="true">https://www.psychologytoday.com/us/blog/all-is-well/202612/grief-has-a-long-arm-but-so-does-love</guid>
+            <dc:creator><![CDATA[Patricia Prijatel]]></dc:creator>
+            <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_1_288x288/public/teaser_image/blog_entry/2026-12/a_far-flung_life.jpg?itok=11vfPjnT" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
